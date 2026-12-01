@@ -4334,217 +4334,21 @@
   "hn:50672344": "2026-11-30T02:38:51.693923+00:00",
   "hf:microsoft/CogACT2-RoboDojo": "2026-11-30T13:22:30.886439+00:00",
   "hn:50676699": "2026-11-30T13:22:30.886439+00:00",
-  "hn:50699128": "2026-11-30T13:22:31.357391+00:00"
+  "hn:50699128": "2026-11-30T13:22:31.357391+00:00",
+  "hf:mistralai/Mistral-Multimodal-Embed-1B": "2026-12-01T04:09:43.073712+00:00",
+  "hf:facebook/MobileLLM-R2-2.5B": "2026-12-01T04:09:43.073712+00:00",
+  "hf:facebook/MobileLLM-R2-2.5B-base": "2026-12-01T04:09:43.073712+00:00",
+  "hf:facebook/MobileLLM-R2-2.5B-GGUF": "2026-12-01T04:09:43.073712+00:00",
+  "openrouter:inclusionai/ling-3.2-air": "2026-12-01T04:09:43.073712+00:00",
+  "hn:50604195": "2026-12-01T04:09:43.073712+00:00",
+  "hn:50710269": "2026-12-01T04:09:43.454123+00:00",
+  "hn:50708141": "2026-12-01T04:09:43.454123+00:00",
+  "hn:50700891": "2026-12-01T04:09:43.454123+00:00",
+  "hn:50702803": "2026-12-01T04:09:43.454123+00:00",
+  "hn:50702496": "2026-12-01T04:09:43.454123+00:00",
+  "hn:50701847": "2026-12-01T04:09:43.454123+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2jf0y/qwen3635ba3b_on_the_strix_halo_with_64gb_of_memory",
-   "source": "reddit",
-   "title": "qwen3.6-35b-a3b on the Strix Halo with 64GB of memory",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2jf0y/qwen3635ba3b_on_the_strix_halo_with_64gb_of_memory/",
-   "published_at": "2026-10-10T16:25:13+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2j3gx/48gb_vram_speed_and_quality_qwen_38_27b_swift_15",
-   "source": "reddit",
-   "title": "48Gb VRAM speed AND quality ! (Qwen 3.8 27B Swift 1.5 W8A16)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2j3gx/48gb_vram_speed_and_quality_qwen_38_27b_swift_15/",
-   "published_at": "2026-10-10T16:11:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2hs1e/no_more_rtx_5090",
-   "source": "reddit",
-   "title": "No more RTX 5090",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2hs1e/no_more_rtx_5090/",
-   "published_at": "2026-10-10T15:16:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2f194/is_there_a_better_option_than_llamacpp_for_4gb",
-   "source": "reddit",
-   "title": "Is there a better option than llama.cpp for 4GB VRAM for Higher tokens/sec?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2f194/is_there_a_better_option_than_llamacpp_for_4gb/",
-   "published_at": "2026-10-10T13:14:30+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfv8a9/is_there_any_way_for_this_community_to_take",
-   "source": "reddit",
-   "title": "Is there any way for this community to take advantage of the neocloud collapse?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfv8a9/is_there_any_way_for_this_community_to_take/",
-   "published_at": "2026-10-26T12:19:13+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfuind/3080_12gb_vs_3090_24gb_for_flash_next",
-   "source": "reddit",
-   "title": "3080 12GB vs 3090 24GB for flash next",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfuind/3080_12gb_vs_3090_24gb_for_flash_next/",
-   "published_at": "2026-10-26T11:45:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfu1im/why_we_killed_our_vector_db_for_sqlite_bm25_and",
-   "source": "reddit",
-   "title": "Why we killed our Vector DB for SQLite BM25 and wrote a 3.6ns Rust sentinel: hard lessons from running multi-agent loops",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfu1im/why_we_killed_our_vector_db_for_sqlite_bm25_and/",
-   "published_at": "2026-10-26T11:20:09+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xftcj0/qwen427bs_4way_hc_shift",
-   "source": "reddit",
-   "title": "Qwen4-27B's 4-way HC shift?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xftcj0/qwen427bs_4way_hc_shift/",
-   "published_at": "2026-10-26T10:42:26+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xft71f/sage15_vs_tielcoder",
-   "source": "reddit",
-   "title": "Sage1.5 vs TielCoder",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xft71f/sage15_vs_tielcoder/",
-   "published_at": "2026-10-26T10:34:11+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run",
-   "source": "reddit",
-   "title": "Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run/",
-   "published_at": "2026-10-26T10:26:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfs8p7/1012k_build_for_local_agentic_coding_1_5090_vs_4",
-   "source": "reddit",
-   "title": "$10–12K build for local agentic coding: 1× 5090 vs 4× 3090 vs hybrid vs PRO 6000 vs Mac Studio?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfs8p7/1012k_build_for_local_agentic_coding_1_5090_vs_4/",
-   "published_at": "2026-10-26T09:38:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrti9/qwen4_expectations",
-   "source": "reddit",
-   "title": "Qwen4 expectations",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrti9/qwen4_expectations/",
-   "published_at": "2026-10-26T09:12:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrgt5/tencenthysimulmt30ba3b_hugging_face",
-   "source": "reddit",
-   "title": "tencent/Hy-SimulMT-30B-A3B · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrgt5/tencenthysimulmt30ba3b_hugging_face/",
-   "published_at": "2026-10-26T08:51:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrek0/qwen38flashnext_swift_15_vs_unsloth_on_strix_halo",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next: Swift 1.5 vs Unsloth on Strix Halo (Halogen, gufo, llama.cpp, UD-Q4_K_XL and IQ4_XS)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrek0/qwen38flashnext_swift_15_vs_unsloth_on_strix_halo/",
-   "published_at": "2026-10-26T08:47:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfr53a/what_will_my_build_be_able_to_run_well_256gb_ddr",
-   "source": "reddit",
-   "title": "What will my build be able to run well? 256GB DDR Quad Channel",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfr53a/what_will_my_build_be_able_to_run_well_256gb_ddr/",
-   "published_at": "2026-10-26T08:29:52+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqvpj/suggestion_for_running_qwen38_fn_local",
-   "source": "reddit",
-   "title": "Suggestion for running Qwen3.8 FN local",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqvpj/suggestion_for_running_qwen38_fn_local/",
-   "published_at": "2026-10-26T08:13:12+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqoay/learning_rl_from_scratch_documenting_and_sharing",
-   "source": "reddit",
-   "title": "Learning RL From Scratch: Documenting and sharing what I have learned",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqoay/learning_rl_from_scratch_documenting_and_sharing/",
-   "published_at": "2026-10-26T08:00:37+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqj4p/3090_died_looking_for_replacement_card",
-   "source": "reddit",
-   "title": "3090 died, looking for replacement card",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqj4p/3090_died_looking_for_replacement_card/",
-   "published_at": "2026-10-26T07:51:19+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqi2d/boro64ternarynemotron35lightning30ba3bgguf",
-   "source": "reddit",
-   "title": "boro64/Ternary-Nemotron-3.5-Lightning-30B-A3B-GGUF · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqi2d/boro64ternarynemotron35lightning30ba3bgguf/",
-   "published_at": "2026-10-26T07:49:18+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfm5yy/can_i_run_qwen38flashnext_on_24gb_vram_and_48_ram",
-   "source": "reddit",
-   "title": "Can I run qwen3.8-flash-next on 24gb vram and 48 ram?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfm5yy/can_i_run_qwen38flashnext_on_24gb_vram_and_48_ram/",
-   "published_at": "2026-10-26T03:30:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfm0jh/tuned_qwen38flashnextw4a16autoroundhybrid_for_rtx",
-   "source": "reddit",
-   "title": "Tuned Qwen3.8-Flash-Next-W4A16-AutoRound-hybrid for RTX Spark N1X",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfm0jh/tuned_qwen38flashnextw4a16autoroundhybrid_for_rtx/",
-   "published_at": "2026-10-26T03:22:06+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xflw1l/is_the_horror_story_about_ai_agent_mass_deleting",
-   "source": "reddit",
-   "title": "Is the horror story about AI agent mass deleting your entire drive an old story or it still happen nowadays?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xflw1l/is_the_horror_story_about_ai_agent_mass_deleting/",
-   "published_at": "2026-10-26T03:15:33+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfl3wo/qwen38flashnext_vs_swift15qwen38flashnext",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next vs Swift-1.5-Qwen3.8-Flash-Next",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfl3wo/qwen38flashnext_vs_swift15qwen38flashnext/",
-   "published_at": "2026-10-26T02:35:53+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfkyah/4bit_qlora_training_with_thousandml",
-   "source": "reddit",
-   "title": "4-bit QLoRA Training with ThousandML",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfkyah/4bit_qlora_training_with_thousandml/",
-   "published_at": "2026-10-26T02:28:01+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2erdj/qwen3827b_on_a_single_3090_140_toks_on_code_with",
-   "source": "reddit",
-   "title": "Qwen3.8-27B on a single 3090: 140 tok/s on code with a custom megakernel",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2erdj/qwen3827b_on_a_single_3090_140_toks_on_code_with/",
-   "published_at": "2026-10-10T13:01:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2eeds/opensource_mac_app_that_runs_embeddinggemma_2",
-   "source": "reddit",
-   "title": "Open-source Mac app that runs EmbeddingGemma 2 locally to search your files by what’s in them",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2eeds/opensource_mac_app_that_runs_embeddinggemma_2/",
-   "published_at": "2026-10-10T12:43:33+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks",
    "source": "reddit",
@@ -34186,110 +33990,6 @@
    "extra": ""
   },
   {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "hn:50699146",
-   "source": "hn",
-   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
-   "url": "https://nylon.grandtheorem.com/",
-   "published_at": "2026-11-30T12:53:04Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50694644",
-   "source": "hn",
-   "title": "Show HN: Teaching agents your secure development practices over MCP",
-   "url": "https://zeroquarry.com/research/skills-over-mcp/",
-   "published_at": "2026-11-30T01:39:00Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50686407",
-   "source": "hn",
-   "title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
-   "url": "https://nuv1.com/",
-   "published_at": "2026-11-29T09:47:41Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50685928",
-   "source": "hn",
-   "title": "Ask HN: LeCunian vs. Hintonian schools of thought in AI?",
-   "url": "https://news.ycombinator.com/item?id=50685928",
-   "published_at": "2026-11-29T08:04:35Z",
-   "extra": "points=1"
-  },
-  {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wn1t6a/r_complex_kda_understanding_and_enhancing_the",
    "source": "reddit",
    "title": "[R] Complex KDA: Understanding and Enhancing the Expressivity of Kimi Delta Attention",
@@ -34655,6 +34355,438 @@
    "title": "Is anyone running Qwen3.8 Flash Next with a 1M context?",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2lgca/is_anyone_running_qwen38_flash_next_with_a_1m/",
    "published_at": "2026-10-10T17:49:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
+   "source": "openai",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "openai",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "openai",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:microsoft/vermeer-L-esm6B-multiscale",
+   "source": "hf",
+   "title": "microsoft/vermeer-L-esm6B-multiscale",
+   "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+   "published_at": "2026-11-30T20:10:35.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "hf:microsoft/vermeer-L-CA",
+   "source": "hf",
+   "title": "microsoft/vermeer-L-CA",
+   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+   "published_at": "2026-11-30T20:09:33.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "openrouter:~google/gemini-hydrogen-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Hydrogen Latest",
+   "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+   "published_at": "2026-11-30T22:02:37+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~google/gemini-carbon-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Carbon Latest",
+   "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+   "published_at": "2026-11-30T22:02:36+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~google/gemini-neon-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Neon Latest",
+   "url": "https://openrouter.ai/~google/gemini-neon-latest",
+   "published_at": "2026-11-30T21:52:59+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~moonshotai/kimi-pro-latest",
+   "source": "openrouter",
+   "title": "MoonshotAI: Kimi Pro Latest",
+   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+   "published_at": "2026-11-30T14:10:03+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:stepfun/step-5",
+   "source": "openrouter",
+   "title": "StepFun: Step 5",
+   "url": "https://openrouter.ai/stepfun/step-5",
+   "published_at": "2026-11-30T06:15:25+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "hn:50704470",
+   "source": "hn",
+   "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+   "url": "https://news.ycombinator.com/item?id=50704470",
+   "published_at": "2026-11-30T19:11:06Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50702815",
+   "source": "hn",
+   "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
+   "url": "https://github.com/trina-app/community-humanizer",
+   "published_at": "2026-11-30T17:24:07Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50699146",
+   "source": "hn",
+   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+   "url": "https://nylon.grandtheorem.com/",
+   "published_at": "2026-11-30T12:53:04Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50694644",
+   "source": "hn",
+   "title": "Show HN: Teaching agents your secure development practices over MCP",
+   "url": "https://zeroquarry.com/research/skills-over-mcp/",
+   "published_at": "2026-11-30T01:39:00Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50686407",
+   "source": "hn",
+   "title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+   "url": "https://nuv1.com/",
+   "published_at": "2026-11-29T09:47:41Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50705952",
+   "source": "hn",
+   "title": "Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27",
+   "url": "https://github.com/mirakoz/ChargeSurf",
+   "published_at": "2026-11-30T20:39:35Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50704614",
+   "source": "hn",
+   "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+   "url": "https://github.com/vicotrbb/cubebot",
+   "published_at": "2026-11-30T19:19:16Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50701553",
+   "source": "hn",
+   "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+   "url": "https://github.com/massdriver-cloud/iac-bench",
+   "published_at": "2026-11-30T16:02:11Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50685928",
+   "source": "hn",
+   "title": "Ask HN: LeCunian vs. Hintonian schools of thought in AI?",
+   "url": "https://news.ycombinator.com/item?id=50685928",
+   "published_at": "2026-11-29T08:04:35Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2jf0y/qwen3635ba3b_on_the_strix_halo_with_64gb_of_memory",
+   "source": "reddit",
+   "title": "qwen3.6-35b-a3b on the Strix Halo with 64GB of memory",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2jf0y/qwen3635ba3b_on_the_strix_halo_with_64gb_of_memory/",
+   "published_at": "2026-10-10T16:25:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2j3gx/48gb_vram_speed_and_quality_qwen_38_27b_swift_15",
+   "source": "reddit",
+   "title": "48Gb VRAM speed AND quality ! (Qwen 3.8 27B Swift 1.5 W8A16)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2j3gx/48gb_vram_speed_and_quality_qwen_38_27b_swift_15/",
+   "published_at": "2026-10-10T16:11:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2hs1e/no_more_rtx_5090",
+   "source": "reddit",
+   "title": "No more RTX 5090",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2hs1e/no_more_rtx_5090/",
+   "published_at": "2026-10-10T15:16:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2f194/is_there_a_better_option_than_llamacpp_for_4gb",
+   "source": "reddit",
+   "title": "Is there a better option than llama.cpp for 4GB VRAM for Higher tokens/sec?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2f194/is_there_a_better_option_than_llamacpp_for_4gb/",
+   "published_at": "2026-10-10T13:14:30+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfv8a9/is_there_any_way_for_this_community_to_take",
+   "source": "reddit",
+   "title": "Is there any way for this community to take advantage of the neocloud collapse?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfv8a9/is_there_any_way_for_this_community_to_take/",
+   "published_at": "2026-10-26T12:19:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfuind/3080_12gb_vs_3090_24gb_for_flash_next",
+   "source": "reddit",
+   "title": "3080 12GB vs 3090 24GB for flash next",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfuind/3080_12gb_vs_3090_24gb_for_flash_next/",
+   "published_at": "2026-10-26T11:45:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfu1im/why_we_killed_our_vector_db_for_sqlite_bm25_and",
+   "source": "reddit",
+   "title": "Why we killed our Vector DB for SQLite BM25 and wrote a 3.6ns Rust sentinel: hard lessons from running multi-agent loops",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfu1im/why_we_killed_our_vector_db_for_sqlite_bm25_and/",
+   "published_at": "2026-10-26T11:20:09+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xftcj0/qwen427bs_4way_hc_shift",
+   "source": "reddit",
+   "title": "Qwen4-27B's 4-way HC shift?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xftcj0/qwen427bs_4way_hc_shift/",
+   "published_at": "2026-10-26T10:42:26+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xft71f/sage15_vs_tielcoder",
+   "source": "reddit",
+   "title": "Sage1.5 vs TielCoder",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xft71f/sage15_vs_tielcoder/",
+   "published_at": "2026-10-26T10:34:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run",
+   "source": "reddit",
+   "title": "Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run/",
+   "published_at": "2026-10-26T10:26:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfs8p7/1012k_build_for_local_agentic_coding_1_5090_vs_4",
+   "source": "reddit",
+   "title": "$10–12K build for local agentic coding: 1× 5090 vs 4× 3090 vs hybrid vs PRO 6000 vs Mac Studio?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfs8p7/1012k_build_for_local_agentic_coding_1_5090_vs_4/",
+   "published_at": "2026-10-26T09:38:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrti9/qwen4_expectations",
+   "source": "reddit",
+   "title": "Qwen4 expectations",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrti9/qwen4_expectations/",
+   "published_at": "2026-10-26T09:12:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrgt5/tencenthysimulmt30ba3b_hugging_face",
+   "source": "reddit",
+   "title": "tencent/Hy-SimulMT-30B-A3B · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrgt5/tencenthysimulmt30ba3b_hugging_face/",
+   "published_at": "2026-10-26T08:51:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfrek0/qwen38flashnext_swift_15_vs_unsloth_on_strix_halo",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next: Swift 1.5 vs Unsloth on Strix Halo (Halogen, gufo, llama.cpp, UD-Q4_K_XL and IQ4_XS)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfrek0/qwen38flashnext_swift_15_vs_unsloth_on_strix_halo/",
+   "published_at": "2026-10-26T08:47:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfr53a/what_will_my_build_be_able_to_run_well_256gb_ddr",
+   "source": "reddit",
+   "title": "What will my build be able to run well? 256GB DDR Quad Channel",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfr53a/what_will_my_build_be_able_to_run_well_256gb_ddr/",
+   "published_at": "2026-10-26T08:29:52+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqvpj/suggestion_for_running_qwen38_fn_local",
+   "source": "reddit",
+   "title": "Suggestion for running Qwen3.8 FN local",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqvpj/suggestion_for_running_qwen38_fn_local/",
+   "published_at": "2026-10-26T08:13:12+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqoay/learning_rl_from_scratch_documenting_and_sharing",
+   "source": "reddit",
+   "title": "Learning RL From Scratch: Documenting and sharing what I have learned",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqoay/learning_rl_from_scratch_documenting_and_sharing/",
+   "published_at": "2026-10-26T08:00:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqj4p/3090_died_looking_for_replacement_card",
+   "source": "reddit",
+   "title": "3090 died, looking for replacement card",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqj4p/3090_died_looking_for_replacement_card/",
+   "published_at": "2026-10-26T07:51:19+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfqi2d/boro64ternarynemotron35lightning30ba3bgguf",
+   "source": "reddit",
+   "title": "boro64/Ternary-Nemotron-3.5-Lightning-30B-A3B-GGUF · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfqi2d/boro64ternarynemotron35lightning30ba3bgguf/",
+   "published_at": "2026-10-26T07:49:18+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfm5yy/can_i_run_qwen38flashnext_on_24gb_vram_and_48_ram",
+   "source": "reddit",
+   "title": "Can I run qwen3.8-flash-next on 24gb vram and 48 ram?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfm5yy/can_i_run_qwen38flashnext_on_24gb_vram_and_48_ram/",
+   "published_at": "2026-10-26T03:30:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfm0jh/tuned_qwen38flashnextw4a16autoroundhybrid_for_rtx",
+   "source": "reddit",
+   "title": "Tuned Qwen3.8-Flash-Next-W4A16-AutoRound-hybrid for RTX Spark N1X",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfm0jh/tuned_qwen38flashnextw4a16autoroundhybrid_for_rtx/",
+   "published_at": "2026-10-26T03:22:06+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xflw1l/is_the_horror_story_about_ai_agent_mass_deleting",
+   "source": "reddit",
+   "title": "Is the horror story about AI agent mass deleting your entire drive an old story or it still happen nowadays?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xflw1l/is_the_horror_story_about_ai_agent_mass_deleting/",
+   "published_at": "2026-10-26T03:15:33+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfl3wo/qwen38flashnext_vs_swift15qwen38flashnext",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next vs Swift-1.5-Qwen3.8-Flash-Next",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfl3wo/qwen38flashnext_vs_swift15qwen38flashnext/",
+   "published_at": "2026-10-26T02:35:53+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xfkyah/4bit_qlora_training_with_thousandml",
+   "source": "reddit",
+   "title": "4-bit QLoRA Training with ThousandML",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xfkyah/4bit_qlora_training_with_thousandml/",
+   "published_at": "2026-10-26T02:28:01+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2erdj/qwen3827b_on_a_single_3090_140_toks_on_code_with",
+   "source": "reddit",
+   "title": "Qwen3.8-27B on a single 3090: 140 tok/s on code with a custom megakernel",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2erdj/qwen3827b_on_a_single_3090_140_toks_on_code_with/",
+   "published_at": "2026-10-10T13:01:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2eeds/opensource_mac_app_that_runs_embeddinggemma_2",
+   "source": "reddit",
+   "title": "Open-source Mac app that runs EmbeddingGemma 2 locally to search your files by what’s in them",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2eeds/opensource_mac_app_that_runs_embeddinggemma_2/",
+   "published_at": "2026-10-10T12:43:33+00:00",
    "extra": ""
   }
  ],
@@ -49458,6 +49590,66 @@
    "extra": "points=5",
    "event_type": "release",
    "summary": "Chinese giants use only local tech on best open-weight model to date"
+  },
+  {
+   "id": "hn:50710269",
+   "source": "hn",
+   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "published_at": "2026-12-01T03:08:58Z",
+   "extra": "points=7",
+   "event_type": "release",
+   "summary": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
+  },
+  {
+   "id": "hn:50708141",
+   "source": "hn",
+   "title": "(Probably) SOTA AI image detector open weights model",
+   "url": "https://huggingface.co/mesmertech/mesmer-ai-image-detector",
+   "published_at": "2026-11-30T23:20:56Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "(Probably) SOTA AI image detector open weights model"
+  },
+  {
+   "id": "hn:50700891",
+   "source": "hn",
+   "title": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71",
+   "url": "https://github.com/dualverse-ai/pocketrl",
+   "published_at": "2026-11-30T15:18:07Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71"
+  },
+  {
+   "id": "hn:50702803",
+   "source": "hn",
+   "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+   "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+   "published_at": "2026-11-30T17:23:22Z",
+   "extra": "points=50",
+   "event_type": "release",
+   "summary": "Anthropic is pausing the release of advanced AI models to improve safety"
+  },
+  {
+   "id": "hn:50702496",
+   "source": "hn",
+   "title": "Please, for the love of god, leave my model picker alone",
+   "url": "https://kuber.studio/blog/AI/Please-for-the-love-of-god-leave-my-model-picker-alone",
+   "published_at": "2026-11-30T17:04:05Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Please, for the love of god, leave my model picker alone"
+  },
+  {
+   "id": "hn:50701847",
+   "source": "hn",
+   "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+   "url": "https://news.ycombinator.com/item?id=50701847",
+   "published_at": "2026-11-30T16:22:52Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step"
   }
  ]
 }
