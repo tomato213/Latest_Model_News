@@ -4346,9 +4346,38 @@
   "hn:50700891": "2026-12-01T04:09:43.454123+00:00",
   "hn:50702803": "2026-12-01T04:09:43.454123+00:00",
   "hn:50702496": "2026-12-01T04:09:43.454123+00:00",
-  "hn:50701847": "2026-12-01T04:09:43.454123+00:00"
+  "hn:50701847": "2026-12-01T04:09:43.454123+00:00",
+  "hf:google/cellgemma-e4b": "2026-12-01T23:02:40.924128+00:00",
+  "hn:50686407": "2026-12-01T23:02:40.924128+00:00",
+  "hn:50685928": "2026-12-01T23:02:40.924128+00:00",
+  "hn:50722022": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50719781": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50719522": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718441": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718438": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718410": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718402": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718138": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718112": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50714483": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50713441": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50719543": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50718880": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50716626": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50713266": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50712094": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50720964": "2026-12-01T23:02:41.482594+00:00",
+  "hn:50715415": "2026-12-01T23:02:41.482594+00:00"
  },
  "pending": [
+  {
+   "id": "hn:50701553",
+   "source": "hn",
+   "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+   "url": "https://github.com/massdriver-cloud/iac-bench",
+   "published_at": "2026-11-30T16:02:11Z",
+   "extra": "points=3"
+  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks",
    "source": "reddit",
@@ -34358,220 +34387,12 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
-   "source": "openai",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "published_at": "2026-11-30T08:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "openai",
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "openai",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "hf:microsoft/vermeer-L-esm6B-multiscale",
-   "source": "hf",
-   "title": "microsoft/vermeer-L-esm6B-multiscale",
-   "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
-   "published_at": "2026-11-30T20:10:35.000Z",
-   "extra": "downloads=0 likes=0"
-  },
-  {
-   "id": "hf:microsoft/vermeer-L-CA",
-   "source": "hf",
-   "title": "microsoft/vermeer-L-CA",
-   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
-   "published_at": "2026-11-30T20:09:33.000Z",
-   "extra": "downloads=0 likes=0"
-  },
-  {
-   "id": "openrouter:~google/gemini-hydrogen-latest",
-   "source": "openrouter",
-   "title": "Google: Gemini Hydrogen Latest",
-   "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
-   "published_at": "2026-11-30T22:02:37+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:~google/gemini-carbon-latest",
-   "source": "openrouter",
-   "title": "Google: Gemini Carbon Latest",
-   "url": "https://openrouter.ai/~google/gemini-carbon-latest",
-   "published_at": "2026-11-30T22:02:36+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:~google/gemini-neon-latest",
-   "source": "openrouter",
-   "title": "Google: Gemini Neon Latest",
-   "url": "https://openrouter.ai/~google/gemini-neon-latest",
-   "published_at": "2026-11-30T21:52:59+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:~moonshotai/kimi-pro-latest",
-   "source": "openrouter",
-   "title": "MoonshotAI: Kimi Pro Latest",
-   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
-   "published_at": "2026-11-30T14:10:03+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:stepfun/step-5",
-   "source": "openrouter",
-   "title": "StepFun: Step 5",
-   "url": "https://openrouter.ai/stepfun/step-5",
-   "published_at": "2026-11-30T06:15:25+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "hn:50704470",
-   "source": "hn",
-   "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
-   "url": "https://news.ycombinator.com/item?id=50704470",
-   "published_at": "2026-11-30T19:11:06Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50702815",
-   "source": "hn",
-   "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
-   "url": "https://github.com/trina-app/community-humanizer",
-   "published_at": "2026-11-30T17:24:07Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50699146",
-   "source": "hn",
-   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
-   "url": "https://nylon.grandtheorem.com/",
-   "published_at": "2026-11-30T12:53:04Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50694644",
-   "source": "hn",
-   "title": "Show HN: Teaching agents your secure development practices over MCP",
-   "url": "https://zeroquarry.com/research/skills-over-mcp/",
-   "published_at": "2026-11-30T01:39:00Z",
-   "extra": "points=1"
-  },
-  {
    "id": "hn:50686407",
    "source": "hn",
    "title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
    "url": "https://nuv1.com/",
    "published_at": "2026-11-29T09:47:41Z",
    "extra": "points=1"
-  },
-  {
-   "id": "hn:50705952",
-   "source": "hn",
-   "title": "Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27",
-   "url": "https://github.com/mirakoz/ChargeSurf",
-   "published_at": "2026-11-30T20:39:35Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50704614",
-   "source": "hn",
-   "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
-   "url": "https://github.com/vicotrbb/cubebot",
-   "published_at": "2026-11-30T19:19:16Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50701553",
-   "source": "hn",
-   "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
-   "url": "https://github.com/massdriver-cloud/iac-bench",
-   "published_at": "2026-11-30T16:02:11Z",
-   "extra": "points=3"
   },
   {
    "id": "hn:50685928",
@@ -34788,6 +34609,342 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2eeds/opensource_mac_app_that_runs_embeddinggemma_2/",
    "published_at": "2026-10-10T12:43:33+00:00",
    "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "openai",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "published_at": "2026-12-01T16:30:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
+   "source": "openai",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "openai",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "openai",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:microsoft/vermeer-L-esm6B-multiscale",
+   "source": "hf",
+   "title": "microsoft/vermeer-L-esm6B-multiscale",
+   "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+   "published_at": "2026-11-30T20:10:35.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "hf:microsoft/vermeer-L-CA",
+   "source": "hf",
+   "title": "microsoft/vermeer-L-CA",
+   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+   "published_at": "2026-11-30T20:09:33.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "hf:facebook/DeFormer",
+   "source": "hf",
+   "title": "facebook/DeFormer",
+   "url": "https://huggingface.co/facebook/DeFormer",
+   "published_at": "2026-12-01T10:15:06.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "openrouter:amazon/ergo-1.0",
+   "source": "openrouter",
+   "title": "Amazon Ergo",
+   "url": "https://openrouter.ai/amazon/ergo-1.0",
+   "published_at": "2026-12-01T17:50:13+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:scaledown/toolcall:free",
+   "source": "openrouter",
+   "title": "ScaleDown: Toolcall (free)",
+   "url": "https://openrouter.ai/scaledown/toolcall:free",
+   "published_at": "2026-12-01T14:04:25+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:~google/gemini-hydrogen-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Hydrogen Latest",
+   "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+   "published_at": "2026-11-30T22:02:37+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~google/gemini-carbon-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Carbon Latest",
+   "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+   "published_at": "2026-11-30T22:02:36+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~google/gemini-neon-latest",
+   "source": "openrouter",
+   "title": "Google: Gemini Neon Latest",
+   "url": "https://openrouter.ai/~google/gemini-neon-latest",
+   "published_at": "2026-11-30T21:52:59+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:~moonshotai/kimi-pro-latest",
+   "source": "openrouter",
+   "title": "MoonshotAI: Kimi Pro Latest",
+   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+   "published_at": "2026-11-30T14:10:03+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:stepfun/step-5",
+   "source": "openrouter",
+   "title": "StepFun: Step 5",
+   "url": "https://openrouter.ai/stepfun/step-5",
+   "published_at": "2026-11-30T06:15:25+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "hn:50718308",
+   "source": "hn",
+   "title": "Amazon Ergo",
+   "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "published_at": "2026-12-01T17:47:31Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50716389",
+   "source": "hn",
+   "title": "Show HN: Context Propagation Test Harness",
+   "url": "https://contextpropagation.io/",
+   "published_at": "2026-12-01T15:44:50Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50722072",
+   "source": "hn",
+   "title": "Show HN: Dial AI Coding Agent",
+   "url": "https://dial.rootatlas.dev/",
+   "published_at": "2026-12-01T22:38:36Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50721462",
+   "source": "hn",
+   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
+   "url": "https://github.com/CeriumHQ/cerium",
+   "published_at": "2026-12-01T21:44:21Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50721020",
+   "source": "hn",
+   "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+   "url": "https://github.com/Avazbek22/DevProjex",
+   "published_at": "2026-12-01T21:06:09Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50718595",
+   "source": "hn",
+   "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+   "url": "https://news.ycombinator.com/item?id=50718595",
+   "published_at": "2026-12-01T18:05:57Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50713854",
+   "source": "hn",
+   "title": "Ask HN: Is Copilot in Outlook uniquely bad?",
+   "url": "https://news.ycombinator.com/item?id=50713854",
+   "published_at": "2026-12-01T12:00:47Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50713782",
+   "source": "hn",
+   "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+   "url": "https://compo.tv/w/fast-fable",
+   "published_at": "2026-12-01T11:53:46Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50713216",
+   "source": "hn",
+   "title": "Show HN: Cubeyay – Smooth Rubik cube solvers, and variants",
+   "url": "https://cubeyay.com/",
+   "published_at": "2026-12-01T10:43:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50711166",
+   "source": "hn",
+   "title": "Show HN: Bg-be-gone – Cut out people, pets and anime art, all on your own PC",
+   "url": "https://github.com/cristeigabriela/bg-be-gone/releases/tag/v1.2.0",
+   "published_at": "2026-12-01T05:38:18Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50704470",
+   "source": "hn",
+   "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+   "url": "https://news.ycombinator.com/item?id=50704470",
+   "published_at": "2026-11-30T19:11:06Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50702815",
+   "source": "hn",
+   "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
+   "url": "https://github.com/trina-app/community-humanizer",
+   "published_at": "2026-11-30T17:24:07Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50699146",
+   "source": "hn",
+   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+   "url": "https://nylon.grandtheorem.com/",
+   "published_at": "2026-11-30T12:53:04Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50694644",
+   "source": "hn",
+   "title": "Show HN: Teaching agents your secure development practices over MCP",
+   "url": "https://zeroquarry.com/research/skills-over-mcp/",
+   "published_at": "2026-11-30T01:39:00Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50722194",
+   "source": "hn",
+   "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
+   "url": "https://github.com/plexe-ai/pocketeng",
+   "published_at": "2026-12-01T22:52:21Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50720279",
+   "source": "hn",
+   "title": "Open Source May Be More Important",
+   "url": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
+   "published_at": "2026-12-01T20:03:44Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50714404",
+   "source": "hn",
+   "title": "Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI",
+   "url": "https://tweakable.app",
+   "published_at": "2026-12-01T12:58:55Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50705952",
+   "source": "hn",
+   "title": "Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27",
+   "url": "https://github.com/mirakoz/ChargeSurf",
+   "published_at": "2026-11-30T20:39:35Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50704614",
+   "source": "hn",
+   "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+   "url": "https://github.com/vicotrbb/cubebot",
+   "published_at": "2026-11-30T19:19:16Z",
+   "extra": "points=2"
   }
  ],
  "pending_push": [
@@ -49650,6 +49807,186 @@
    "extra": "points=1",
    "event_type": "release",
    "summary": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step"
+  },
+  {
+   "id": "hn:50722022",
+   "source": "hn",
+   "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
+   "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
+   "published_at": "2026-12-01T22:33:58Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy"
+  },
+  {
+   "id": "hn:50719781",
+   "source": "hn",
+   "title": "Amazon Ergo Open-Weights License",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+   "published_at": "2026-12-01T19:29:23Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Amazon Ergo Open-Weights License"
+  },
+  {
+   "id": "hn:50719522",
+   "source": "hn",
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "published_at": "2026-12-01T19:10:07Z",
+   "extra": "points=5",
+   "event_type": "release",
+   "summary": "Amazon releases open-weight AI model as potential China crackdown looms"
+  },
+  {
+   "id": "hn:50718441",
+   "source": "hn",
+   "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+   "published_at": "2026-12-01T17:55:18Z",
+   "extra": "points=25",
+   "event_type": "release",
+   "summary": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock"
+  },
+  {
+   "id": "hn:50718438",
+   "source": "hn",
+   "title": "AWS Reveals Open-Weight Model Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "published_at": "2026-12-01T17:55:08Z",
+   "extra": "points=10",
+   "event_type": "release",
+   "summary": "AWS Reveals Open-Weight Model Ergo"
+  },
+  {
+   "id": "hn:50718410",
+   "source": "hn",
+   "title": "Amazon releases its first open-weight model, Ergo",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "published_at": "2026-12-01T17:52:57Z",
+   "extra": "points=173",
+   "event_type": "release",
+   "summary": "Amazon releases its first open-weight model, Ergo"
+  },
+  {
+   "id": "hn:50718402",
+   "source": "hn",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "published_at": "2026-12-01T17:52:30Z",
+   "extra": "points=722",
+   "event_type": "release",
+   "summary": "Amazon Ergo: A fast, cost-effective open-weights model"
+  },
+  {
+   "id": "hn:50718138",
+   "source": "hn",
+   "title": "Can open-weight models reverse-engineer a stripped Rust binary?",
+   "url": "https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/",
+   "published_at": "2026-12-01T17:38:38Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Can open-weight models reverse-engineer a stripped Rust binary?"
+  },
+  {
+   "id": "hn:50718112",
+   "source": "hn",
+   "title": "Nvidia Nemotron 4 Open-Weight Models",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "published_at": "2026-12-01T17:36:51Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Nvidia Nemotron 4 Open-Weight Models"
+  },
+  {
+   "id": "hn:50714483",
+   "source": "hn",
+   "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+   "url": "https://www.literal-labs.ai/demos/whittle/",
+   "published_at": "2026-12-01T13:06:29Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo"
+  },
+  {
+   "id": "hn:50713441",
+   "source": "hn",
+   "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+   "url": "https://news.ycombinator.com/item?id=50713441",
+   "published_at": "2026-12-01T11:13:25Z",
+   "extra": "points=9",
+   "event_type": "release",
+   "summary": "Free pilot: BitSong AI, a music generator studio built on an open-weight model"
+  },
+  {
+   "id": "hn:50719543",
+   "source": "hn",
+   "title": "Ask HN: How do I get LLM output to be more direct?",
+   "url": "https://news.ycombinator.com/item?id=50719543",
+   "published_at": "2026-12-01T19:11:22Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Ask HN: How do I get LLM output to be more direct?"
+  },
+  {
+   "id": "hn:50718880",
+   "source": "hn",
+   "title": "Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs",
+   "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+   "published_at": "2026-12-01T18:24:47Z",
+   "extra": "points=5",
+   "event_type": "release",
+   "summary": "Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs"
+  },
+  {
+   "id": "hn:50716626",
+   "source": "hn",
+   "title": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
+   "url": "https://app.trykilter.com/demo/us",
+   "published_at": "2026-12-01T16:02:38Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)"
+  },
+  {
+   "id": "hn:50713266",
+   "source": "hn",
+   "title": "IBM releases free AI models that turn PDFs into clean, structured data",
+   "url": "https://thenextweb.com/news/ibm-granite-docling-v2-open-document-conversion-models",
+   "published_at": "2026-12-01T10:50:32Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "IBM releases free AI models that turn PDFs into clean, structured data"
+  },
+  {
+   "id": "hn:50712094",
+   "source": "hn",
+   "title": "Ask HN: Why are you (still) not running models locally? (Part N)",
+   "url": "https://news.ycombinator.com/item?id=50712094",
+   "published_at": "2026-12-01T08:10:22Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "Ask HN: Why are you (still) not running models locally? (Part N)"
+  },
+  {
+   "id": "hn:50720964",
+   "source": "hn",
+   "title": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
+   "url": "https://pypi.org/project/llm-security-pipeline/",
+   "published_at": "2026-12-01T21:00:39Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod"
+  },
+  {
+   "id": "hn:50715415",
+   "source": "hn",
+   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+   "url": "https://gomodel.enterpilot.io/",
+   "published_at": "2026-12-01T14:24:52Z",
+   "extra": "points=56",
+   "event_type": "release",
+   "summary": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
   }
  ]
 }
