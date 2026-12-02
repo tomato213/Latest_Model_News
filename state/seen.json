@@ -4367,97 +4367,25 @@
   "hn:50713266": "2026-12-01T23:02:41.482594+00:00",
   "hn:50712094": "2026-12-01T23:02:41.482594+00:00",
   "hn:50720964": "2026-12-01T23:02:41.482594+00:00",
-  "hn:50715415": "2026-12-01T23:02:41.482594+00:00"
+  "hn:50715415": "2026-12-01T23:02:41.482594+00:00",
+  "openai:https://openai.com/business/customer-stories/netomi-2026": "2026-12-02T18:08:06.903828+00:00",
+  "openai:https://openai.com/index/people-must-remain-in-control-of-the-future": "2026-12-02T18:08:06.903828+00:00",
+  "openai:https://openai.com/business/customer-stories/smart-biz-it-dots": "2026-12-02T18:08:06.903828+00:00",
+  "openrouter:~moonshotai/kimi-pro-latest": "2026-12-02T18:08:06.903828+00:00",
+  "openrouter:stepfun/step-5": "2026-12-02T18:08:06.903828+00:00",
+  "hn:50694644": "2026-12-02T18:08:06.903828+00:00",
+  "hn:50701553": "2026-12-02T18:08:06.903828+00:00",
+  "hn:50731239": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50729761": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50729349": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50724911": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50729084": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50727555": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50732905": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50727063": "2026-12-02T18:08:07.402288+00:00",
+  "hn:50726942": "2026-12-02T18:08:07.402288+00:00"
  },
  "pending": [
-  {
-   "id": "hn:50701553",
-   "source": "hn",
-   "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
-   "url": "https://github.com/massdriver-cloud/iac-bench",
-   "published_at": "2026-11-30T16:02:11Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks",
-   "source": "reddit",
-   "title": "We might be looking at wrong benchmarks",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks/",
-   "published_at": "2026-09-19T10:46:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49746527",
-   "source": "hn",
-   "title": "Ask HN: What self-hosted apps do you use daily?",
-   "url": "https://news.ycombinator.com/item?id=49746527",
-   "published_at": "2026-09-17T21:03:09Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfifp0/mendel_todas_vamos_a_morir_estoy_construyendo_un",
-   "source": "reddit",
-   "title": "MENDEL: todas vamos a morir (?) - Estoy construyendo un agente de investigación llamado MENDEL y una de las pruebas terminó exponiendo un problema que creo que aparece mucho en sistemas de búsqueda + RAG + agentes",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfifp0/mendel_todas_vamos_a_morir_estoy_construyendo_un/",
-   "published_at": "2026-09-13T20:15:46+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfhiqx/plot_twist",
-   "source": "reddit",
-   "title": "Plot twist",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfhiqx/plot_twist/",
-   "published_at": "2026-09-13T19:41:28+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/basis-tax-workbook-with-astra",
-   "source": "openai",
-   "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-   "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-   "published_at": "2026-09-28T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/form/codex-originals",
-   "source": "openai",
-   "title": "Are you a Codex Original?",
-   "url": "https://openai.com/form/codex-originals",
-   "published_at": "2026-09-28T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtc4j9/amds_new_256_core_epyc_has_16channel_ddr512800_91",
-   "source": "reddit",
-   "title": "AMD's new 256 core EPYC has 16-channel DDR5-12800, 91% memory bandwidth of an RTX 5090",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtc4j9/amds_new_256_core_epyc_has_16channel_ddr512800_91/",
-   "published_at": "2026-09-29T14:48:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtbzwn/help_me_find_a_good_stack_for_reversing_an_old",
-   "source": "reddit",
-   "title": "Help me find a good stack for reversing an old online game client",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtbzwn/help_me_find_a_good_stack_for_reversing_an_old/",
-   "published_at": "2026-09-29T14:42:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wta2it/what_are_your_experiences_with_using_a_hybrid",
-   "source": "reddit",
-   "title": "What are your experiences with using a hybrid cloud/local setup to stretch usage for coding projects?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wta2it/what_are_your_experiences_with_using_a_hybrid/",
-   "published_at": "2026-09-29T13:25:58+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt8ehv/would_increasing_ram_channel_improve_speed_with",
-   "source": "reddit",
-   "title": "Would increasing ram channel improve speed with freetoken?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt8ehv/would_increasing_ram_channel_improve_speed_with/",
-   "published_at": "2026-09-29T12:10:11+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt7yp4/distributed_local_agents_benchmark",
    "source": "reddit",
@@ -34611,14 +34539,6 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "openai",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "published_at": "2026-12-01T16:30:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
    "source": "openai",
    "title": "Netomi unlocks the agentic web for the enterprise",
@@ -34640,6 +34560,110 @@
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
    "published_at": "2026-11-30T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:~moonshotai/kimi-pro-latest",
+   "source": "openrouter",
+   "title": "MoonshotAI: Kimi Pro Latest",
+   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+   "published_at": "2026-11-30T14:10:03+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:stepfun/step-5",
+   "source": "openrouter",
+   "title": "StepFun: Step 5",
+   "url": "https://openrouter.ai/stepfun/step-5",
+   "published_at": "2026-11-30T06:15:25+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "hn:50716389",
+   "source": "hn",
+   "title": "Show HN: Context Propagation Test Harness",
+   "url": "https://contextpropagation.io/",
+   "published_at": "2026-12-01T15:44:50Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50722072",
+   "source": "hn",
+   "title": "Show HN: Dial AI Coding Agent",
+   "url": "https://dial.rootatlas.dev/",
+   "published_at": "2026-12-01T22:38:36Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50721020",
+   "source": "hn",
+   "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+   "url": "https://github.com/Avazbek22/DevProjex",
+   "published_at": "2026-12-01T21:06:09Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50713216",
+   "source": "hn",
+   "title": "Show HN: Cubeyay – Smooth Rubik cube solvers, and variants",
+   "url": "https://cubeyay.com/",
+   "published_at": "2026-12-01T10:43:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50702815",
+   "source": "hn",
+   "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
+   "url": "https://github.com/trina-app/community-humanizer",
+   "published_at": "2026-11-30T17:24:07Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50699146",
+   "source": "hn",
+   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+   "url": "https://nylon.grandtheorem.com/",
+   "published_at": "2026-11-30T12:53:04Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50694644",
+   "source": "hn",
+   "title": "Show HN: Teaching agents your secure development practices over MCP",
+   "url": "https://zeroquarry.com/research/skills-over-mcp/",
+   "published_at": "2026-11-30T01:39:00Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50720279",
+   "source": "hn",
+   "title": "Open Source May Be More Important",
+   "url": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
+   "published_at": "2026-12-01T20:03:44Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50704614",
+   "source": "hn",
+   "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+   "url": "https://github.com/vicotrbb/cubebot",
+   "published_at": "2026-11-30T19:19:16Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "openai:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "openai",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "openai",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "published_at": "2026-12-01T16:30:00+00:00",
    "extra": ""
   },
   {
@@ -34731,12 +34755,28 @@
    "extra": "downloads=0 likes=0"
   },
   {
+   "id": "hf:facebook/loopmap",
+   "source": "hf",
+   "title": "facebook/loopmap",
+   "url": "https://huggingface.co/facebook/loopmap",
+   "published_at": "2026-12-02T13:13:40.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
    "id": "hf:facebook/DeFormer",
    "source": "hf",
    "title": "facebook/DeFormer",
    "url": "https://huggingface.co/facebook/DeFormer",
    "published_at": "2026-12-01T10:15:06.000Z",
    "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "openrouter:z-ai/glm-5.4",
+   "source": "openrouter",
+   "title": "Z.ai: GLM 5.4",
+   "url": "https://openrouter.ai/z-ai/glm-5.4",
+   "published_at": "2026-12-02T04:47:16+00:00",
+   "extra": "context=1048576"
   },
   {
    "id": "openrouter:amazon/ergo-1.0",
@@ -34779,20 +34819,36 @@
    "extra": "context=1048576"
   },
   {
-   "id": "openrouter:~moonshotai/kimi-pro-latest",
-   "source": "openrouter",
-   "title": "MoonshotAI: Kimi Pro Latest",
-   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
-   "published_at": "2026-11-30T14:10:03+00:00",
-   "extra": "context=1048576"
+   "id": "hn:50729495",
+   "source": "hn",
+   "title": "Show HN: Every visit streams a new webpage",
+   "url": "https://ephemera.streefland.co.uk/",
+   "published_at": "2026-12-02T14:32:36Z",
+   "extra": "points=1"
   },
   {
-   "id": "openrouter:stepfun/step-5",
-   "source": "openrouter",
-   "title": "StepFun: Step 5",
-   "url": "https://openrouter.ai/stepfun/step-5",
-   "published_at": "2026-11-30T06:15:25+00:00",
-   "extra": "context=1000000"
+   "id": "hn:50729181",
+   "source": "hn",
+   "title": "Show HN: Glagol – Classic books as short visual novels, in the original text",
+   "url": "https://playglagol.tech/",
+   "published_at": "2026-12-02T14:04:54Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50726873",
+   "source": "hn",
+   "title": "News: Hetzner Inference API",
+   "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
+   "published_at": "2026-12-02T09:08:14Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50723720",
+   "source": "hn",
+   "title": "Show HN: Trace, an iPhone reader with offline text-to-speech",
+   "url": "https://apps.apple.com/us/app/trace-focused-reading/id6806639904",
+   "published_at": "2026-12-02T01:15:36Z",
+   "extra": "points=3"
   },
   {
    "id": "hn:50718308",
@@ -34803,20 +34859,44 @@
    "extra": "points=3"
   },
   {
-   "id": "hn:50716389",
+   "id": "hn:50731924",
    "source": "hn",
-   "title": "Show HN: Context Propagation Test Harness",
-   "url": "https://contextpropagation.io/",
-   "published_at": "2026-12-01T15:44:50Z",
+   "title": "Show HN: Pine – AI agents that react to events, not just chat",
+   "url": "https://pine.pmnd.re/",
+   "published_at": "2026-12-02T17:01:34Z",
    "extra": "points=2"
   },
   {
-   "id": "hn:50722072",
+   "id": "hn:50731263",
    "source": "hn",
-   "title": "Show HN: Dial AI Coding Agent",
-   "url": "https://dial.rootatlas.dev/",
-   "published_at": "2026-12-01T22:38:36Z",
+   "title": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
+   "url": "https://www.hogbaysoftware.com/writeroom/",
+   "published_at": "2026-12-02T16:22:52Z",
    "extra": "points=1"
+  },
+  {
+   "id": "hn:50729258",
+   "source": "hn",
+   "title": "Show HN: Rodeo – I reverse engineered closed CAD formats to build a browser CAD",
+   "url": "https://rodeo.build/",
+   "published_at": "2026-12-02T14:11:54Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50729129",
+   "source": "hn",
+   "title": "Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases",
+   "url": "https://keyfern.com/",
+   "published_at": "2026-12-02T14:01:26Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50725564",
+   "source": "hn",
+   "title": "Show HN: Modern Stunts. Broderbund's Stunts in Godot with Plugins and Mods",
+   "url": "https://modernstunts.com/",
+   "published_at": "2026-12-02T05:51:16Z",
+   "extra": "points=4"
   },
   {
    "id": "hn:50721462",
@@ -34824,14 +34904,6 @@
    "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
    "url": "https://github.com/CeriumHQ/cerium",
    "published_at": "2026-12-01T21:44:21Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50721020",
-   "source": "hn",
-   "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
-   "url": "https://github.com/Avazbek22/DevProjex",
-   "published_at": "2026-12-01T21:06:09Z",
    "extra": "points=1"
   },
   {
@@ -34859,14 +34931,6 @@
    "extra": "points=4"
   },
   {
-   "id": "hn:50713216",
-   "source": "hn",
-   "title": "Show HN: Cubeyay – Smooth Rubik cube solvers, and variants",
-   "url": "https://cubeyay.com/",
-   "published_at": "2026-12-01T10:43:52Z",
-   "extra": "points=1"
-  },
-  {
    "id": "hn:50711166",
    "source": "hn",
    "title": "Show HN: Bg-be-gone – Cut out people, pets and anime art, all on your own PC",
@@ -34883,43 +34947,11 @@
    "extra": "points=2"
   },
   {
-   "id": "hn:50702815",
-   "source": "hn",
-   "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
-   "url": "https://github.com/trina-app/community-humanizer",
-   "published_at": "2026-11-30T17:24:07Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50699146",
-   "source": "hn",
-   "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
-   "url": "https://nylon.grandtheorem.com/",
-   "published_at": "2026-11-30T12:53:04Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50694644",
-   "source": "hn",
-   "title": "Show HN: Teaching agents your secure development practices over MCP",
-   "url": "https://zeroquarry.com/research/skills-over-mcp/",
-   "published_at": "2026-11-30T01:39:00Z",
-   "extra": "points=1"
-  },
-  {
    "id": "hn:50722194",
    "source": "hn",
    "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
    "url": "https://github.com/plexe-ai/pocketeng",
    "published_at": "2026-12-01T22:52:21Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50720279",
-   "source": "hn",
-   "title": "Open Source May Be More Important",
-   "url": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
-   "published_at": "2026-12-01T20:03:44Z",
    "extra": "points=1"
   },
   {
@@ -34939,12 +34971,92 @@
    "extra": "points=1"
   },
   {
-   "id": "hn:50704614",
+   "id": "hn:50701553",
    "source": "hn",
-   "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
-   "url": "https://github.com/vicotrbb/cubebot",
-   "published_at": "2026-11-30T19:19:16Z",
+   "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+   "url": "https://github.com/massdriver-cloud/iac-bench",
+   "published_at": "2026-11-30T16:02:11Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks",
+   "source": "reddit",
+   "title": "We might be looking at wrong benchmarks",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wkiz46/we_might_be_looking_at_wrong_benchmarks/",
+   "published_at": "2026-09-19T10:46:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49746527",
+   "source": "hn",
+   "title": "Ask HN: What self-hosted apps do you use daily?",
+   "url": "https://news.ycombinator.com/item?id=49746527",
+   "published_at": "2026-09-17T21:03:09Z",
    "extra": "points=2"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfifp0/mendel_todas_vamos_a_morir_estoy_construyendo_un",
+   "source": "reddit",
+   "title": "MENDEL: todas vamos a morir (?) - Estoy construyendo un agente de investigación llamado MENDEL y una de las pruebas terminó exponiendo un problema que creo que aparece mucho en sistemas de búsqueda + RAG + agentes",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfifp0/mendel_todas_vamos_a_morir_estoy_construyendo_un/",
+   "published_at": "2026-09-13T20:15:46+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfhiqx/plot_twist",
+   "source": "reddit",
+   "title": "Plot twist",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfhiqx/plot_twist/",
+   "published_at": "2026-09-13T19:41:28+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/basis-tax-workbook-with-astra",
+   "source": "openai",
+   "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+   "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+   "published_at": "2026-09-28T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/form/codex-originals",
+   "source": "openai",
+   "title": "Are you a Codex Original?",
+   "url": "https://openai.com/form/codex-originals",
+   "published_at": "2026-09-28T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtc4j9/amds_new_256_core_epyc_has_16channel_ddr512800_91",
+   "source": "reddit",
+   "title": "AMD's new 256 core EPYC has 16-channel DDR5-12800, 91% memory bandwidth of an RTX 5090",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtc4j9/amds_new_256_core_epyc_has_16channel_ddr512800_91/",
+   "published_at": "2026-09-29T14:48:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtbzwn/help_me_find_a_good_stack_for_reversing_an_old",
+   "source": "reddit",
+   "title": "Help me find a good stack for reversing an old online game client",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtbzwn/help_me_find_a_good_stack_for_reversing_an_old/",
+   "published_at": "2026-09-29T14:42:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wta2it/what_are_your_experiences_with_using_a_hybrid",
+   "source": "reddit",
+   "title": "What are your experiences with using a hybrid cloud/local setup to stretch usage for coding projects?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wta2it/what_are_your_experiences_with_using_a_hybrid/",
+   "published_at": "2026-09-29T13:25:58+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt8ehv/would_increasing_ram_channel_improve_speed_with",
+   "source": "reddit",
+   "title": "Would increasing ram channel improve speed with freetoken?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt8ehv/would_increasing_ram_channel_improve_speed_with/",
+   "published_at": "2026-09-29T12:10:11+00:00",
+   "extra": ""
   }
  ],
  "pending_push": [
@@ -49987,6 +50099,96 @@
    "extra": "points=56",
    "event_type": "release",
    "summary": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
+  },
+  {
+   "id": "hn:50731239",
+   "source": "hn",
+   "title": "A 44M open-weights model for log anomalies that works on logs it has never seen",
+   "url": "https://superlog.sh/blog/introducing-photon",
+   "published_at": "2026-12-02T16:21:38Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "A 44M open-weights model for log anomalies that works on logs it has never seen"
+  },
+  {
+   "id": "hn:50729761",
+   "source": "hn",
+   "title": "Show HN: Ippon – run decision models on Mac GPUs and Neural Accelerators",
+   "url": "https://github.com/sqwishai/ippon/",
+   "published_at": "2026-12-02T14:55:22Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "Show HN: Ippon – run decision models on Mac GPUs and Neural Accelerators"
+  },
+  {
+   "id": "hn:50729349",
+   "source": "hn",
+   "title": "Amazon Ergo is a frontier open-weights model for",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "published_at": "2026-12-02T14:20:28Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "Amazon Ergo is a frontier open-weights model for"
+  },
+  {
+   "id": "hn:50724911",
+   "source": "hn",
+   "title": "Japanese govt talks of possibly restricting open weight models [pdf]",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
+   "published_at": "2026-12-02T04:14:07Z",
+   "extra": "points=5",
+   "event_type": "release",
+   "summary": "Japanese govt talks of possibly restricting open weight models [pdf]"
+  },
+  {
+   "id": "hn:50729084",
+   "source": "hn",
+   "title": "Is Apache-2.0 a Good Fit for Releasing Model Weights?",
+   "url": "https://shujisado.org/2026/12/02/apache_2_0_model_weights/",
+   "published_at": "2026-12-02T13:58:22Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Is Apache-2.0 a Good Fit for Releasing Model Weights?"
+  },
+  {
+   "id": "hn:50727555",
+   "source": "hn",
+   "title": "Huawei releases trick to reduce the size of Diffusion models",
+   "url": "https://huawei-csl.com/blog/diff4diff/",
+   "published_at": "2026-12-02T10:52:36Z",
+   "extra": "points=6",
+   "event_type": "release",
+   "summary": "Huawei releases trick to reduce the size of Diffusion models"
+  },
+  {
+   "id": "hn:50732905",
+   "source": "hn",
+   "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+   "url": "https://getresident.app",
+   "published_at": "2026-12-02T18:03:35Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: Resident – another Local LLM app (that tries not to suck)"
+  },
+  {
+   "id": "hn:50727063",
+   "source": "hn",
+   "title": "An open-source scanner that finds wasted LLM tokens in your code",
+   "url": "https://github.com/florijan12/llm-cost-audit",
+   "published_at": "2026-12-02T09:39:03Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "An open-source scanner that finds wasted LLM tokens in your code"
+  },
+  {
+   "id": "hn:50726942",
+   "source": "hn",
+   "title": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
+   "url": "https://troupekit.org",
+   "published_at": "2026-12-02T09:19:54Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash"
   }
  ]
 }
