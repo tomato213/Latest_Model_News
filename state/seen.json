@@ -4383,73 +4383,43 @@
   "hn:50727555": "2026-12-02T18:08:07.402288+00:00",
   "hn:50732905": "2026-12-02T18:08:07.402288+00:00",
   "hn:50727063": "2026-12-02T18:08:07.402288+00:00",
-  "hn:50726942": "2026-12-02T18:08:07.402288+00:00"
+  "hn:50726942": "2026-12-02T18:08:07.402288+00:00",
+  "openai:https://openai.com/index/openai-aws-reinvent-2026": "2026-12-03T19:55:50.151747+00:00",
+  "hf:google/medgemma-2-26B-A4B-it": "2026-12-03T19:55:50.151747+00:00",
+  "hf:google/medgemma-2-E4B-it": "2026-12-03T19:55:50.151747+00:00",
+  "hf:microsoft/vermeer-L-esm6B-multiscale": "2026-12-03T19:55:50.151747+00:00",
+  "hf:microsoft/vermeer-L-CA": "2026-12-03T19:55:50.151747+00:00",
+  "hf:facebook/DeFormer": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:amazon/ergo-1.0": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:scaledown/toolcall:free": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:~google/gemini-hydrogen-latest": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:~google/gemini-carbon-latest": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:~google/gemini-neon-latest": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:deepseek/deepseek-v4.1-flash-1017:tee": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:~deepseek/deepseek-flash-latest:tee": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:~z-ai/glm-flash-latest:tee": "2026-12-03T19:55:50.151747+00:00",
+  "openrouter:z-ai/glm-5.3-flash:tee": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50718308": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50716389": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50718595": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50713854": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50713782": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50713216": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50711166": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50704470": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50714404": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50705952": "2026-12-03T19:55:50.151747+00:00",
+  "hn:50748168": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50748009": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50746417": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50745955": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50748814": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50735572": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50751347": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50751269": "2026-12-03T19:55:50.645904+00:00",
+  "hn:50734498": "2026-12-03T19:55:50.645904+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt7yp4/distributed_local_agents_benchmark",
-   "source": "reddit",
-   "title": "Distributed Local Agents Benchmark.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt7yp4/distributed_local_agents_benchmark/",
-   "published_at": "2026-09-29T11:48:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt7e8l/qwen_38_27b_q4_with_100k_context_on_a_16_gb_rx",
-   "source": "reddit",
-   "title": "Qwen 3.8 27B Q4 with 100K context on a 16 GB RX 7800 XT guide",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt7e8l/qwen_38_27b_q4_with_100k_context_on_a_16_gb_rx/",
-   "published_at": "2026-09-29T11:18:19+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49871553",
-   "source": "hn",
-   "title": "Rene-1: Open-weight classifier sets SOTA on Decision Index (+9 over Jev)",
-   "url": "https://huggingface.co/salfatigroup/rene-1-31b-fp8",
-   "published_at": "2026-09-27T22:42:20Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfc64h/marmel_090",
-   "source": "reddit",
-   "title": "Marmel 0.9.0",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfc64h/marmel_090/",
-   "published_at": "2026-09-13T16:23:19+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg7zu/inference_engines_will_become_a_series_of_oneoffs",
-   "source": "reddit",
-   "title": "Inference Engines will become a series of one-offs",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg7zu/inference_engines_will_become_a_series_of_oneoffs/",
-   "published_at": "2026-09-29T17:21:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg1hs/deepseek_harness_app_is_out_now",
-   "source": "reddit",
-   "title": "Deepseek Harness app is out now!!!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg1hs/deepseek_harness_app_is_out_now/",
-   "published_at": "2026-09-29T17:15:12+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg0vd/glm53_and_the_spread_of_advanced_cyber",
-   "source": "reddit",
-   "title": "GLM-5.3 and the Spread of Advanced Cyber Capabilities \\ Anthropic",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg0vd/glm53_and_the_spread_of_advanced_cyber/",
-   "published_at": "2026-09-29T17:14:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtenmo/llamacpp_cublas_error_how_to_uninstallreinstall",
-   "source": "reddit",
-   "title": "llama.cpp cublas error, how to uninstall/reinstall properly (Linux Mint)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtenmo/llamacpp_cublas_error_how_to_uninstallreinstall/",
-   "published_at": "2026-09-29T16:23:51+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtelk8/thanks_to_you_rlocalllama_my_mom_was_able_to_use",
    "source": "reddit",
@@ -34651,91 +34621,11 @@
    "extra": "points=2"
   },
   {
-   "id": "openai:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "openai",
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "published_at": "2026-12-02T00:00:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
    "source": "openai",
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
    "published_at": "2026-12-01T16:30:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
    "extra": ""
   },
   {
@@ -34769,14 +34659,6 @@
    "url": "https://huggingface.co/facebook/DeFormer",
    "published_at": "2026-12-01T10:15:06.000Z",
    "extra": "downloads=0 likes=0"
-  },
-  {
-   "id": "openrouter:z-ai/glm-5.4",
-   "source": "openrouter",
-   "title": "Z.ai: GLM 5.4",
-   "url": "https://openrouter.ai/z-ai/glm-5.4",
-   "published_at": "2026-12-02T04:47:16+00:00",
-   "extra": "context=1048576"
   },
   {
    "id": "openrouter:amazon/ergo-1.0",
@@ -34819,92 +34701,12 @@
    "extra": "context=1048576"
   },
   {
-   "id": "hn:50729495",
-   "source": "hn",
-   "title": "Show HN: Every visit streams a new webpage",
-   "url": "https://ephemera.streefland.co.uk/",
-   "published_at": "2026-12-02T14:32:36Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50729181",
-   "source": "hn",
-   "title": "Show HN: Glagol – Classic books as short visual novels, in the original text",
-   "url": "https://playglagol.tech/",
-   "published_at": "2026-12-02T14:04:54Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50726873",
-   "source": "hn",
-   "title": "News: Hetzner Inference API",
-   "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
-   "published_at": "2026-12-02T09:08:14Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50723720",
-   "source": "hn",
-   "title": "Show HN: Trace, an iPhone reader with offline text-to-speech",
-   "url": "https://apps.apple.com/us/app/trace-focused-reading/id6806639904",
-   "published_at": "2026-12-02T01:15:36Z",
-   "extra": "points=3"
-  },
-  {
    "id": "hn:50718308",
    "source": "hn",
    "title": "Amazon Ergo",
    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
    "published_at": "2026-12-01T17:47:31Z",
    "extra": "points=3"
-  },
-  {
-   "id": "hn:50731924",
-   "source": "hn",
-   "title": "Show HN: Pine – AI agents that react to events, not just chat",
-   "url": "https://pine.pmnd.re/",
-   "published_at": "2026-12-02T17:01:34Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50731263",
-   "source": "hn",
-   "title": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
-   "url": "https://www.hogbaysoftware.com/writeroom/",
-   "published_at": "2026-12-02T16:22:52Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50729258",
-   "source": "hn",
-   "title": "Show HN: Rodeo – I reverse engineered closed CAD formats to build a browser CAD",
-   "url": "https://rodeo.build/",
-   "published_at": "2026-12-02T14:11:54Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50729129",
-   "source": "hn",
-   "title": "Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases",
-   "url": "https://keyfern.com/",
-   "published_at": "2026-12-02T14:01:26Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50725564",
-   "source": "hn",
-   "title": "Show HN: Modern Stunts. Broderbund's Stunts in Godot with Plugins and Mods",
-   "url": "https://modernstunts.com/",
-   "published_at": "2026-12-02T05:51:16Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "hn:50721462",
-   "source": "hn",
-   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
-   "url": "https://github.com/CeriumHQ/cerium",
-   "published_at": "2026-12-01T21:44:21Z",
-   "extra": "points=1"
   },
   {
    "id": "hn:50718595",
@@ -34945,14 +34747,6 @@
    "url": "https://news.ycombinator.com/item?id=50704470",
    "published_at": "2026-11-30T19:11:06Z",
    "extra": "points=2"
-  },
-  {
-   "id": "hn:50722194",
-   "source": "hn",
-   "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
-   "url": "https://github.com/plexe-ai/pocketeng",
-   "published_at": "2026-12-01T22:52:21Z",
-   "extra": "points=1"
   },
   {
    "id": "hn:50714404",
@@ -35056,6 +34850,414 @@
    "title": "Would increasing ram channel improve speed with freetoken?",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt8ehv/would_increasing_ram_channel_improve_speed_with/",
    "published_at": "2026-09-29T12:10:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/how-we-measure-alignment",
+   "source": "openai",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published_at": "2026-12-03T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/intuit",
+   "source": "openai",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/pillsbury",
+   "source": "openai",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "openai",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published_at": "2026-12-02T20:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "openai",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "published_at": "2026-12-02T20:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "openai",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published_at": "2026-12-02T01:05:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "openai",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/godaddy",
+   "source": "openai",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/momentic",
+   "source": "openai",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "openai",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-post-quantum-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Post Quantum Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "openrouter:minimax/minimax-m4",
+   "source": "openrouter",
+   "title": "MiniMax: MiniMax M4",
+   "url": "https://openrouter.ai/minimax/minimax-m4",
+   "published_at": "2026-12-03T15:24:49+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:~recursive/flint-latest:free",
+   "source": "openrouter",
+   "title": "Recursive: Flint Latest (free)",
+   "url": "https://openrouter.ai/~recursive/flint-latest:free",
+   "published_at": "2026-12-02T23:07:27+00:00",
+   "extra": "context=262144"
+  },
+  {
+   "id": "openrouter:recursive/flint-v1.1:free",
+   "source": "openrouter",
+   "title": "Recursive: Flint 1.1 (free)",
+   "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+   "published_at": "2026-12-02T21:54:25+00:00",
+   "extra": "context=262144"
+  },
+  {
+   "id": "openrouter:z-ai/glm-5.4",
+   "source": "openrouter",
+   "title": "Z.ai: GLM 5.4",
+   "url": "https://openrouter.ai/z-ai/glm-5.4",
+   "published_at": "2026-12-02T04:47:16+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:50746752",
+   "source": "hn",
+   "title": "Show HN: I built a coding agent to learn Harness Engineering",
+   "url": "https://github.com/getagni/agni",
+   "published_at": "2026-12-03T15:01:30Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50729495",
+   "source": "hn",
+   "title": "Show HN: Every visit streams a new webpage",
+   "url": "https://ephemera.streefland.co.uk/",
+   "published_at": "2026-12-02T14:32:36Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50729181",
+   "source": "hn",
+   "title": "Show HN: Glagol – Classic books as short visual novels, in the original text",
+   "url": "https://playglagol.tech/",
+   "published_at": "2026-12-02T14:04:54Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50726873",
+   "source": "hn",
+   "title": "News: Hetzner Inference API",
+   "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
+   "published_at": "2026-12-02T09:08:14Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50726421",
+   "source": "hn",
+   "title": "Flightstead is a share-sheet blogging app for iOS. Self-hosted and open-source",
+   "url": "https://flightstead.com",
+   "published_at": "2026-12-02T08:00:04Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50723720",
+   "source": "hn",
+   "title": "Show HN: Trace, an iPhone reader with offline text-to-speech",
+   "url": "https://apps.apple.com/us/app/trace-focused-reading/id6806639904",
+   "published_at": "2026-12-02T01:15:36Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50742575",
+   "source": "hn",
+   "title": "Tell HN: Laravel Sheets",
+   "url": "https://news.ycombinator.com/item?id=50742575",
+   "published_at": "2026-12-03T08:32:16Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50739595",
+   "source": "hn",
+   "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+   "url": "https://heyatom.ai/",
+   "published_at": "2026-12-03T01:53:54Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50731924",
+   "source": "hn",
+   "title": "Show HN: Pine – AI agents that react to events, not just chat",
+   "url": "https://pine.pmnd.re/",
+   "published_at": "2026-12-02T17:01:34Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50731263",
+   "source": "hn",
+   "title": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
+   "url": "https://www.hogbaysoftware.com/writeroom/",
+   "published_at": "2026-12-02T16:22:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50729258",
+   "source": "hn",
+   "title": "Show HN: Rodeo – I reverse engineered closed CAD formats to build a browser CAD",
+   "url": "https://rodeo.build/",
+   "published_at": "2026-12-02T14:11:54Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50729129",
+   "source": "hn",
+   "title": "Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases",
+   "url": "https://keyfern.com/",
+   "published_at": "2026-12-02T14:01:26Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50725564",
+   "source": "hn",
+   "title": "Show HN: Modern Stunts. Broderbund's Stunts in Godot with Plugins and Mods",
+   "url": "https://modernstunts.com/",
+   "published_at": "2026-12-02T05:51:16Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50721462",
+   "source": "hn",
+   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
+   "url": "https://github.com/CeriumHQ/cerium",
+   "published_at": "2026-12-01T21:44:21Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50747906",
+   "source": "hn",
+   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "published_at": "2026-12-03T16:07:38Z",
+   "extra": "points=8"
+  },
+  {
+   "id": "hn:50747466",
+   "source": "hn",
+   "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+   "url": "https://depthfield.photo/",
+   "published_at": "2026-12-03T15:43:07Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50734547",
+   "source": "hn",
+   "title": "Show HN: MecoFax – Fax over IP SIP web client written from scratch in Rust",
+   "url": "https://github.com/HeyMeco/MecoFax",
+   "published_at": "2026-12-02T19:30:31Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50733633",
+   "source": "hn",
+   "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+   "url": "https://codefloe.com/yeikoff/pipiti",
+   "published_at": "2026-12-02T18:42:39Z",
+   "extra": "points=6"
+  },
+  {
+   "id": "hn:50722194",
+   "source": "hn",
+   "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
+   "url": "https://github.com/plexe-ai/pocketeng",
+   "published_at": "2026-12-01T22:52:21Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt7yp4/distributed_local_agents_benchmark",
+   "source": "reddit",
+   "title": "Distributed Local Agents Benchmark.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt7yp4/distributed_local_agents_benchmark/",
+   "published_at": "2026-09-29T11:48:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wt7e8l/qwen_38_27b_q4_with_100k_context_on_a_16_gb_rx",
+   "source": "reddit",
+   "title": "Qwen 3.8 27B Q4 with 100K context on a 16 GB RX 7800 XT guide",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wt7e8l/qwen_38_27b_q4_with_100k_context_on_a_16_gb_rx/",
+   "published_at": "2026-09-29T11:18:19+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49871553",
+   "source": "hn",
+   "title": "Rene-1: Open-weight classifier sets SOTA on Decision Index (+9 over Jev)",
+   "url": "https://huggingface.co/salfatigroup/rene-1-31b-fp8",
+   "published_at": "2026-09-27T22:42:20Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wfc64h/marmel_090",
+   "source": "reddit",
+   "title": "Marmel 0.9.0",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wfc64h/marmel_090/",
+   "published_at": "2026-09-13T16:23:19+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg7zu/inference_engines_will_become_a_series_of_oneoffs",
+   "source": "reddit",
+   "title": "Inference Engines will become a series of one-offs",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg7zu/inference_engines_will_become_a_series_of_oneoffs/",
+   "published_at": "2026-09-29T17:21:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg1hs/deepseek_harness_app_is_out_now",
+   "source": "reddit",
+   "title": "Deepseek Harness app is out now!!!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg1hs/deepseek_harness_app_is_out_now/",
+   "published_at": "2026-09-29T17:15:12+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtg0vd/glm53_and_the_spread_of_advanced_cyber",
+   "source": "reddit",
+   "title": "GLM-5.3 and the Spread of Advanced Cyber Capabilities \\ Anthropic",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtg0vd/glm53_and_the_spread_of_advanced_cyber/",
+   "published_at": "2026-09-29T17:14:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtenmo/llamacpp_cublas_error_how_to_uninstallreinstall",
+   "source": "reddit",
+   "title": "llama.cpp cublas error, how to uninstall/reinstall properly (Linux Mint)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wtenmo/llamacpp_cublas_error_how_to_uninstallreinstall/",
+   "published_at": "2026-09-29T16:23:51+00:00",
    "extra": ""
   }
  ],
@@ -50189,6 +50391,96 @@
    "extra": "points=3",
    "event_type": "release",
    "summary": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash"
+  },
+  {
+   "id": "hn:50748168",
+   "source": "hn",
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "published_at": "2026-12-03T16:22:57Z",
+   "extra": "points=289",
+   "event_type": "release",
+   "summary": "How Far Behind Are Open-Weight Models?"
+  },
+  {
+   "id": "hn:50748009",
+   "source": "hn",
+   "title": "Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models",
+   "url": "https://verisky.app/sail/",
+   "published_at": "2026-12-03T16:14:13Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models"
+  },
+  {
+   "id": "hn:50746417",
+   "source": "hn",
+   "title": "Frontier Open Weight Model – Amazon Ergo",
+   "url": "https://aws.amazon.com/products/ergo/",
+   "published_at": "2026-12-03T14:40:45Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Frontier Open Weight Model – Amazon Ergo"
+  },
+  {
+   "id": "hn:50745955",
+   "source": "hn",
+   "title": "MiniCPM5-15B-A2.5B is the best open model with <4B active parameters",
+   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+   "published_at": "2026-12-03T14:12:04Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "MiniCPM5-15B-A2.5B is the best open model with <4B active parameters"
+  },
+  {
+   "id": "hn:50748814",
+   "source": "hn",
+   "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+   "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+   "published_at": "2026-12-03T17:02:41Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models"
+  },
+  {
+   "id": "hn:50735572",
+   "source": "hn",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "published_at": "2026-12-02T20:28:54Z",
+   "extra": "points=838",
+   "event_type": "release",
+   "summary": "Anthropic and OpenAI should release their secret internal models"
+  },
+  {
+   "id": "hn:50751347",
+   "source": "hn",
+   "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+   "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+   "published_at": "2026-12-03T19:43:11Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "DeepSeek sets limits on open-source models as global AI safety fears mount"
+  },
+  {
+   "id": "hn:50751269",
+   "source": "hn",
+   "title": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures",
+   "url": "https://github.com/derbaroser-eng/agent-reliability-forensics",
+   "published_at": "2026-12-03T19:36:42Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures"
+  },
+  {
+   "id": "hn:50734498",
+   "source": "hn",
+   "title": "TextCraft: Open-source, text-native RTS engine for LLMs",
+   "url": "https://arxiv.org/abs/2611.41328",
+   "published_at": "2026-12-02T19:28:00Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "TextCraft: Open-source, text-native RTS engine for LLMs"
   }
  ]
 }
