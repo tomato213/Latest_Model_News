@@ -4451,265 +4451,14 @@
   "openrouter:openai/gpt-5.6-cyber": "2026-12-05T02:02:09.259357+00:00",
   "openrouter:anthropic/claude-mythos-5": "2026-12-05T02:02:09.259357+00:00",
   "openrouter:anthropic/claude-mythos-5.1": "2026-12-05T02:02:09.259357+00:00",
-  "hn:50767199": "2026-12-05T02:02:09.548635+00:00"
+  "hn:50767199": "2026-12-05T02:02:09.548635+00:00",
+  "openai:https://openai.com/business/customer-stories/pillsbury": "2026-12-05T10:32:38.118094+00:00",
+  "hf:Qwen/Qwen4-35B-A3B-FP8": "2026-12-05T10:32:38.118094+00:00",
+  "hf:Qwen/Qwen4-35B-A3B": "2026-12-05T10:32:38.118094+00:00",
+  "modelscope:Qwen/Qwen4-35B-A3B": "2026-12-05T10:32:38.118094+00:00",
+  "hn:50704614": "2026-12-05T10:32:38.118094+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgax79/fitting_a_mandelbulb_with_ks3_versus_mlp",
-   "source": "reddit",
-   "title": "Fitting a Mandelbulb with KS3 versus MLP",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgax79/fitting_a_mandelbulb_with_ks3_versus_mlp/",
-   "published_at": "2026-10-26T22:13:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgaupg/nanbeige4333b_q4_on_a_macbook_pro_m5_max_mlxlm_vs",
-   "source": "reddit",
-   "title": "Nanbeige4.3-33B Q4 on a MacBook Pro M5 Max, mlx-lm vs llama.cpp vs Kapitsa, Prefill/Decode 512 to 32K range.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgaupg/nanbeige4333b_q4_on_a_macbook_pro_m5_max_mlxlm_vs/",
-   "published_at": "2026-10-26T22:10:54+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgaapw/gpu_unlocks_fp32_accumulation_why_can_it_be",
-   "source": "reddit",
-   "title": "GPU unlocks (FP32 accumulation): Why can it be unlocked on Turing (RTX 20), Ampere (RTX 30) and Ada (RTX 40) but no consumer Blackwell (RTX 50) and some misconceptions.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgaapw/gpu_unlocks_fp32_accumulation_why_can_it_be/",
-   "published_at": "2026-10-26T21:48:50+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg9cr1/i_built_an_engine_that_runs_qwenflashnext_at",
-   "source": "reddit",
-   "title": "I built an engine that runs Qwen-Flash-Next at nearly 400t/s on cheap(ish) hardware. 3x V100 32GB in an old R740. Originally forked from strata but the engine guts all built for the old Volta generation.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg9cr1/i_built_an_engine_that_runs_qwenflashnext_at/",
-   "published_at": "2026-10-26T21:11:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg78oq/i_now_have_definitive_proofs_that_my_qwen_flash",
-   "source": "reddit",
-   "title": "I now have definitive proofs that my Qwen Flash Next is trying to send something to a remote Chinese server",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg78oq/i_now_have_definitive_proofs_that_my_qwen_flash/",
-   "published_at": "2026-10-26T19:51:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg64zg/my_ai_dungeon_master_app_hit_the_play_store_open",
-   "source": "reddit",
-   "title": "My AI Dungeon Master app hit the Play Store! Open Dungeon Master",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg64zg/my_ai_dungeon_master_app_hit_the_play_store_open/",
-   "published_at": "2026-10-26T19:10:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg5rlx/price_5080_10_days",
-   "source": "reddit",
-   "title": "Price 5080 10 days",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg5rlx/price_5080_10_days/",
-   "published_at": "2026-10-26T18:57:17+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x32aoq/qwen_38_flash_next_working_overtime",
-   "source": "reddit",
-   "title": "Qwen 3.8 Flash Next working overtime",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x32aoq/qwen_38_flash_next_working_overtime/",
-   "published_at": "2026-10-11T07:53:12+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2zs9l/is_there_any_tool_that_converts_the_stt_button_on",
-   "source": "reddit",
-   "title": "Is there any tool that converts the STT button on GBoard to like Whisper Tiny?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2zs9l/is_there_any_tool_that_converts_the_stt_button_on/",
-   "published_at": "2026-10-11T05:20:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2zc0v/2x_3090_3x_3060_potential_smart_and_informed",
-   "source": "reddit",
-   "title": "2x 3090, 3x 3060 potential (smart and informed) future upgrade paths (send help)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2zc0v/2x_3090_3x_3060_potential_smart_and_informed/",
-   "published_at": "2026-10-11T04:54:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2z64z/imagine_m5_ultra_this_nvidia_geforce_rtx_5060",
-   "source": "reddit",
-   "title": "Imagine M5 Ultra + this: NVIDIA GeForce RTX 5060 runs macOS 15 with Metal 3 acceleration through unofficial driver",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2z64z/imagine_m5_ultra_this_nvidia_geforce_rtx_5060/",
-   "published_at": "2026-10-11T04:45:37+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2yv1b/running_next_flash_iq3_xxs_at_70_toks_with_100k",
-   "source": "reddit",
-   "title": "Running Next Flash IQ3_XXS at ~70 tok/s with 100k context or 2 instances of Qwen 3.6 35B A3B IQ4 at ~145 tok/s with 256k all on $500 of ex mining BC-250 boards",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2yv1b/running_next_flash_iq3_xxs_at_70_toks_with_100k/",
-   "published_at": "2026-10-11T04:27:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2xxql/qwen38_flash_next_fixed_my_gnome_extension",
-   "source": "reddit",
-   "title": "Qwen3.8 Flash Next fixed my GNOME extension",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2xxql/qwen38_flash_next_fixed_my_gnome_extension/",
-   "published_at": "2026-10-11T03:36:51+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49671509",
-   "source": "hn",
-   "title": "Show HN: Rust-split – save your tokens on large Rust source files",
-   "url": "https://news.ycombinator.com/item?id=49671509",
-   "published_at": "2026-09-12T12:10:15Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1whnl3i/write_up_on_building_and_improving_reliability_of",
-   "source": "reddit",
-   "title": "Write up on building and improving reliability of agentic harnesses + a big dataset from my work.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1whnl3i/write_up_on_building_and_improving_reliability_of/",
-   "published_at": "2026-09-16T04:59:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnf162/am_i_going_insane_for_thinking_that_these_are_all",
-   "source": "reddit",
-   "title": "Am I going insane for thinking that these are all Bot comments?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnf162/am_i_going_insane_for_thinking_that_these_are_all/",
-   "published_at": "2026-09-22T16:56:04+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnedrc/i_built_a_cachefriendly_context_compacting_plugin",
-   "source": "reddit",
-   "title": "I built a cache-friendly context compacting plugin for OpenCode",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnedrc/i_built_a_cachefriendly_context_compacting_plugin/",
-   "published_at": "2026-09-22T16:32:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnechu/qwen_38_27b_at_3_bpw_on_an_rtx_3060_gsq_vs",
-   "source": "reddit",
-   "title": "Qwen 3.8 27B at ~3 BPW on an RTX 3060: GSQ vs ByteShape IQ3-XXS 2.88BPW",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnechu/qwen_38_27b_at_3_bpw_on_an_rtx_3060_gsq_vs/",
-   "published_at": "2026-09-22T16:31:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnbuuv/dynamic_quantiser_a_way_to_make_your_own_high",
-   "source": "reddit",
-   "title": "Dynamic Quantiser - a way to make your own high quality dynamic quants",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnbuuv/dynamic_quantiser_a_way_to_make_your_own_high/",
-   "published_at": "2026-09-22T14:59:24+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/v7",
-   "source": "openai",
-   "title": "How V7 gives AI agents institutional memory",
-   "url": "https://openai.com/index/v7",
-   "published_at": "2026-09-21T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnf59w/whats_the_deal_with_qwen4_with_ngram",
-   "source": "reddit",
-   "title": "What's the deal with Qwen4 with Ngram",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnf59w/whats_the_deal_with_qwen4_with_ngram/",
-   "published_at": "2026-09-22T17:00:11+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-   "source": "openai",
-   "title": "Expanding OpenAI Academy with new learning paths",
-   "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-   "published_at": "2026-09-21T07:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openrouter:qwen/qwen3.8-omni-flash",
-   "source": "openrouter",
-   "title": "Qwen: Qwen3.8 Omni Flash",
-   "url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
-   "published_at": "2026-09-21T03:05:54+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnhl8e/does_anyone_here_actually_use_qwen_max_after",
-   "source": "reddit",
-   "title": "Does anyone here actually use Qwen Max after being impressed with the 27b?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnhl8e/does_anyone_here_actually_use_qwen_max_after/",
-   "published_at": "2026-09-22T18:26:29+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnhji0/to_my_surprise_i_found_gemma4_much_better_at",
-   "source": "reddit",
-   "title": "To my surprise I found gemma4 much better at tool-calling than Qwen",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnhji0/to_my_surprise_i_found_gemma4_much_better_at/",
-   "published_at": "2026-09-22T18:24:46+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgu90e/need_advice_to_setup_a_voice_mode_chat_agent_on",
-   "source": "reddit",
-   "title": "Need Advice to setup a voice mode chat agent on old laptop",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgu90e/need_advice_to_setup_a_voice_mode_chat_agent_on/",
-   "published_at": "2026-10-27T14:36:31+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgu3ck/rlocalllama_community_benchmarks_glm_53_flash_vs",
-   "source": "reddit",
-   "title": "r/LocalLLaMA Community Benchmarks — GLM 5.3 Flash vs Hy 4 Preview vs MiMo v2.6 Pro",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgu3ck/rlocalllama_community_benchmarks_glm_53_flash_vs/",
-   "published_at": "2026-10-27T14:30:20+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgtgl7/gemma_4_for_video_edition_has_someone_tried",
-   "source": "reddit",
-   "title": "Gemma 4 for video edition, has someone tried something like that already ?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgtgl7/gemma_4_for_video_edition_has_someone_tried/",
-   "published_at": "2026-10-27T14:05:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgtgai/deepseekv41flash1017_for_128gb_macs",
-   "source": "reddit",
-   "title": "DeepSeek-V4.1-Flash-1017 for 128GB Macs",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgtgai/deepseekv41flash1017_for_128gb_macs/",
-   "published_at": "2026-10-27T14:05:06+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgs8hp/4_coding_agents_on_one_rtx_3090_290_toks_total",
-   "source": "reddit",
-   "title": "4 coding agents on one RTX 3090: ~290 tok/s total from a custom CUDA engine for Qwen3.8-27B (3-4x llama-server --parallel)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgs8hp/4_coding_agents_on_one_rtx_3090_290_toks_total/",
-   "published_at": "2026-10-27T13:15:50+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgr76q/is_qwen_35_9b_really_unable_to_do_agentic_work",
-   "source": "reddit",
-   "title": "Is Qwen 3.5 9b really unable to do agentic work?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgr76q/is_qwen_35_9b_really_unable_to_do_agentic_work/",
-   "published_at": "2026-10-27T12:29:15+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgqrex/best_way_to_use_r9700_vs_rtx3060_or_rtx3090_for",
-   "source": "reddit",
-   "title": "Best way to use R9700 vs RTX3060 or RTX3090 for Qwen",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgqrex/best_way_to_use_r9700_vs_rtx3060_or_rtx3090_for/",
-   "published_at": "2026-10-27T12:08:01+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgqkt7/some_people_are_skeptical_of_my_almost_400_tokens",
    "source": "reddit",
@@ -34951,115 +34700,11 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/index/expanding-ai-access-california-government",
-   "source": "openai",
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "published_at": "2026-12-04T16:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "source": "openai",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published_at": "2026-12-04T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/how-we-measure-alignment",
-   "source": "openai",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "published_at": "2026-12-03T12:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/intuit",
-   "source": "openai",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/business/customer-stories/pillsbury",
    "source": "openai",
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
    "url": "https://openai.com/business/customer-stories/pillsbury",
    "published_at": "2026-12-03T08:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
    "extra": ""
   },
   {
@@ -35079,124 +34724,12 @@
    "extra": "downloads=12 likes=2681"
   },
   {
-   "id": "hf:microsoft/Sico-GUI-9B",
-   "source": "hf",
-   "title": "microsoft/Sico-GUI-9B",
-   "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
-   "published_at": "2026-12-04T07:06:55.000Z",
-   "extra": "downloads=0 likes=6"
-  },
-  {
-   "id": "hf:microsoft/Sico-GUI-4B",
-   "source": "hf",
-   "title": "microsoft/Sico-GUI-4B",
-   "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
-   "published_at": "2026-12-04T07:06:52.000Z",
-   "extra": "downloads=0 likes=12"
-  },
-  {
-   "id": "hf:microsoft/Sico-GUI-2B",
-   "source": "hf",
-   "title": "microsoft/Sico-GUI-2B",
-   "url": "https://huggingface.co/microsoft/Sico-GUI-2B",
-   "published_at": "2026-12-04T07:06:50.000Z",
-   "extra": "downloads=0 likes=3"
-  },
-  {
-   "id": "hf:microsoft/Sico-GUI-0.8B",
-   "source": "hf",
-   "title": "microsoft/Sico-GUI-0.8B",
-   "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
-   "published_at": "2026-12-04T07:06:48.000Z",
-   "extra": "downloads=0 likes=4"
-  },
-  {
    "id": "modelscope:Qwen/Qwen4-35B-A3B",
    "source": "modelscope",
    "title": "Qwen4-35B-A3B",
    "url": "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
    "published_at": "2026-12-03T02:27:32+00:00",
    "extra": ""
-  },
-  {
-   "id": "openrouter:stealth/tinsel-alpha",
-   "source": "openrouter",
-   "title": "Tinsel Alpha",
-   "url": "https://openrouter.ai/stealth/tinsel-alpha",
-   "published_at": "2026-12-04T02:40:12+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:qwen/qwen4-35b-a3b",
-   "source": "openrouter",
-   "title": "Qwen: Qwen4 35B A3B",
-   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-   "published_at": "2026-12-04T02:21:08+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:minimax/minimax-m4",
-   "source": "openrouter",
-   "title": "MiniMax: MiniMax M4",
-   "url": "https://openrouter.ai/minimax/minimax-m4",
-   "published_at": "2026-12-03T15:24:49+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "hn:50746752",
-   "source": "hn",
-   "title": "Show HN: I built a coding agent to learn Harness Engineering",
-   "url": "https://github.com/getagni/agni",
-   "published_at": "2026-12-03T15:01:30Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50768327",
-   "source": "hn",
-   "title": "Ask HN: Did Your Agent Escape?",
-   "url": "https://news.ycombinator.com/item?id=50768327",
-   "published_at": "2026-12-04T23:30:52Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50760965",
-   "source": "hn",
-   "title": "Show HN: Unit Converter – keyboard and screen reader friendly",
-   "url": "https://news.ycombinator.com/item?id=50760965",
-   "published_at": "2026-12-04T14:07:55Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50767121",
-   "source": "hn",
-   "title": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
-   "url": "https://losslesslocker.com/",
-   "published_at": "2026-12-04T21:26:37Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50759243",
-   "source": "hn",
-   "title": "Show HN: Maity – Control center and sandboxed runner for coding agent fleets",
-   "url": "https://github.com/oliver-zehentleitner/maity",
-   "published_at": "2026-12-04T11:08:25Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50747906",
-   "source": "hn",
-   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-   "url": "https://github.com/parterburn/even-more-gestures",
-   "published_at": "2026-12-03T16:07:38Z",
-   "extra": "points=8"
-  },
-  {
-   "id": "hn:50747466",
-   "source": "hn",
-   "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
-   "url": "https://depthfield.photo/",
-   "published_at": "2026-12-03T15:43:07Z",
-   "extra": "points=1"
   },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wtwrq5/i_built_a_windows_mcp_server_that_uses_the",
@@ -35420,6 +34953,486 @@
    "title": "Have you gone fully local?",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgazww/have_you_gone_fully_local/",
    "published_at": "2026-10-26T22:16:54+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/expanding-ai-access-california-government",
+   "source": "openai",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published_at": "2026-12-04T16:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "openai",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/how-we-measure-alignment",
+   "source": "openai",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published_at": "2026-12-03T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/intuit",
+   "source": "openai",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:microsoft/Sico-GUI-9B",
+   "source": "hf",
+   "title": "microsoft/Sico-GUI-9B",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+   "published_at": "2026-12-04T07:06:55.000Z",
+   "extra": "downloads=0 likes=6"
+  },
+  {
+   "id": "hf:microsoft/Sico-GUI-4B",
+   "source": "hf",
+   "title": "microsoft/Sico-GUI-4B",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+   "published_at": "2026-12-04T07:06:52.000Z",
+   "extra": "downloads=0 likes=12"
+  },
+  {
+   "id": "hf:microsoft/Sico-GUI-2B",
+   "source": "hf",
+   "title": "microsoft/Sico-GUI-2B",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+   "published_at": "2026-12-04T07:06:50.000Z",
+   "extra": "downloads=0 likes=3"
+  },
+  {
+   "id": "hf:microsoft/Sico-GUI-0.8B",
+   "source": "hf",
+   "title": "microsoft/Sico-GUI-0.8B",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+   "published_at": "2026-12-04T07:06:48.000Z",
+   "extra": "downloads=0 likes=4"
+  },
+  {
+   "id": "openrouter:stealth/tinsel-alpha",
+   "source": "openrouter",
+   "title": "Tinsel Alpha",
+   "url": "https://openrouter.ai/stealth/tinsel-alpha",
+   "published_at": "2026-12-04T02:40:12+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:qwen/qwen4-35b-a3b",
+   "source": "openrouter",
+   "title": "Qwen: Qwen4 35B A3B",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "published_at": "2026-12-04T02:21:08+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:minimax/minimax-m4",
+   "source": "openrouter",
+   "title": "MiniMax: MiniMax M4",
+   "url": "https://openrouter.ai/minimax/minimax-m4",
+   "published_at": "2026-12-03T15:24:49+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "hn:50746752",
+   "source": "hn",
+   "title": "Show HN: I built a coding agent to learn Harness Engineering",
+   "url": "https://github.com/getagni/agni",
+   "published_at": "2026-12-03T15:01:30Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50771681",
+   "source": "hn",
+   "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
+   "url": "https://news.ycombinator.com/item?id=50771681",
+   "published_at": "2026-12-05T09:09:46Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50768327",
+   "source": "hn",
+   "title": "Ask HN: Did Your Agent Escape?",
+   "url": "https://news.ycombinator.com/item?id=50768327",
+   "published_at": "2026-12-04T23:30:52Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50760965",
+   "source": "hn",
+   "title": "Show HN: Unit Converter – keyboard and screen reader friendly",
+   "url": "https://news.ycombinator.com/item?id=50760965",
+   "published_at": "2026-12-04T14:07:55Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50767121",
+   "source": "hn",
+   "title": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
+   "url": "https://losslesslocker.com/",
+   "published_at": "2026-12-04T21:26:37Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50759243",
+   "source": "hn",
+   "title": "Show HN: Maity – Control center and sandboxed runner for coding agent fleets",
+   "url": "https://github.com/oliver-zehentleitner/maity",
+   "published_at": "2026-12-04T11:08:25Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50747906",
+   "source": "hn",
+   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "published_at": "2026-12-03T16:07:38Z",
+   "extra": "points=8"
+  },
+  {
+   "id": "hn:50747466",
+   "source": "hn",
+   "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+   "url": "https://depthfield.photo/",
+   "published_at": "2026-12-03T15:43:07Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgax79/fitting_a_mandelbulb_with_ks3_versus_mlp",
+   "source": "reddit",
+   "title": "Fitting a Mandelbulb with KS3 versus MLP",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgax79/fitting_a_mandelbulb_with_ks3_versus_mlp/",
+   "published_at": "2026-10-26T22:13:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgaupg/nanbeige4333b_q4_on_a_macbook_pro_m5_max_mlxlm_vs",
+   "source": "reddit",
+   "title": "Nanbeige4.3-33B Q4 on a MacBook Pro M5 Max, mlx-lm vs llama.cpp vs Kapitsa, Prefill/Decode 512 to 32K range.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgaupg/nanbeige4333b_q4_on_a_macbook_pro_m5_max_mlxlm_vs/",
+   "published_at": "2026-10-26T22:10:54+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgaapw/gpu_unlocks_fp32_accumulation_why_can_it_be",
+   "source": "reddit",
+   "title": "GPU unlocks (FP32 accumulation): Why can it be unlocked on Turing (RTX 20), Ampere (RTX 30) and Ada (RTX 40) but no consumer Blackwell (RTX 50) and some misconceptions.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgaapw/gpu_unlocks_fp32_accumulation_why_can_it_be/",
+   "published_at": "2026-10-26T21:48:50+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg9cr1/i_built_an_engine_that_runs_qwenflashnext_at",
+   "source": "reddit",
+   "title": "I built an engine that runs Qwen-Flash-Next at nearly 400t/s on cheap(ish) hardware. 3x V100 32GB in an old R740. Originally forked from strata but the engine guts all built for the old Volta generation.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg9cr1/i_built_an_engine_that_runs_qwenflashnext_at/",
+   "published_at": "2026-10-26T21:11:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg78oq/i_now_have_definitive_proofs_that_my_qwen_flash",
+   "source": "reddit",
+   "title": "I now have definitive proofs that my Qwen Flash Next is trying to send something to a remote Chinese server",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg78oq/i_now_have_definitive_proofs_that_my_qwen_flash/",
+   "published_at": "2026-10-26T19:51:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg64zg/my_ai_dungeon_master_app_hit_the_play_store_open",
+   "source": "reddit",
+   "title": "My AI Dungeon Master app hit the Play Store! Open Dungeon Master",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg64zg/my_ai_dungeon_master_app_hit_the_play_store_open/",
+   "published_at": "2026-10-26T19:10:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xg5rlx/price_5080_10_days",
+   "source": "reddit",
+   "title": "Price 5080 10 days",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xg5rlx/price_5080_10_days/",
+   "published_at": "2026-10-26T18:57:17+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x32aoq/qwen_38_flash_next_working_overtime",
+   "source": "reddit",
+   "title": "Qwen 3.8 Flash Next working overtime",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x32aoq/qwen_38_flash_next_working_overtime/",
+   "published_at": "2026-10-11T07:53:12+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2zs9l/is_there_any_tool_that_converts_the_stt_button_on",
+   "source": "reddit",
+   "title": "Is there any tool that converts the STT button on GBoard to like Whisper Tiny?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2zs9l/is_there_any_tool_that_converts_the_stt_button_on/",
+   "published_at": "2026-10-11T05:20:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2zc0v/2x_3090_3x_3060_potential_smart_and_informed",
+   "source": "reddit",
+   "title": "2x 3090, 3x 3060 potential (smart and informed) future upgrade paths (send help)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2zc0v/2x_3090_3x_3060_potential_smart_and_informed/",
+   "published_at": "2026-10-11T04:54:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2z64z/imagine_m5_ultra_this_nvidia_geforce_rtx_5060",
+   "source": "reddit",
+   "title": "Imagine M5 Ultra + this: NVIDIA GeForce RTX 5060 runs macOS 15 with Metal 3 acceleration through unofficial driver",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2z64z/imagine_m5_ultra_this_nvidia_geforce_rtx_5060/",
+   "published_at": "2026-10-11T04:45:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2yv1b/running_next_flash_iq3_xxs_at_70_toks_with_100k",
+   "source": "reddit",
+   "title": "Running Next Flash IQ3_XXS at ~70 tok/s with 100k context or 2 instances of Qwen 3.6 35B A3B IQ4 at ~145 tok/s with 256k all on $500 of ex mining BC-250 boards",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2yv1b/running_next_flash_iq3_xxs_at_70_toks_with_100k/",
+   "published_at": "2026-10-11T04:27:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x2xxql/qwen38_flash_next_fixed_my_gnome_extension",
+   "source": "reddit",
+   "title": "Qwen3.8 Flash Next fixed my GNOME extension",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2xxql/qwen38_flash_next_fixed_my_gnome_extension/",
+   "published_at": "2026-10-11T03:36:51+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49671509",
+   "source": "hn",
+   "title": "Show HN: Rust-split – save your tokens on large Rust source files",
+   "url": "https://news.ycombinator.com/item?id=49671509",
+   "published_at": "2026-09-12T12:10:15Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1whnl3i/write_up_on_building_and_improving_reliability_of",
+   "source": "reddit",
+   "title": "Write up on building and improving reliability of agentic harnesses + a big dataset from my work.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1whnl3i/write_up_on_building_and_improving_reliability_of/",
+   "published_at": "2026-09-16T04:59:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnf162/am_i_going_insane_for_thinking_that_these_are_all",
+   "source": "reddit",
+   "title": "Am I going insane for thinking that these are all Bot comments?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnf162/am_i_going_insane_for_thinking_that_these_are_all/",
+   "published_at": "2026-09-22T16:56:04+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnedrc/i_built_a_cachefriendly_context_compacting_plugin",
+   "source": "reddit",
+   "title": "I built a cache-friendly context compacting plugin for OpenCode",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnedrc/i_built_a_cachefriendly_context_compacting_plugin/",
+   "published_at": "2026-09-22T16:32:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnechu/qwen_38_27b_at_3_bpw_on_an_rtx_3060_gsq_vs",
+   "source": "reddit",
+   "title": "Qwen 3.8 27B at ~3 BPW on an RTX 3060: GSQ vs ByteShape IQ3-XXS 2.88BPW",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnechu/qwen_38_27b_at_3_bpw_on_an_rtx_3060_gsq_vs/",
+   "published_at": "2026-09-22T16:31:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnbuuv/dynamic_quantiser_a_way_to_make_your_own_high",
+   "source": "reddit",
+   "title": "Dynamic Quantiser - a way to make your own high quality dynamic quants",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnbuuv/dynamic_quantiser_a_way_to_make_your_own_high/",
+   "published_at": "2026-09-22T14:59:24+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/v7",
+   "source": "openai",
+   "title": "How V7 gives AI agents institutional memory",
+   "url": "https://openai.com/index/v7",
+   "published_at": "2026-09-21T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnf59w/whats_the_deal_with_qwen4_with_ngram",
+   "source": "reddit",
+   "title": "What's the deal with Qwen4 with Ngram",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnf59w/whats_the_deal_with_qwen4_with_ngram/",
+   "published_at": "2026-09-22T17:00:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
+   "source": "openai",
+   "title": "Expanding OpenAI Academy with new learning paths",
+   "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
+   "published_at": "2026-09-21T07:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:qwen/qwen3.8-omni-flash",
+   "source": "openrouter",
+   "title": "Qwen: Qwen3.8 Omni Flash",
+   "url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
+   "published_at": "2026-09-21T03:05:54+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnhl8e/does_anyone_here_actually_use_qwen_max_after",
+   "source": "reddit",
+   "title": "Does anyone here actually use Qwen Max after being impressed with the 27b?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnhl8e/does_anyone_here_actually_use_qwen_max_after/",
+   "published_at": "2026-09-22T18:26:29+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wnhji0/to_my_surprise_i_found_gemma4_much_better_at",
+   "source": "reddit",
+   "title": "To my surprise I found gemma4 much better at tool-calling than Qwen",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wnhji0/to_my_surprise_i_found_gemma4_much_better_at/",
+   "published_at": "2026-09-22T18:24:46+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgu90e/need_advice_to_setup_a_voice_mode_chat_agent_on",
+   "source": "reddit",
+   "title": "Need Advice to setup a voice mode chat agent on old laptop",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgu90e/need_advice_to_setup_a_voice_mode_chat_agent_on/",
+   "published_at": "2026-10-27T14:36:31+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgu3ck/rlocalllama_community_benchmarks_glm_53_flash_vs",
+   "source": "reddit",
+   "title": "r/LocalLLaMA Community Benchmarks — GLM 5.3 Flash vs Hy 4 Preview vs MiMo v2.6 Pro",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgu3ck/rlocalllama_community_benchmarks_glm_53_flash_vs/",
+   "published_at": "2026-10-27T14:30:20+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgtgl7/gemma_4_for_video_edition_has_someone_tried",
+   "source": "reddit",
+   "title": "Gemma 4 for video edition, has someone tried something like that already ?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgtgl7/gemma_4_for_video_edition_has_someone_tried/",
+   "published_at": "2026-10-27T14:05:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgtgai/deepseekv41flash1017_for_128gb_macs",
+   "source": "reddit",
+   "title": "DeepSeek-V4.1-Flash-1017 for 128GB Macs",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgtgai/deepseekv41flash1017_for_128gb_macs/",
+   "published_at": "2026-10-27T14:05:06+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgs8hp/4_coding_agents_on_one_rtx_3090_290_toks_total",
+   "source": "reddit",
+   "title": "4 coding agents on one RTX 3090: ~290 tok/s total from a custom CUDA engine for Qwen3.8-27B (3-4x llama-server --parallel)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgs8hp/4_coding_agents_on_one_rtx_3090_290_toks_total/",
+   "published_at": "2026-10-27T13:15:50+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgr76q/is_qwen_35_9b_really_unable_to_do_agentic_work",
+   "source": "reddit",
+   "title": "Is Qwen 3.5 9b really unable to do agentic work?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgr76q/is_qwen_35_9b_really_unable_to_do_agentic_work/",
+   "published_at": "2026-10-27T12:29:15+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xgqrex/best_way_to_use_r9700_vs_rtx3060_or_rtx3090_for",
+   "source": "reddit",
+   "title": "Best way to use R9700 vs RTX3060 or RTX3090 for Qwen",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xgqrex/best_way_to_use_r9700_vs_rtx3060_or_rtx3090_for/",
+   "published_at": "2026-10-27T12:08:01+00:00",
    "extra": ""
   }
  ],
