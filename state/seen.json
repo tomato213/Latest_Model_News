@@ -4493,241 +4493,20 @@
   "hn:50796763": "2026-12-07T21:44:56.226759+00:00",
   "openrouter:google/gemini-nano-banana-2.1:batch": "2026-12-08T07:35:31.693509+00:00",
   "openrouter:google/gemini-3.1-flash-lite-image:batch": "2026-12-08T07:35:31.693509+00:00",
-  "hn:50779728": "2026-12-08T07:35:31.693509+00:00"
+  "hn:50779728": "2026-12-08T07:35:31.693509+00:00",
+  "openrouter:amazon/ergo-1.0:tee": "2026-12-08T19:45:09.708102+00:00",
+  "openrouter:qwen/qwen3.8-27b:tee": "2026-12-08T19:45:09.708102+00:00",
+  "openrouter:qwen/qwen3.6-27b:tee": "2026-12-08T19:45:09.708102+00:00",
+  "openrouter:google/gemma-4-31b-it:tee": "2026-12-08T19:45:09.708102+00:00",
+  "openrouter:qwen/qwen3.5-27b:tee": "2026-12-08T19:45:09.708102+00:00",
+  "hn:50784377": "2026-12-08T19:45:09.708102+00:00",
+  "openai:https://openai.com/index/millennium-expands-openai-access": "2026-12-08T19:45:10.101166+00:00",
+  "hn:50812305": "2026-12-08T19:45:10.101166+00:00",
+  "hn:50810320": "2026-12-08T19:45:10.101166+00:00",
+  "hn:50807496": "2026-12-08T19:45:10.101166+00:00",
+  "hn:50808133": "2026-12-08T19:45:10.101166+00:00"
  },
  "pending": [
-  {
-   "id": "openrouter:particle-ai/particle-1",
-   "source": "openrouter",
-   "title": "Particle AI: Particle-1",
-   "url": "https://openrouter.ai/particle-ai/particle-1",
-   "published_at": "2026-10-28T17:18:13+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjdjy0/gemma431bhumanlikechat_20s_improved_human_voice",
-   "source": "reddit",
-   "title": "Gemma-4-31B-Humanlike-Chat: 2.0's improved human voice on official Gemma 4 31B",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjdjy0/gemma431bhumanlikechat_20s_improved_human_voice/",
-   "published_at": "2026-10-30T12:05:50+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcw39/which_freight_forwarder_do_you_use_when",
-   "source": "reddit",
-   "title": "Which freight forwarder do you use when purchasing modded GPUs from China?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcw39/which_freight_forwarder_do_you_use_when/",
-   "published_at": "2026-10-30T11:33:20+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjclj9/official_claude_code_vs_code_extension",
-   "source": "reddit",
-   "title": "Official Claude Code VS Code Extension Compromised to Install Persistent SSH Backdoor",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjclj9/official_claude_code_vs_code_extension/",
-   "published_at": "2026-10-30T11:18:18+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcl4x/inclusionaizwz2_27b9b4b_qwen_finetunes",
-   "source": "reddit",
-   "title": "inclusionAI/ZwZ2 27B/9B/4B (Qwen finetunes)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcl4x/inclusionaizwz2_27b9b4b_qwen_finetunes/",
-   "published_at": "2026-10-30T11:17:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcipv/lfm317b_and_lfm3vl2b_running_fully_offline_on",
-   "source": "reddit",
-   "title": "LFM3-1.7B and LFM3-VL-2B running fully offline on iPhone and Android, plus what it took to export LFM3 to ExecuTorch (open source app)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcipv/lfm317b_and_lfm3vl2b_running_fully_offline_on/",
-   "published_at": "2026-10-30T11:14:06+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjc8q3/paper_multitoken_prediction_done_right_softmtp",
-   "source": "reddit",
-   "title": "[Paper] Multi-Token Prediction Done Right - Soft-MTP",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjc8q3/paper_multitoken_prediction_done_right_softmtp/",
-   "published_at": "2026-10-30T10:59:11+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj9xjh/the_rtx_5080_has_been_removed_from_nvidias",
-   "source": "reddit",
-   "title": "The RTX 5080 Has Been Removed From NVIDIA's Official Marketplace.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj9xjh/the_rtx_5080_has_been_removed_from_nvidias/",
-   "published_at": "2026-10-30T08:38:08+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj8kzn/metatron_v1_nvidias_unified_humanoid_control",
-   "source": "reddit",
-   "title": "Metatron v1: NVIDIA's Unified Humanoid Control Policy for the Unitree G1",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj8kzn/metatron_v1_nvidias_unified_humanoid_control/",
-   "published_at": "2026-10-30T07:09:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj8kuj/ternarybonsai227b_tq1_0_or_gemma_4_12b_it_qat_q4",
-   "source": "reddit",
-   "title": "Ternary-Bonsai-2-27B TQ1_0 or Gemma 4 12B it QAT Q4_K_XL?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj8kuj/ternarybonsai227b_tq1_0_or_gemma_4_12b_it_qat_q4/",
-   "published_at": "2026-10-30T07:09:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj89xx/alpajudge_nvidias_learned_judges_for",
-   "source": "reddit",
-   "title": "AlpaJudge: NVIDIA's Learned Judges for Autonomous-Driving Reasoning",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj89xx/alpajudge_nvidias_learned_judges_for/",
-   "published_at": "2026-10-30T06:50:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj7g31/complete_dell_workstation_with_96gb_nvidia_gpu",
-   "source": "reddit",
-   "title": "Complete Dell workstation with 96GB NVIDIA GPU may cost less than graphics card alone",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj7g31/complete_dell_workstation_with_96gb_nvidia_gpu/",
-   "published_at": "2026-10-30T05:58:01+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj4qi0/guys_i_think_i_found_our_gpus",
-   "source": "reddit",
-   "title": "Guys I think I found our GPUs",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj4qi0/guys_i_think_i_found_our_gpus/",
-   "published_at": "2026-10-30T03:25:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2wjk/the_open_tts_leaderboard_from_hugging_face",
-   "source": "reddit",
-   "title": "The Open TTS Leaderboard from Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2wjk/the_open_tts_leaderboard_from_hugging_face/",
-   "published_at": "2026-10-30T01:55:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in",
-   "source": "reddit",
-   "title": "Reddit will force everyone to log in",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in/",
-   "published_at": "2026-10-30T01:45:51+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2hi1/qwen_38_what_am_i_missing_here",
-   "source": "reddit",
-   "title": "Qwen 3.8 what am I missing here?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2hi1/qwen_38_what_am_i_missing_here/",
-   "published_at": "2026-10-30T01:35:02+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj1gnw/ninfer2080ti22g_now_supports_windowsnative_and_is",
-   "source": "reddit",
-   "title": "NInfer-2080ti-22g now supports Windows-native and is only 0.28 GB",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj1gnw/ninfer2080ti22g_now_supports_windowsnative_and_is/",
-   "published_at": "2026-10-30T00:46:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj182d/10_coding_agents_one_qwen_38_27b_same_llamaserver",
-   "source": "reddit",
-   "title": "10 coding agents, one Qwen 3.8 27B, same llama-server: tokens and cache reuse differ more than pass rates",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj182d/10_coding_agents_one_qwen_38_27b_same_llamaserver/",
-   "published_at": "2026-10-30T00:34:49+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj10ca/updated_discover_ai_an_app_with_51_handson_labs",
-   "source": "reddit",
-   "title": "Updated: Discover AI, an app with 51 hands-on labs for learning how AI works",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj10ca/updated_discover_ai_an_app_with_51_handson_labs/",
-   "published_at": "2026-10-30T00:24:56+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj0w5d/benchmark_tiny_harbor_a_living_3d_island_village",
-   "source": "reddit",
-   "title": "Benchmark: Tiny Harbor, a living 3D island village in three.js (Qwen 3.8 Flash Next)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj0w5d/benchmark_tiny_harbor_a_living_3d_island_village/",
-   "published_at": "2026-10-30T00:19:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xizv2e/open_code_pyhooker_open_code_hookerpy",
-   "source": "reddit",
-   "title": "Open Code PyHooker open_code_hooker.py",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xizv2e/open_code_pyhooker_open_code_hookerpy/",
-   "published_at": "2026-10-29T23:34:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:50276431",
-   "source": "hn",
-   "title": "Show HN: Vu – a new programming language designed for AI. Rust speeds, Py syntax",
-   "url": "https://vulang.org/",
-   "published_at": "2026-10-28T16:35:24Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wobhs6/windows_nvidia_deepseek_harness_smoketest_a_gpu",
-   "source": "reddit",
-   "title": "Windows + NVIDIA + DeepSeek Harness smoke-test a GPU monitor plugin? (local inference)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wobhs6/windows_nvidia_deepseek_harness_smoketest_a_gpu/",
-   "published_at": "2026-09-23T16:53:40+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/priorities-principles-third-party-assessments",
-   "source": "openai",
-   "title": "Priorities and principles for effective third party assessments",
-   "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-   "published_at": "2026-09-22T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wohy4v/selfhosted_control_panel_for_local_ai_on_your_own",
-   "source": "reddit",
-   "title": "Self-hosted control panel for local AI on your own GPU box: run llama.cpp chat models, stable-diffusion.cpp images and audio.cpp speech, music and sound from one browser tab. Instances per GPU, 200+ explained settings, launch previews, VRAM/RAM estimates, benchmarks, build updates, power caps & CLI",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wohy4v/selfhosted_control_panel_for_local_ai_on_your_own/",
-   "published_at": "2026-09-23T20:54:13+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woeeon/rsi_achieved_at_reefrumours_again_lol_and_its",
-   "source": "reddit",
-   "title": "RSI ACHIEVED at Reef(Rumours again lol) and it's open source",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woeeon/rsi_achieved_at_reefrumours_again_lol_and_its/",
-   "published_at": "2026-09-23T18:41:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wod07t/deepseekv4flash0731_at_4050_toks_on_2_radeon_ai",
-   "source": "reddit",
-   "title": "DeepSeek-V4-Flash-0731 at ~40–50 tok/s on 2× Radeon AI PRO R9700 with the affinity engine (prebuilt quant + fixes)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wod07t/deepseekv4flash0731_at_4050_toks_on_2_radeon_ai/",
-   "published_at": "2026-09-23T17:49:14+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49814729",
-   "source": "hn",
-   "title": "Show HN: BuildABrowser (Java) – Passes Acid2, Has CSS Grid and an Android port",
-   "url": "https://buildabrowser.net/",
-   "published_at": "2026-09-23T11:55:45Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "hn:49804387",
-   "source": "hn",
-   "title": "Show HN: WebMCP Registry of Websites That Agents Can Use",
-   "url": "https://www.wmcp.ai/",
-   "published_at": "2026-09-22T16:55:33Z",
-   "extra": "points=1"
-  },
   {
    "id": "hn:49819551",
    "source": "hn",
@@ -35121,115 +34900,11 @@
    "extra": ""
   },
   {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "hf:facebook/memor",
-   "source": "hf",
-   "title": "facebook/memor",
-   "url": "https://huggingface.co/facebook/memor",
-   "published_at": "2026-12-07T11:06:13.000Z",
-   "extra": "downloads=0 likes=0"
-  },
-  {
-   "id": "hn:50799662",
-   "source": "hn",
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "published_at": "2026-12-07T19:49:54Z",
-   "extra": "points=117"
-  },
-  {
    "id": "hn:50797908",
    "source": "hn",
    "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
    "url": "https://memorooms.app",
    "published_at": "2026-12-07T17:31:20Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50797001",
-   "source": "hn",
-   "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
-   "url": "https://isoboard.app/",
-   "published_at": "2026-12-07T16:18:32Z",
    "extra": "points=1"
   },
   {
@@ -35239,22 +34914,6 @@
    "url": "https://thomask.github.io/WaveformQL/",
    "published_at": "2026-12-06T15:07:30Z",
    "extra": "points=3"
-  },
-  {
-   "id": "hn:50797557",
-   "source": "hn",
-   "title": "Show HN: Utter – Offline dictation inside iMessage ($3 once)",
-   "url": "https://useutter.app/",
-   "published_at": "2026-12-07T17:04:15Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50791935",
-   "source": "hn",
-   "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
-   "url": "https://github.com/impizulu/rayclay",
-   "published_at": "2026-12-07T06:42:48Z",
-   "extra": "points=2"
   },
   {
    "id": "hn:50787423",
@@ -35279,14 +34938,6 @@
    "url": "https://agum.com",
    "published_at": "2026-12-06T23:57:47Z",
    "extra": "points=1"
-  },
-  {
-   "id": "hn:50787218",
-   "source": "hn",
-   "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
-   "url": "https://broodagent.com/",
-   "published_at": "2026-12-06T20:11:18Z",
-   "extra": "points=4"
   },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x3sqxc/vectordash_a_full_windows_search_replacement",
@@ -35599,6 +35250,446 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wobk5f/gui_harness_video/",
    "published_at": "2026-09-23T16:55:57+00:00",
    "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "openai",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:google/magenta-realtime-3",
+   "source": "hf",
+   "title": "google/magenta-realtime-3",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "published_at": "2026-12-07T16:20:48.000Z",
+   "extra": "downloads=15 likes=7"
+  },
+  {
+   "id": "hf:facebook/memor",
+   "source": "hf",
+   "title": "facebook/memor",
+   "url": "https://huggingface.co/facebook/memor",
+   "published_at": "2026-12-07T11:06:13.000Z",
+   "extra": "downloads=0 likes=0"
+  },
+  {
+   "id": "openrouter:google/gemini-nano-banana-3",
+   "source": "openrouter",
+   "title": "Google: Nano Banana 3",
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+   "published_at": "2026-12-08T17:02:46+00:00",
+   "extra": "context=131072"
+  },
+  {
+   "id": "openrouter:meta/muse-ember-1.1:free",
+   "source": "openrouter",
+   "title": "Meta: Muse Ember 1.1 (free)",
+   "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+   "published_at": "2026-12-08T14:53:55+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:50805534",
+   "source": "hn",
+   "title": "Taking down Huang was about his support for open-weight AI",
+   "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+   "published_at": "2026-12-08T08:04:41Z",
+   "extra": "points=7"
+  },
+  {
+   "id": "hn:50799662",
+   "source": "hn",
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "published_at": "2026-12-07T19:49:54Z",
+   "extra": "points=117"
+  },
+  {
+   "id": "hn:50813120",
+   "source": "hn",
+   "title": "Ask HN: I'm Concerned about the Asymmetry",
+   "url": "https://news.ycombinator.com/item?id=50813120",
+   "published_at": "2026-12-08T19:20:36Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50810173",
+   "source": "hn",
+   "title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+   "url": "https://aarecords.tech/",
+   "published_at": "2026-12-08T16:09:53Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50808749",
+   "source": "hn",
+   "title": "Ask HN: I'm Burned Out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "published_at": "2026-12-08T14:25:02Z",
+   "extra": "points=374"
+  },
+  {
+   "id": "hn:50808712",
+   "source": "hn",
+   "title": "Show HN: BetterDB – a Valkey/Redis monitor that fixes what it finds",
+   "url": "https://news.ycombinator.com/item?id=50808712",
+   "published_at": "2026-12-08T14:22:43Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50797557",
+   "source": "hn",
+   "title": "Show HN: Utter – Offline dictation inside iMessage ($3 once)",
+   "url": "https://useutter.app/",
+   "published_at": "2026-12-07T17:04:15Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50797001",
+   "source": "hn",
+   "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+   "url": "https://isoboard.app/",
+   "published_at": "2026-12-07T16:18:32Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50791935",
+   "source": "hn",
+   "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
+   "url": "https://github.com/impizulu/rayclay",
+   "published_at": "2026-12-07T06:42:48Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50805977",
+   "source": "hn",
+   "title": "Support of prediction, forecasting, analytical questions",
+   "url": "https://news.ycombinator.com/item?id=50805977",
+   "published_at": "2026-12-08T09:13:19Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50787218",
+   "source": "hn",
+   "title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+   "url": "https://broodagent.com/",
+   "published_at": "2026-12-06T20:11:18Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "openrouter:particle-ai/particle-1",
+   "source": "openrouter",
+   "title": "Particle AI: Particle-1",
+   "url": "https://openrouter.ai/particle-ai/particle-1",
+   "published_at": "2026-10-28T17:18:13+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjdjy0/gemma431bhumanlikechat_20s_improved_human_voice",
+   "source": "reddit",
+   "title": "Gemma-4-31B-Humanlike-Chat: 2.0's improved human voice on official Gemma 4 31B",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjdjy0/gemma431bhumanlikechat_20s_improved_human_voice/",
+   "published_at": "2026-10-30T12:05:50+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcw39/which_freight_forwarder_do_you_use_when",
+   "source": "reddit",
+   "title": "Which freight forwarder do you use when purchasing modded GPUs from China?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcw39/which_freight_forwarder_do_you_use_when/",
+   "published_at": "2026-10-30T11:33:20+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjclj9/official_claude_code_vs_code_extension",
+   "source": "reddit",
+   "title": "Official Claude Code VS Code Extension Compromised to Install Persistent SSH Backdoor",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjclj9/official_claude_code_vs_code_extension/",
+   "published_at": "2026-10-30T11:18:18+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcl4x/inclusionaizwz2_27b9b4b_qwen_finetunes",
+   "source": "reddit",
+   "title": "inclusionAI/ZwZ2 27B/9B/4B (Qwen finetunes)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcl4x/inclusionaizwz2_27b9b4b_qwen_finetunes/",
+   "published_at": "2026-10-30T11:17:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjcipv/lfm317b_and_lfm3vl2b_running_fully_offline_on",
+   "source": "reddit",
+   "title": "LFM3-1.7B and LFM3-VL-2B running fully offline on iPhone and Android, plus what it took to export LFM3 to ExecuTorch (open source app)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjcipv/lfm317b_and_lfm3vl2b_running_fully_offline_on/",
+   "published_at": "2026-10-30T11:14:06+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjc8q3/paper_multitoken_prediction_done_right_softmtp",
+   "source": "reddit",
+   "title": "[Paper] Multi-Token Prediction Done Right - Soft-MTP",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjc8q3/paper_multitoken_prediction_done_right_softmtp/",
+   "published_at": "2026-10-30T10:59:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj9xjh/the_rtx_5080_has_been_removed_from_nvidias",
+   "source": "reddit",
+   "title": "The RTX 5080 Has Been Removed From NVIDIA's Official Marketplace.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj9xjh/the_rtx_5080_has_been_removed_from_nvidias/",
+   "published_at": "2026-10-30T08:38:08+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj8kzn/metatron_v1_nvidias_unified_humanoid_control",
+   "source": "reddit",
+   "title": "Metatron v1: NVIDIA's Unified Humanoid Control Policy for the Unitree G1",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj8kzn/metatron_v1_nvidias_unified_humanoid_control/",
+   "published_at": "2026-10-30T07:09:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj8kuj/ternarybonsai227b_tq1_0_or_gemma_4_12b_it_qat_q4",
+   "source": "reddit",
+   "title": "Ternary-Bonsai-2-27B TQ1_0 or Gemma 4 12B it QAT Q4_K_XL?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj8kuj/ternarybonsai227b_tq1_0_or_gemma_4_12b_it_qat_q4/",
+   "published_at": "2026-10-30T07:09:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj89xx/alpajudge_nvidias_learned_judges_for",
+   "source": "reddit",
+   "title": "AlpaJudge: NVIDIA's Learned Judges for Autonomous-Driving Reasoning",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj89xx/alpajudge_nvidias_learned_judges_for/",
+   "published_at": "2026-10-30T06:50:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj7g31/complete_dell_workstation_with_96gb_nvidia_gpu",
+   "source": "reddit",
+   "title": "Complete Dell workstation with 96GB NVIDIA GPU may cost less than graphics card alone",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj7g31/complete_dell_workstation_with_96gb_nvidia_gpu/",
+   "published_at": "2026-10-30T05:58:01+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj4qi0/guys_i_think_i_found_our_gpus",
+   "source": "reddit",
+   "title": "Guys I think I found our GPUs",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj4qi0/guys_i_think_i_found_our_gpus/",
+   "published_at": "2026-10-30T03:25:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2wjk/the_open_tts_leaderboard_from_hugging_face",
+   "source": "reddit",
+   "title": "The Open TTS Leaderboard from Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2wjk/the_open_tts_leaderboard_from_hugging_face/",
+   "published_at": "2026-10-30T01:55:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in",
+   "source": "reddit",
+   "title": "Reddit will force everyone to log in",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in/",
+   "published_at": "2026-10-30T01:45:51+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj2hi1/qwen_38_what_am_i_missing_here",
+   "source": "reddit",
+   "title": "Qwen 3.8 what am I missing here?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj2hi1/qwen_38_what_am_i_missing_here/",
+   "published_at": "2026-10-30T01:35:02+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj1gnw/ninfer2080ti22g_now_supports_windowsnative_and_is",
+   "source": "reddit",
+   "title": "NInfer-2080ti-22g now supports Windows-native and is only 0.28 GB",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj1gnw/ninfer2080ti22g_now_supports_windowsnative_and_is/",
+   "published_at": "2026-10-30T00:46:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj182d/10_coding_agents_one_qwen_38_27b_same_llamaserver",
+   "source": "reddit",
+   "title": "10 coding agents, one Qwen 3.8 27B, same llama-server: tokens and cache reuse differ more than pass rates",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj182d/10_coding_agents_one_qwen_38_27b_same_llamaserver/",
+   "published_at": "2026-10-30T00:34:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj10ca/updated_discover_ai_an_app_with_51_handson_labs",
+   "source": "reddit",
+   "title": "Updated: Discover AI, an app with 51 hands-on labs for learning how AI works",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj10ca/updated_discover_ai_an_app_with_51_handson_labs/",
+   "published_at": "2026-10-30T00:24:56+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xj0w5d/benchmark_tiny_harbor_a_living_3d_island_village",
+   "source": "reddit",
+   "title": "Benchmark: Tiny Harbor, a living 3D island village in three.js (Qwen 3.8 Flash Next)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xj0w5d/benchmark_tiny_harbor_a_living_3d_island_village/",
+   "published_at": "2026-10-30T00:19:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xizv2e/open_code_pyhooker_open_code_hookerpy",
+   "source": "reddit",
+   "title": "Open Code PyHooker open_code_hooker.py",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xizv2e/open_code_pyhooker_open_code_hookerpy/",
+   "published_at": "2026-10-29T23:34:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:50276431",
+   "source": "hn",
+   "title": "Show HN: Vu – a new programming language designed for AI. Rust speeds, Py syntax",
+   "url": "https://vulang.org/",
+   "published_at": "2026-10-28T16:35:24Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wobhs6/windows_nvidia_deepseek_harness_smoketest_a_gpu",
+   "source": "reddit",
+   "title": "Windows + NVIDIA + DeepSeek Harness smoke-test a GPU monitor plugin? (local inference)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wobhs6/windows_nvidia_deepseek_harness_smoketest_a_gpu/",
+   "published_at": "2026-09-23T16:53:40+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/priorities-principles-third-party-assessments",
+   "source": "openai",
+   "title": "Priorities and principles for effective third party assessments",
+   "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+   "published_at": "2026-09-22T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wohy4v/selfhosted_control_panel_for_local_ai_on_your_own",
+   "source": "reddit",
+   "title": "Self-hosted control panel for local AI on your own GPU box: run llama.cpp chat models, stable-diffusion.cpp images and audio.cpp speech, music and sound from one browser tab. Instances per GPU, 200+ explained settings, launch previews, VRAM/RAM estimates, benchmarks, build updates, power caps & CLI",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wohy4v/selfhosted_control_panel_for_local_ai_on_your_own/",
+   "published_at": "2026-09-23T20:54:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woeeon/rsi_achieved_at_reefrumours_again_lol_and_its",
+   "source": "reddit",
+   "title": "RSI ACHIEVED at Reef(Rumours again lol) and it's open source",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woeeon/rsi_achieved_at_reefrumours_again_lol_and_its/",
+   "published_at": "2026-09-23T18:41:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wod07t/deepseekv4flash0731_at_4050_toks_on_2_radeon_ai",
+   "source": "reddit",
+   "title": "DeepSeek-V4-Flash-0731 at ~40–50 tok/s on 2× Radeon AI PRO R9700 with the affinity engine (prebuilt quant + fixes)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wod07t/deepseekv4flash0731_at_4050_toks_on_2_radeon_ai/",
+   "published_at": "2026-09-23T17:49:14+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49814729",
+   "source": "hn",
+   "title": "Show HN: BuildABrowser (Java) – Passes Acid2, Has CSS Grid and an Android port",
+   "url": "https://buildabrowser.net/",
+   "published_at": "2026-09-23T11:55:45Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:49804387",
+   "source": "hn",
+   "title": "Show HN: WebMCP Registry of Websites That Agents Can Use",
+   "url": "https://www.wmcp.ai/",
+   "published_at": "2026-09-22T16:55:33Z",
+   "extra": "points=1"
   }
  ],
  "pending_push": [
@@ -50951,6 +51042,56 @@
    "extra": "points=5",
    "event_type": "release",
    "summary": "Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU"
+  },
+  {
+   "id": "openai:https://openai.com/index/millennium-expands-openai-access",
+   "source": "openai",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "extra": "",
+   "event_type": "release",
+   "summary": "Millennium expands access to OpenAI models and expertise"
+  },
+  {
+   "id": "hn:50812305",
+   "source": "hn",
+   "title": "World Labs Atlas model will be open weights: Reconstruct and generate 3D worlds",
+   "url": "https://twitter.com/theworldlabs/status/2130362451237748764",
+   "published_at": "2026-12-08T18:28:39Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "World Labs Atlas model will be open weights: Reconstruct and generate 3D worlds"
+  },
+  {
+   "id": "hn:50810320",
+   "source": "hn",
+   "title": "Open-weight models don't read PDFs. Their providers do, differently",
+   "url": "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/",
+   "published_at": "2026-12-08T16:19:39Z",
+   "extra": "points=5",
+   "event_type": "release",
+   "summary": "Open-weight models don't read PDFs. Their providers do, differently"
+  },
+  {
+   "id": "hn:50807496",
+   "source": "hn",
+   "title": "Vidu S3 – Open-weights real-time talking avatars and live video editing",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "published_at": "2026-12-08T12:46:42Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Vidu S3 – Open-weights real-time talking avatars and live video editing"
+  },
+  {
+   "id": "hn:50808133",
+   "source": "hn",
+   "title": "A local 14B coding model with tree search outscored a 32B on one RTX 4090",
+   "url": "https://suzukioff.com/blog/agent-mcts-beta-release/",
+   "published_at": "2026-12-08T13:41:14Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "A local 14B coding model with tree search outscored a 32B on one RTX 4090"
   }
  ]
 }
