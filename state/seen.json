@@ -4535,201 +4535,25 @@
   "hn:50829819": "2026-12-10T08:12:56.088432+00:00",
   "hn:50828051": "2026-12-10T08:12:56.088432+00:00",
   "hn:50822260": "2026-12-10T08:12:56.088432+00:00",
-  "hn:50834701": "2026-12-10T08:12:56.088432+00:00"
+  "hn:50834701": "2026-12-10T08:12:56.088432+00:00",
+  "openai:https://openai.com/index/vulnerability-response-with-ai": "2026-12-11T01:57:00.258626+00:00",
+  "openrouter:google/gemini-nano-banana-3": "2026-12-11T01:57:00.258626+00:00",
+  "openrouter:meta/muse-ember-1.1:free": "2026-12-11T01:57:00.258626+00:00",
+  "hn:50813120": "2026-12-11T01:57:00.258626+00:00",
+  "hn:50808749": "2026-12-11T01:57:00.258626+00:00",
+  "hn:50805977": "2026-12-11T01:57:00.258626+00:00",
+  "hn:50846486": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50844697": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50843120": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50842509": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50838343": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50837599": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50836589": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50847319": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50837490": "2026-12-11T01:57:00.766433+00:00",
+  "hn:50835701": "2026-12-11T01:57:00.766433+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wog184/i_optimised_cybertiel_for_my_setup_8_gb_vram",
-   "source": "reddit",
-   "title": "I optimised CyberTiel for my setup (8 GB VRAM laptop 4060 + 16 GB RAM, WIndows) at 131K context.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wog184/i_optimised_cybertiel_for_my_setup_8_gb_vram/",
-   "published_at": "2026-09-23T19:40:53+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wofway/weird_thinking_blocks_in_qwen_flash_next_from",
-   "source": "reddit",
-   "title": "Weird thinking blocks in Qwen Flash Next from time to time",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wofway/weird_thinking_blocks_in_qwen_flash_next_from/",
-   "published_at": "2026-09-23T19:35:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wofivy/built_a_terminal_coding_agent_in_go_would_rather",
-   "source": "reddit",
-   "title": "Built a terminal coding agent in Go — would rather have it torn apart than upvoted",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wofivy/built_a_terminal_coding_agent_in_go_would_rather/",
-   "published_at": "2026-09-23T19:21:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woedly/m5u_base_96gb_inference_numbers_for_q38fn_after",
-   "source": "reddit",
-   "title": "M5U base 96GB inference numbers for Q3.8FN after 112M tokens",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woedly/m5u_base_96gb_inference_numbers_for_q38fn_after/",
-   "published_at": "2026-09-23T18:40:12+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wodf84/applelensvlm9b_hugging_face",
-   "source": "reddit",
-   "title": "apple/LensVLM-9B · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wodf84/applelensvlm9b_hugging_face/",
-   "published_at": "2026-09-23T18:04:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49796998",
-   "source": "hn",
-   "title": "StepFun teases Step 5 Preview, a 600B/27B MoE, open weights coming Oct 15",
-   "url": "https://twitter.com/StepFun_ai/status/2101510462685003786",
-   "published_at": "2026-09-22T05:06:48Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:49795171",
-   "source": "hn",
-   "title": "Show HN: Jevopt: Making intelligent compiler optimisation decisions with Jev",
-   "url": "https://github.com/Ramneet-Singh/jevopt",
-   "published_at": "2026-09-22T00:11:59Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:49818611",
-   "source": "hn",
-   "title": "Show HN: Tenderness – open-source synthetic data generation for VLM/OCR",
-   "url": "https://github.com/paperchase-labs/tenderness",
-   "published_at": "2026-09-23T16:31:01Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:49790833",
-   "source": "hn",
-   "title": "Show HN: Gitstats - your coding stats, private and work repos, no GitHub token",
-   "url": "https://gitstats.org",
-   "published_at": "2026-09-21T17:56:58Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:49786497",
-   "source": "hn",
-   "title": "Show HN: M0saic – deterministic video compiler (CLI, web, desktop)",
-   "url": "https://m0saic.io",
-   "published_at": "2026-09-21T12:36:26Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "openai:https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-   "source": "openai",
-   "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
-   "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-   "published_at": "2026-09-22T12:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woq1yg/what_tps_is_too_slow_for_you",
-   "source": "reddit",
-   "title": "What TPS is too slow for you?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woq1yg/what_tps_is_too_slow_for_you/",
-   "published_at": "2026-09-24T02:49:14+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjzm9q/qwen38_27b_loop_testing_int4_awq_vs_int8",
-   "source": "reddit",
-   "title": "Qwen3.8 27b loop testing int4 awq vs int8",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjzm9q/qwen38_27b_loop_testing_int4_awq_vs_int8/",
-   "published_at": "2026-10-31T03:19:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjzczl/p100_subreddit",
-   "source": "reddit",
-   "title": "P100 Subreddit",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjzczl/p100_subreddit/",
-   "published_at": "2026-10-31T03:05:59+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjz5kn/mingtts_30_x18_faster",
-   "source": "reddit",
-   "title": "Ming-TTS 3.0 x18 Faster",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjz5kn/mingtts_30_x18_faster/",
-   "published_at": "2026-10-31T02:55:21+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjyulm/mixed_amdnvidia_strata",
-   "source": "reddit",
-   "title": "Mixed AMD/NVIDIA Strata",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjyulm/mixed_amdnvidia_strata/",
-   "published_at": "2026-10-31T02:39:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjy973/not_a_smart_man_but_i_think_llamacpp_is_broken",
-   "source": "reddit",
-   "title": "Not a smart man, but i think llama.cpp is broken",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjy973/not_a_smart_man_but_i_think_llamacpp_is_broken/",
-   "published_at": "2026-10-31T02:09:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjy0uv/a_few_predictions_on_qwen4_hc_and_quantization",
-   "source": "reddit",
-   "title": "A few predictions on Qwen4 HC and Quantization while we wait",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjy0uv/a_few_predictions_on_qwen4_hc_and_quantization/",
-   "published_at": "2026-10-31T01:58:21+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjx36m/the_multidimensional_butterfly_effect_what_cohere",
-   "source": "reddit",
-   "title": "The Multidimensional Butterfly Effect: What Cohere Didn't Test on Qwen3.8-Flash-Next",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjx36m/the_multidimensional_butterfly_effect_what_cohere/",
-   "published_at": "2026-10-31T01:12:39+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjx0ez/qwen38flashnext_on_2x_rtx_5090_with_504_toks",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next on 2x RTX 5090 with 504 tok/s decode: QEngine 1.3.1 decodes ~1.5-1.9x faster than the next-best engine I've tried (numbers, caveats, and what still bites)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjx0ez/qwen38flashnext_on_2x_rtx_5090_with_504_toks/",
-   "published_at": "2026-10-31T01:09:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwx04/qwen_38_27b_vs_flash_next_for_32gb_vram_and_64gb",
-   "source": "reddit",
-   "title": "qwen 3.8 27b vs flash next for 32gb vram and 64gb ddr. BFCL and Livecodebench",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwx04/qwen_38_27b_vs_flash_next_for_32gb_vram_and_64gb/",
-   "published_at": "2026-10-31T01:04:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when",
-   "source": "reddit",
-   "title": "Fable 5.gguf when?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
-   "published_at": "2026-10-31T01:00:26+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwpra/just_bit_the_bullet_and_got_a_pc_and_installed",
-   "source": "reddit",
-   "title": "Just bit the bullet and got a PC and installed llamacpp right away.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwpra/just_bit_the_bullet_and_got_a_pc_and_installed/",
-   "published_at": "2026-10-31T00:55:05+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjvos0/swarm_of_multiple_qwen38_27b_agents_vs_single",
-   "source": "reddit",
-   "title": "Swarm of Multiple Qwen3.8 27b Agents vs Single Qwen3.8 Flash Next Agent?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjvos0/swarm_of_multiple_qwen38_27b_agents_vs_single/",
-   "published_at": "2026-10-31T00:08:51+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjv5ck/regretting_cheaping_out_on_my_build_what_can_i",
    "source": "reddit",
@@ -35443,107 +35267,11 @@
    "extra": "points=1"
   },
   {
-   "id": "openai:https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "openai",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "published_at": "2026-12-09T16:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "openai",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "published_at": "2026-12-09T09:00:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/index/vulnerability-response-with-ai",
    "source": "openai",
    "title": "Scaling a coordinated response to critical vulnerabilities",
    "url": "https://openai.com/index/vulnerability-response-with-ai",
    "published_at": "2026-12-08T18:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
    "extra": ""
   },
   {
@@ -35569,30 +35297,6 @@
    "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
    "published_at": "2026-12-08T14:53:55+00:00",
    "extra": "context=1048576"
-  },
-  {
-   "id": "hn:50825177",
-   "source": "hn",
-   "title": "Ask HN: Where will open weight AI vs. Big-AI be in 3 years?",
-   "url": "https://news.ycombinator.com/item?id=50825177",
-   "published_at": "2026-12-09T16:57:41Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50826157",
-   "source": "hn",
-   "title": "Show HN: Extry, independent newsletters, blogs and webcomics sorted by topic",
-   "url": "https://extry.ai",
-   "published_at": "2026-12-09T18:07:29Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50824680",
-   "source": "hn",
-   "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
-   "url": "https://github.com/partite-ai/mesh",
-   "published_at": "2026-12-09T16:27:13Z",
-   "extra": "points=3"
   },
   {
    "id": "hn:50822627",
@@ -35657,22 +35361,6 @@
    "url": "https://github.com/SidKook/lomenett",
    "published_at": "2026-12-10T01:18:28Z",
    "extra": "points=2"
-  },
-  {
-   "id": "hn:50823351",
-   "source": "hn",
-   "title": "Show HN: Decypher Hunt – An Autonomous Software Vulnerability Detector",
-   "url": "https://neuvem.io/demo/",
-   "published_at": "2026-12-09T14:58:17Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50819341",
-   "source": "hn",
-   "title": "Show HN: Tired of AI Coding Rate Limits? Here is an opensource solution",
-   "url": "https://news.ycombinator.com/item?id=50819341",
-   "published_at": "2026-12-09T06:57:42Z",
-   "extra": "points=1"
   },
   {
    "id": "hn:50818566",
@@ -35832,6 +35520,406 @@
    "title": "Please Google, for the love of God.",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wogfjx/please_google_for_the_love_of_god/",
    "published_at": "2026-09-23T19:56:04+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "openai",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published_at": "2026-12-10T15:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/honoring-human-rights-defenders",
+   "source": "openai",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/policies/au-privacy-information",
+   "source": "openai",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published_at": "2026-12-10T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "openai",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "openai",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published_at": "2026-12-09T16:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "openai",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published_at": "2026-12-09T09:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hn:50840669",
+   "source": "hn",
+   "title": "Trace Act Would Put KYC on Open-Weight AI Downloads",
+   "url": "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads",
+   "published_at": "2026-12-10T16:50:37Z",
+   "extra": "points=8"
+  },
+  {
+   "id": "hn:50836504",
+   "source": "hn",
+   "title": "Show HN: Mapping official rent data for the US and globally, back to 2006",
+   "url": "https://seek.rent",
+   "published_at": "2026-12-10T11:03:59Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50825177",
+   "source": "hn",
+   "title": "Ask HN: Where will open weight AI vs. Big-AI be in 3 years?",
+   "url": "https://news.ycombinator.com/item?id=50825177",
+   "published_at": "2026-12-09T16:57:41Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50844795",
+   "source": "hn",
+   "title": "Show HN: Using Jev to make Christmas cards",
+   "url": "https://news.ycombinator.com/item?id=50844795",
+   "published_at": "2026-12-10T21:28:09Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50840628",
+   "source": "hn",
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "published_at": "2026-12-10T16:47:56Z",
+   "extra": "points=48"
+  },
+  {
+   "id": "hn:50826157",
+   "source": "hn",
+   "title": "Show HN: Extry, independent newsletters, blogs and webcomics sorted by topic",
+   "url": "https://extry.ai",
+   "published_at": "2026-12-09T18:07:29Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50824680",
+   "source": "hn",
+   "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+   "url": "https://github.com/partite-ai/mesh",
+   "published_at": "2026-12-09T16:27:13Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50823351",
+   "source": "hn",
+   "title": "Show HN: Decypher Hunt – An Autonomous Software Vulnerability Detector",
+   "url": "https://neuvem.io/demo/",
+   "published_at": "2026-12-09T14:58:17Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50819341",
+   "source": "hn",
+   "title": "Show HN: Tired of AI Coding Rate Limits? Here is an opensource solution",
+   "url": "https://news.ycombinator.com/item?id=50819341",
+   "published_at": "2026-12-09T06:57:42Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wog184/i_optimised_cybertiel_for_my_setup_8_gb_vram",
+   "source": "reddit",
+   "title": "I optimised CyberTiel for my setup (8 GB VRAM laptop 4060 + 16 GB RAM, WIndows) at 131K context.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wog184/i_optimised_cybertiel_for_my_setup_8_gb_vram/",
+   "published_at": "2026-09-23T19:40:53+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wofway/weird_thinking_blocks_in_qwen_flash_next_from",
+   "source": "reddit",
+   "title": "Weird thinking blocks in Qwen Flash Next from time to time",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wofway/weird_thinking_blocks_in_qwen_flash_next_from/",
+   "published_at": "2026-09-23T19:35:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wofivy/built_a_terminal_coding_agent_in_go_would_rather",
+   "source": "reddit",
+   "title": "Built a terminal coding agent in Go — would rather have it torn apart than upvoted",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wofivy/built_a_terminal_coding_agent_in_go_would_rather/",
+   "published_at": "2026-09-23T19:21:47+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woedly/m5u_base_96gb_inference_numbers_for_q38fn_after",
+   "source": "reddit",
+   "title": "M5U base 96GB inference numbers for Q3.8FN after 112M tokens",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woedly/m5u_base_96gb_inference_numbers_for_q38fn_after/",
+   "published_at": "2026-09-23T18:40:12+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wodf84/applelensvlm9b_hugging_face",
+   "source": "reddit",
+   "title": "apple/LensVLM-9B · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wodf84/applelensvlm9b_hugging_face/",
+   "published_at": "2026-09-23T18:04:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49796998",
+   "source": "hn",
+   "title": "StepFun teases Step 5 Preview, a 600B/27B MoE, open weights coming Oct 15",
+   "url": "https://twitter.com/StepFun_ai/status/2101510462685003786",
+   "published_at": "2026-09-22T05:06:48Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:49795171",
+   "source": "hn",
+   "title": "Show HN: Jevopt: Making intelligent compiler optimisation decisions with Jev",
+   "url": "https://github.com/Ramneet-Singh/jevopt",
+   "published_at": "2026-09-22T00:11:59Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:49818611",
+   "source": "hn",
+   "title": "Show HN: Tenderness – open-source synthetic data generation for VLM/OCR",
+   "url": "https://github.com/paperchase-labs/tenderness",
+   "published_at": "2026-09-23T16:31:01Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:49790833",
+   "source": "hn",
+   "title": "Show HN: Gitstats - your coding stats, private and work repos, no GitHub token",
+   "url": "https://gitstats.org",
+   "published_at": "2026-09-21T17:56:58Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:49786497",
+   "source": "hn",
+   "title": "Show HN: M0saic – deterministic video compiler (CLI, web, desktop)",
+   "url": "https://m0saic.io",
+   "published_at": "2026-09-21T12:36:26Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "openai:https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+   "source": "openai",
+   "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
+   "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+   "published_at": "2026-09-22T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1woq1yg/what_tps_is_too_slow_for_you",
+   "source": "reddit",
+   "title": "What TPS is too slow for you?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1woq1yg/what_tps_is_too_slow_for_you/",
+   "published_at": "2026-09-24T02:49:14+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjzm9q/qwen38_27b_loop_testing_int4_awq_vs_int8",
+   "source": "reddit",
+   "title": "Qwen3.8 27b loop testing int4 awq vs int8",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjzm9q/qwen38_27b_loop_testing_int4_awq_vs_int8/",
+   "published_at": "2026-10-31T03:19:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjzczl/p100_subreddit",
+   "source": "reddit",
+   "title": "P100 Subreddit",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjzczl/p100_subreddit/",
+   "published_at": "2026-10-31T03:05:59+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjz5kn/mingtts_30_x18_faster",
+   "source": "reddit",
+   "title": "Ming-TTS 3.0 x18 Faster",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjz5kn/mingtts_30_x18_faster/",
+   "published_at": "2026-10-31T02:55:21+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjyulm/mixed_amdnvidia_strata",
+   "source": "reddit",
+   "title": "Mixed AMD/NVIDIA Strata",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjyulm/mixed_amdnvidia_strata/",
+   "published_at": "2026-10-31T02:39:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjy973/not_a_smart_man_but_i_think_llamacpp_is_broken",
+   "source": "reddit",
+   "title": "Not a smart man, but i think llama.cpp is broken",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjy973/not_a_smart_man_but_i_think_llamacpp_is_broken/",
+   "published_at": "2026-10-31T02:09:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjy0uv/a_few_predictions_on_qwen4_hc_and_quantization",
+   "source": "reddit",
+   "title": "A few predictions on Qwen4 HC and Quantization while we wait",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjy0uv/a_few_predictions_on_qwen4_hc_and_quantization/",
+   "published_at": "2026-10-31T01:58:21+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjx36m/the_multidimensional_butterfly_effect_what_cohere",
+   "source": "reddit",
+   "title": "The Multidimensional Butterfly Effect: What Cohere Didn't Test on Qwen3.8-Flash-Next",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjx36m/the_multidimensional_butterfly_effect_what_cohere/",
+   "published_at": "2026-10-31T01:12:39+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjx0ez/qwen38flashnext_on_2x_rtx_5090_with_504_toks",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next on 2x RTX 5090 with 504 tok/s decode: QEngine 1.3.1 decodes ~1.5-1.9x faster than the next-best engine I've tried (numbers, caveats, and what still bites)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjx0ez/qwen38flashnext_on_2x_rtx_5090_with_504_toks/",
+   "published_at": "2026-10-31T01:09:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwx04/qwen_38_27b_vs_flash_next_for_32gb_vram_and_64gb",
+   "source": "reddit",
+   "title": "qwen 3.8 27b vs flash next for 32gb vram and 64gb ddr. BFCL and Livecodebench",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwx04/qwen_38_27b_vs_flash_next_for_32gb_vram_and_64gb/",
+   "published_at": "2026-10-31T01:04:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when",
+   "source": "reddit",
+   "title": "Fable 5.gguf when?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
+   "published_at": "2026-10-31T01:00:26+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjwpra/just_bit_the_bullet_and_got_a_pc_and_installed",
+   "source": "reddit",
+   "title": "Just bit the bullet and got a PC and installed llamacpp right away.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwpra/just_bit_the_bullet_and_got_a_pc_and_installed/",
+   "published_at": "2026-10-31T00:55:05+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xjvos0/swarm_of_multiple_qwen38_27b_agents_vs_single",
+   "source": "reddit",
+   "title": "Swarm of Multiple Qwen3.8 27b Agents vs Single Qwen3.8 Flash Next Agent?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjvos0/swarm_of_multiple_qwen38_27b_agents_vs_single/",
+   "published_at": "2026-10-31T00:08:51+00:00",
    "extra": ""
   }
  ],
@@ -51395,6 +51483,106 @@
    "extra": "points=1",
    "event_type": "release",
    "summary": "Show HN: Use open source LLMs on your phone offline"
+  },
+  {
+   "id": "hn:50846486",
+   "source": "hn",
+   "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+   "url": "https://ideogram.ai/models/4.6-dev/",
+   "published_at": "2026-12-10T23:50:54Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Ideogram 4.6 Dev: Open-Weights Image Editing Model"
+  },
+  {
+   "id": "hn:50844697",
+   "source": "hn",
+   "title": "Trace Act: Bill Would Make Hugging Face and GitHub Verify Model Users",
+   "url": "https://explainx.ai/blog/trace-act-gottheimer-moolenaar-open-weight-model-kyc-hugging-face-github-claimed-vs-verified-december-2026",
+   "published_at": "2026-12-10T21:21:18Z",
+   "extra": "points=6",
+   "event_type": "release",
+   "summary": "Trace Act: Bill Would Make Hugging Face and GitHub Verify Model Users"
+  },
+  {
+   "id": "hn:50843120",
+   "source": "hn",
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "published_at": "2026-12-10T19:37:37Z",
+   "extra": "points=164",
+   "event_type": "release",
+   "summary": "Grafana introduces open-weight models for Observability"
+  },
+  {
+   "id": "hn:50842509",
+   "source": "hn",
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "published_at": "2026-12-10T18:59:11Z",
+   "extra": "points=177",
+   "event_type": "release",
+   "summary": "Two House bills target open-weight AI with KYC checks and weight-release bans"
+  },
+  {
+   "id": "hn:50838343",
+   "source": "hn",
+   "title": "Show HN: 24M open-weight on-device voice ASR and MT models for any device",
+   "url": "https://huggingface.co/voxnexusai",
+   "published_at": "2026-12-10T14:03:02Z",
+   "extra": "points=3",
+   "event_type": "release",
+   "summary": "Show HN: 24M open-weight on-device voice ASR and MT models for any device"
+  },
+  {
+   "id": "hn:50837599",
+   "source": "hn",
+   "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+   "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
+   "published_at": "2026-12-10T12:58:31Z",
+   "extra": "points=4",
+   "event_type": "release",
+   "summary": "Bipartisan bill would require KYC checks for users of open-weight AI models"
+  },
+  {
+   "id": "hn:50836589",
+   "source": "hn",
+   "title": "Ideogram – First open-weight image model for precise edits",
+   "url": "https://ideogram.ai/models/4.6-dev/",
+   "published_at": "2026-12-10T11:12:37Z",
+   "extra": "points=5",
+   "event_type": "release",
+   "summary": "Ideogram – First open-weight image model for precise edits"
+  },
+  {
+   "id": "hn:50847319",
+   "source": "hn",
+   "title": "Latent-X3, a frontier AI model for the challenges that stall drug programs",
+   "url": "https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/",
+   "published_at": "2026-12-11T01:22:00Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Latent-X3, a frontier AI model for the challenges that stall drug programs"
+  },
+  {
+   "id": "hn:50837490",
+   "source": "hn",
+   "title": "Midjourney releases V9 image models",
+   "url": "https://twitter.com/midjourney/status/2130759354194518145",
+   "published_at": "2026-12-10T12:48:18Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Midjourney releases V9 image models"
+  },
+  {
+   "id": "hn:50835701",
+   "source": "hn",
+   "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+   "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+   "published_at": "2026-12-10T09:26:22Z",
+   "extra": "points=4",
+   "event_type": "release",
+   "summary": "DeepSeek sets limits on open-source models as global AI safety fears mount"
   }
  ]
 }
