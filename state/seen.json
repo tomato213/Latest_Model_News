@@ -4643,97 +4643,16 @@
   "hn:50927051": "2026-12-17T00:52:48.380463+00:00",
   "openai:https://openai.com/index/enterprise-ai-in-2027": "2026-12-17T07:07:31.237140+00:00",
   "hn:50901135": "2026-12-17T07:07:31.237140+00:00",
-  "hn:50929977": "2026-12-17T07:07:31.654548+00:00"
+  "hn:50929977": "2026-12-17T07:07:31.654548+00:00",
+  "openai:https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-17T14:35:07.709152+00:00",
+  "hn:50905358": "2026-12-17T14:35:07.709152+00:00",
+  "hn:50905187": "2026-12-17T14:35:07.709152+00:00",
+  "hn:50905062": "2026-12-17T14:35:07.709152+00:00",
+  "hn:50936031": "2026-12-17T14:35:08.040717+00:00",
+  "hn:50932818": "2026-12-17T14:35:08.040717+00:00",
+  "hn:50934156": "2026-12-17T14:35:08.040717+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvrip7/apex_compute_developing_opensource_mesa_vulkan",
-   "source": "reddit",
-   "title": "Apex Compute developing open-source Mesa Vulkan driver for their hardware",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvrip7/apex_compute_developing_opensource_mesa_vulkan/",
-   "published_at": "2026-10-02T11:37:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvrbqc/qwen_38_flash_for_a_single_spark",
-   "source": "reddit",
-   "title": "Qwen 3.8 flash for a single spark",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvrbqc/qwen_38_flash_for_a_single_spark/",
-   "published_at": "2026-10-02T11:27:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvr77c/qwen38flashnext_505bpw_ngram_at_bf16_exl3_on_one",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next (5.05bpw + ngram at bf16) exl3 on one r9700: 863 t/s prefill and 35 t/s decode at 230k context (256k max), is that ok or am i missing something?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvr77c/qwen38flashnext_505bpw_ngram_at_bf16_exl3_on_one/",
-   "published_at": "2026-10-02T11:19:52+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvq3xb/merve_needs_to_help_pewdiepie",
-   "source": "reddit",
-   "title": "merve needs to help pewdiepie",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvq3xb/merve_needs_to_help_pewdiepie/",
-   "published_at": "2026-10-02T10:17:02+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvpjoi/have_you_tried_generating_video_with_muse_13_free",
-   "source": "reddit",
-   "title": "Have you tried generating video with muse 1.3 free on opencode ?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvpjoi/have_you_tried_generating_video_with_muse_13_free/",
-   "published_at": "2026-10-02T09:42:18+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvondv/best_40b_alternatives_to_qwendeepseek_for_1",
-   "source": "reddit",
-   "title": "best <40B alternatives to Qwen/Deepseek for (1) Coding (2) Long document QA test",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvondv/best_40b_alternatives_to_qwendeepseek_for_1/",
-   "published_at": "2026-10-02T08:44:17+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvntrm/mirostat",
-   "source": "reddit",
-   "title": "Mirostat?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvntrm/mirostat/",
-   "published_at": "2026-10-02T07:49:13+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvns80/i_benchmarked_jev_against_4_local_llms_on_rtx5070",
-   "source": "reddit",
-   "title": "I benchmarked Jev against 4 local LLMs on RTX5070 12GB - amazing.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvns80/i_benchmarked_jev_against_4_local_llms_on_rtx5070/",
-   "published_at": "2026-10-02T07:46:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvmps7/i_built_a_crossclient_ai_memory_hub_23_ai_coding",
-   "source": "reddit",
-   "title": "I built a cross-client AI memory hub — 23 AI coding agents sharing one SQLite file (local-first, no cloud)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvmps7/i_built_a_crossclient_ai_memory_hub_23_ai_coding/",
-   "published_at": "2026-10-02T06:37:29+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvlucy/latest_gemini_4_is_distilled_from_glm_53_or_did",
-   "source": "reddit",
-   "title": "Latest Gemini 4 is distilled from GLM 5.3 (or did they just finetuned it? :D)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvlucy/latest_gemini_4_is_distilled_from_glm_53_or_did/",
-   "published_at": "2026-10-02T05:43:46+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wviu99/rtx_5090_rtx_5070_ti_not_well_thought_out",
-   "source": "reddit",
-   "title": "RTX 5090 & RTX 5070 Ti not well thought out",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wviu99/rtx_5090_rtx_5070_ti_not_well_thought_out/",
-   "published_at": "2026-10-02T02:56:12+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wviphh/update_on_the_monstrosity_6_bc250_board_cluster",
    "source": "reddit",
@@ -36191,300 +36110,12 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "source": "openai",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "source": "openai",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "openai",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/the-judgement-bubble",
-   "source": "openai",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/business/customer-stories/meesho-code-review-codex",
    "source": "openai",
    "title": "How Meesho lets AI clear low-risk pull requests",
    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "published_at": "2026-12-15T08:00:00+00:00",
    "extra": ""
-  },
-  {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:risk-report-updates",
-   "source": "anthropic",
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:disrupting-deceptive-recruitment-russia",
-   "source": "anthropic",
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:policy-principles-embedded-evaluators",
-   "source": "anthropic",
-   "title": "Policy Principles Embedded Evaluators",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "hf:facebook/MetaTextRecommender",
-   "source": "hf",
-   "title": "facebook/MetaTextRecommender",
-   "url": "https://huggingface.co/facebook/MetaTextRecommender",
-   "published_at": "2026-12-16T04:27:50.000Z",
-   "extra": "downloads=0 likes=3"
-  },
-  {
-   "id": "openrouter:google/lyria-4",
-   "source": "openrouter",
-   "title": "Google: Lyria 4",
-   "url": "https://openrouter.ai/google/lyria-4",
-   "published_at": "2026-12-15T23:07:58+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:juice/juice-1",
-   "source": "openrouter",
-   "title": "MagicPath: Juice 1",
-   "url": "https://openrouter.ai/juice/juice-1",
-   "published_at": "2026-12-15T21:00:14+00:00",
-   "extra": "context=32000"
-  },
-  {
-   "id": "openrouter:scaledown/toolcall-fast:free",
-   "source": "openrouter",
-   "title": "ScaleDown: Toolcall Fast (free)",
-   "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
-   "published_at": "2026-12-15T17:48:18+00:00",
-   "extra": "context=100000"
-  },
-  {
-   "id": "hn:50922103",
-   "source": "hn",
-   "title": "NEVERMIND",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "published_at": "2026-12-16T16:44:26Z",
-   "extra": "points=5"
-  },
-  {
-   "id": "hn:50913048",
-   "source": "hn",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "published_at": "2026-12-16T00:36:57Z",
-   "extra": "points=705"
-  },
-  {
-   "id": "hn:50908392",
-   "source": "hn",
-   "title": "A company big enough for an HR department is big enough for a cybersecurity team",
-   "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
-   "published_at": "2026-12-15T18:06:18Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50906437",
-   "source": "hn",
-   "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
-   "url": "https://github.com/mrgeorge/authentic",
-   "published_at": "2026-12-15T15:52:50Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50927494",
-   "source": "hn",
-   "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
-   "url": "https://github.com/Mudb0y/clarus",
-   "published_at": "2026-12-16T22:55:11Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50927366",
-   "source": "hn",
-   "title": "What If Your Markdown Files Were a Graph Database?",
-   "url": "https://lyonwj.com/blog/relate-markdown-mode",
-   "published_at": "2026-12-16T22:42:34Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50926504",
-   "source": "hn",
-   "title": "Show HN: Desktop and Bot Play with Aether Summon",
-   "url": "https://news.ycombinator.com/item?id=50926504",
-   "published_at": "2026-12-16T21:32:07Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50921022",
-   "source": "hn",
-   "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
-   "url": "https://helio.mihaicristian.dev/",
-   "published_at": "2026-12-16T15:26:50Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "hn:50910377",
-   "source": "hn",
-   "title": "Manifest – The company for eval-driven development",
-   "url": "https://news.ycombinator.com/item?id=50910377",
-   "published_at": "2026-12-15T20:37:02Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:50909334",
-   "source": "hn",
-   "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor",
-   "url": "https://github.com/aamirabid-org/isolyn",
-   "published_at": "2026-12-15T19:13:16Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50906481",
-   "source": "hn",
-   "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
-   "url": "https://github.com/taoeffect/dez",
-   "published_at": "2026-12-15T15:56:53Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50928922",
-   "source": "hn",
-   "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-   "url": "https://collectivvsa.com/",
-   "published_at": "2026-12-17T01:06:30Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50920818",
-   "source": "hn",
-   "title": "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad",
-   "url": "https://github.com/mathnotes-app/OpenNotes",
-   "published_at": "2026-12-16T15:12:02Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:50916159",
-   "source": "hn",
-   "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
-   "url": "https://goldfish.getalby.com/",
-   "published_at": "2026-12-16T07:39:19Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50910180",
-   "source": "hn",
-   "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
-   "url": "https://terno.app/",
-   "published_at": "2026-12-15T20:20:17Z",
-   "extra": "points=4"
   },
   {
    "id": "hn:50905358",
@@ -36660,6 +36291,462 @@
    "title": "Anyone using Odysseus Harness? (Pewdiepie's Harness)",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvrr69/anyone_using_odysseus_harness_pewdiepies_harness/",
    "published_at": "2026-10-02T11:50:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/perfectted",
+   "source": "openai",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "openai",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "openai",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/the-judgement-bubble",
+   "source": "openai",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "openai",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:disrupting-deceptive-recruitment-russia",
+   "source": "anthropic",
+   "title": "Disrupting Deceptive Recruitment Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:policy-principles-embedded-evaluators",
+   "source": "anthropic",
+   "title": "Policy Principles Embedded Evaluators",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:google/gmr-v4",
+   "source": "hf",
+   "title": "google/gmr-v4",
+   "url": "https://huggingface.co/google/gmr-v4",
+   "published_at": "2026-12-16T11:04:45.000Z",
+   "extra": "downloads=0 likes=14"
+  },
+  {
+   "id": "hf:google/glr-v4",
+   "source": "hf",
+   "title": "google/glr-v4",
+   "url": "https://huggingface.co/google/glr-v4",
+   "published_at": "2026-12-16T11:03:05.000Z",
+   "extra": "downloads=0 likes=13"
+  },
+  {
+   "id": "hf:google/gnm-expression-mapper-v4",
+   "source": "hf",
+   "title": "google/gnm-expression-mapper-v4",
+   "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+   "published_at": "2026-12-16T11:01:30.000Z",
+   "extra": "downloads=0 likes=3"
+  },
+  {
+   "id": "hf:google/gnm-v4",
+   "source": "hf",
+   "title": "google/gnm-v4",
+   "url": "https://huggingface.co/google/gnm-v4",
+   "published_at": "2026-12-15T15:45:16.000Z",
+   "extra": "downloads=0 likes=5"
+  },
+  {
+   "id": "hf:facebook/MetaTextRecommender",
+   "source": "hf",
+   "title": "facebook/MetaTextRecommender",
+   "url": "https://huggingface.co/facebook/MetaTextRecommender",
+   "published_at": "2026-12-16T04:27:50.000Z",
+   "extra": "downloads=0 likes=3"
+  },
+  {
+   "id": "openrouter:google/lyria-4",
+   "source": "openrouter",
+   "title": "Google: Lyria 4",
+   "url": "https://openrouter.ai/google/lyria-4",
+   "published_at": "2026-12-15T23:07:58+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:juice/juice-1",
+   "source": "openrouter",
+   "title": "MagicPath: Juice 1",
+   "url": "https://openrouter.ai/juice/juice-1",
+   "published_at": "2026-12-15T21:00:14+00:00",
+   "extra": "context=32000"
+  },
+  {
+   "id": "openrouter:scaledown/toolcall-fast:free",
+   "source": "openrouter",
+   "title": "ScaleDown: Toolcall Fast (free)",
+   "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+   "published_at": "2026-12-15T17:48:18+00:00",
+   "extra": "context=100000"
+  },
+  {
+   "id": "hn:50936121",
+   "source": "hn",
+   "title": "Show HN: Excalidraw, but with Gravity",
+   "url": "https://modjolt.github.io/excalidraw-gravity/",
+   "published_at": "2026-12-17T14:21:35Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50935747",
+   "source": "hn",
+   "title": "Show HN: TypeRoof – Open-source parametric typography with variable fonts",
+   "url": "https://app.typeroof.org/app/wikipedia/",
+   "published_at": "2026-12-17T13:52:19Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50922103",
+   "source": "hn",
+   "title": "NEVERMIND",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "published_at": "2026-12-16T16:44:26Z",
+   "extra": "points=5"
+  },
+  {
+   "id": "hn:50913048",
+   "source": "hn",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "published_at": "2026-12-16T00:36:57Z",
+   "extra": "points=705"
+  },
+  {
+   "id": "hn:50908392",
+   "source": "hn",
+   "title": "A company big enough for an HR department is big enough for a cybersecurity team",
+   "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
+   "published_at": "2026-12-15T18:06:18Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50906437",
+   "source": "hn",
+   "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
+   "url": "https://github.com/mrgeorge/authentic",
+   "published_at": "2026-12-15T15:52:50Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50934456",
+   "source": "hn",
+   "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+   "url": "https://parfumtracker.app/en",
+   "published_at": "2026-12-17T11:56:19Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50927494",
+   "source": "hn",
+   "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
+   "url": "https://github.com/Mudb0y/clarus",
+   "published_at": "2026-12-16T22:55:11Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50927366",
+   "source": "hn",
+   "title": "What If Your Markdown Files Were a Graph Database?",
+   "url": "https://lyonwj.com/blog/relate-markdown-mode",
+   "published_at": "2026-12-16T22:42:34Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50926504",
+   "source": "hn",
+   "title": "Show HN: Desktop and Bot Play with Aether Summon",
+   "url": "https://news.ycombinator.com/item?id=50926504",
+   "published_at": "2026-12-16T21:32:07Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50921022",
+   "source": "hn",
+   "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+   "url": "https://helio.mihaicristian.dev/",
+   "published_at": "2026-12-16T15:26:50Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:50910377",
+   "source": "hn",
+   "title": "Manifest – The company for eval-driven development",
+   "url": "https://news.ycombinator.com/item?id=50910377",
+   "published_at": "2026-12-15T20:37:02Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50909334",
+   "source": "hn",
+   "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor",
+   "url": "https://github.com/aamirabid-org/isolyn",
+   "published_at": "2026-12-15T19:13:16Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50906481",
+   "source": "hn",
+   "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
+   "url": "https://github.com/taoeffect/dez",
+   "published_at": "2026-12-15T15:56:53Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50936318",
+   "source": "hn",
+   "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+   "url": "https://github.com/openspans/openspans",
+   "published_at": "2026-12-17T14:33:08Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50933723",
+   "source": "hn",
+   "title": "Show HN: Lamarck – An open-source digital twin of your life",
+   "url": "https://github.com/adiabatichq/lamarck",
+   "published_at": "2026-12-17T10:30:28Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50928922",
+   "source": "hn",
+   "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+   "url": "https://collectivvsa.com/",
+   "published_at": "2026-12-17T01:06:30Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50920818",
+   "source": "hn",
+   "title": "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad",
+   "url": "https://github.com/mathnotes-app/OpenNotes",
+   "published_at": "2026-12-16T15:12:02Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50916159",
+   "source": "hn",
+   "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+   "url": "https://goldfish.getalby.com/",
+   "published_at": "2026-12-16T07:39:19Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50910180",
+   "source": "hn",
+   "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+   "url": "https://terno.app/",
+   "published_at": "2026-12-15T20:20:17Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvrip7/apex_compute_developing_opensource_mesa_vulkan",
+   "source": "reddit",
+   "title": "Apex Compute developing open-source Mesa Vulkan driver for their hardware",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvrip7/apex_compute_developing_opensource_mesa_vulkan/",
+   "published_at": "2026-10-02T11:37:47+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvrbqc/qwen_38_flash_for_a_single_spark",
+   "source": "reddit",
+   "title": "Qwen 3.8 flash for a single spark",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvrbqc/qwen_38_flash_for_a_single_spark/",
+   "published_at": "2026-10-02T11:27:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvr77c/qwen38flashnext_505bpw_ngram_at_bf16_exl3_on_one",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next (5.05bpw + ngram at bf16) exl3 on one r9700: 863 t/s prefill and 35 t/s decode at 230k context (256k max), is that ok or am i missing something?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvr77c/qwen38flashnext_505bpw_ngram_at_bf16_exl3_on_one/",
+   "published_at": "2026-10-02T11:19:52+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvq3xb/merve_needs_to_help_pewdiepie",
+   "source": "reddit",
+   "title": "merve needs to help pewdiepie",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvq3xb/merve_needs_to_help_pewdiepie/",
+   "published_at": "2026-10-02T10:17:02+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvpjoi/have_you_tried_generating_video_with_muse_13_free",
+   "source": "reddit",
+   "title": "Have you tried generating video with muse 1.3 free on opencode ?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvpjoi/have_you_tried_generating_video_with_muse_13_free/",
+   "published_at": "2026-10-02T09:42:18+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvondv/best_40b_alternatives_to_qwendeepseek_for_1",
+   "source": "reddit",
+   "title": "best <40B alternatives to Qwen/Deepseek for (1) Coding (2) Long document QA test",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvondv/best_40b_alternatives_to_qwendeepseek_for_1/",
+   "published_at": "2026-10-02T08:44:17+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvntrm/mirostat",
+   "source": "reddit",
+   "title": "Mirostat?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvntrm/mirostat/",
+   "published_at": "2026-10-02T07:49:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvns80/i_benchmarked_jev_against_4_local_llms_on_rtx5070",
+   "source": "reddit",
+   "title": "I benchmarked Jev against 4 local LLMs on RTX5070 12GB - amazing.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvns80/i_benchmarked_jev_against_4_local_llms_on_rtx5070/",
+   "published_at": "2026-10-02T07:46:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvmps7/i_built_a_crossclient_ai_memory_hub_23_ai_coding",
+   "source": "reddit",
+   "title": "I built a cross-client AI memory hub — 23 AI coding agents sharing one SQLite file (local-first, no cloud)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvmps7/i_built_a_crossclient_ai_memory_hub_23_ai_coding/",
+   "published_at": "2026-10-02T06:37:29+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvlucy/latest_gemini_4_is_distilled_from_glm_53_or_did",
+   "source": "reddit",
+   "title": "Latest Gemini 4 is distilled from GLM 5.3 (or did they just finetuned it? :D)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvlucy/latest_gemini_4_is_distilled_from_glm_53_or_did/",
+   "published_at": "2026-10-02T05:43:46+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wviu99/rtx_5090_rtx_5070_ti_not_well_thought_out",
+   "source": "reddit",
+   "title": "RTX 5090 & RTX 5070 Ti not well thought out",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wviu99/rtx_5090_rtx_5070_ti_not_well_thought_out/",
+   "published_at": "2026-10-02T02:56:12+00:00",
    "extra": ""
   }
  ],
@@ -52583,6 +52670,36 @@
    "extra": "points=29",
    "event_type": "release",
    "summary": "Safe AI bill would make frontier open weight models infeasible [pdf]"
+  },
+  {
+   "id": "hn:50936031",
+   "source": "hn",
+   "title": "Best Open Weight AI Models",
+   "url": "https://vercel.com/i/open-weight-ai-models",
+   "published_at": "2026-12-17T14:15:36Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Best Open Weight AI Models"
+  },
+  {
+   "id": "hn:50932818",
+   "source": "hn",
+   "title": "Matilda Quokka 1. An Australian 40B open-weights reasoning model",
+   "url": "https://maincode.com/research/matilda-quokka",
+   "published_at": "2026-12-17T08:45:18Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Matilda Quokka 1. An Australian 40B open-weights reasoning model"
+  },
+  {
+   "id": "hn:50934156",
+   "source": "hn",
+   "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
+   "url": "https://atacama.sh/app",
+   "published_at": "2026-12-17T11:22:02Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast"
   }
  ]
 }
