@@ -4680,105 +4680,14 @@
   "hn:50920818": "2026-12-18T15:42:15.332374+00:00",
   "hn:50950890": "2026-12-18T15:42:15.698429+00:00",
   "openai:https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T20:27:47.538339+00:00",
-  "hn:50954930": "2026-12-18T20:27:47.538339+00:00"
+  "hn:50954930": "2026-12-18T20:27:47.538339+00:00",
+  "openrouter:moonshotai/kimi-k3:tee": "2026-12-18T23:51:34.033839+00:00",
+  "openrouter:~moonshotai/kimi-latest:tee": "2026-12-18T23:51:34.033839+00:00",
+  "hn:50927494": "2026-12-18T23:51:34.033839+00:00",
+  "hn:50926504": "2026-12-18T23:51:34.033839+00:00",
+  "openai:https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:51:34.721966+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm7yb4/can_i_run_strata_or_similar_with_different_cuda",
-   "source": "reddit",
-   "title": "Can I run Strata or similar with different cuda gen cards? A (16GB v100 and a 12gb 3060)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm7yb4/can_i_run_strata_or_similar_with_different_cuda/",
-   "published_at": "2026-11-02T20:07:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm6hjx/do_we_have_any_benchmarks_on_quality_degradation",
-   "source": "reddit",
-   "title": "Do we have any benchmarks on quality degradation between Basalt, Infernix, Strata(-nvfp4)? Not \"engine go more brr\" benchmarks, exploring wrong avenues fast is worthless.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm6hjx/do_we_have_any_benchmarks_on_quality_degradation/",
-   "published_at": "2026-11-02T19:13:21+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm4y3q/deepseekaidshsuperagentprototype_towards_a_more",
-   "source": "reddit",
-   "title": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm4y3q/deepseekaidshsuperagentprototype_towards_a_more/",
-   "published_at": "2026-11-02T18:19:02+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm3v3s/feat_add_clover_support_by_maphist0_pull_request",
-   "source": "reddit",
-   "title": "feat: add Clover support by Maphist0 · Pull Request #31306 · ggml-org/llama.cpp",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm3v3s/feat_add_clover_support_by_maphist0_pull_request/",
-   "published_at": "2026-11-02T17:40:56+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has",
-   "source": "reddit",
-   "title": "Yet another reason to self host: Anthropic has (again) cut back on reverse engineering tools",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has/",
-   "published_at": "2026-11-02T17:13:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm2hpz/pinokio_remote_all_your_local_ai_from_anywhere",
-   "source": "reddit",
-   "title": "Pinokio Remote -- All your local AI from anywhere",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm2hpz/pinokio_remote_all_your_local_ai_from_anywhere/",
-   "published_at": "2026-11-02T16:52:09+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5mohk/i_built_a_cheap_dual_3090_rig_from_used_parts_but",
-   "source": "reddit",
-   "title": "I built a cheap dual 3090 rig from used parts, but why isn't it much faster?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5mohk/i_built_a_cheap_dual_3090_rig_from_used_parts_but/",
-   "published_at": "2026-10-14T09:25:21+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5ki4t/so_this_is_how_they_do_it_rtx_5090_once_a",
-   "source": "reddit",
-   "title": "So this is how they do it --> RTX 5090, once a consumer gaming card, is now on smugglers’ menu alongside cigarettes",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5ki4t/so_this_is_how_they_do_it_rtx_5090_once_a/",
-   "published_at": "2026-10-14T07:01:05+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5k53h/i_made_a_browser_control_panel_for_upstream",
-   "source": "reddit",
-   "title": "I made a browser control panel for upstream llama.cpp. v0.16 adds local agents that have to quote their sources, and code checks the quotes",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5k53h/i_made_a_browser_control_panel_for_upstream/",
-   "published_at": "2026-10-14T06:38:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5jnbf/nvidias_runai_is_now_apparently_under_apache20",
-   "source": "reddit",
-   "title": "NVIDIA's Run:AI is now apparently under Apache-2.0 license.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5jnbf/nvidias_runai_is_now_apparently_under_apache20/",
-   "published_at": "2026-10-14T06:07:37+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5j48s/train_lora_directly_on_quantized_ggufs_no_pytorch",
-   "source": "reddit",
-   "title": "Train LoRA directly on Quantized GGUFs, no PyTorch, no Parent(FP16) needed, just your GGUF and the data",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5j48s/train_lora_directly_on_quantized_ggufs_no_pytorch/",
-   "published_at": "2026-10-14T05:34:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5j0p7/updated_list_of_official_mcp_servers_300",
-   "source": "reddit",
-   "title": "Updated list of official MCP servers (300+), well-known and widely used projects only",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5j0p7/updated_list_of_official_mcp_servers_300/",
-   "published_at": "2026-10-14T05:28:58+00:00",
-   "extra": ""
-  },
   {
    "id": "hn:50059605",
    "source": "hn",
@@ -36588,6 +36497,110 @@
    "extra": ""
   },
   {
+   "id": "hn:50927494",
+   "source": "hn",
+   "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
+   "url": "https://github.com/Mudb0y/clarus",
+   "published_at": "2026-12-16T22:55:11Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50926504",
+   "source": "hn",
+   "title": "Show HN: Desktop and Bot Play with Aether Summon",
+   "url": "https://news.ycombinator.com/item?id=50926504",
+   "published_at": "2026-12-16T21:32:07Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvutak/local_diffusion_on_gguf_i_wrapped",
+   "source": "reddit",
+   "title": "Local diffusion on GGUF: I wrapped stable-diffusion.cpp in a Vulkan desktop app (FLUX Schnell / Z-Image / Wan on a 6GB laptop GPU, no CUDA)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvutak/local_diffusion_on_gguf_i_wrapped/",
+   "published_at": "2026-10-02T14:10:05+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvt1m4/two_96_gb_ascend_cards_crun_qwen38flashnext",
+   "source": "reddit",
+   "title": "Two 96 GB Ascend cards crun Qwen3.8-flash-next hardware notes, vLLM work, benchmarks, and what is next",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvt1m4/two_96_gb_ascend_cards_crun_qwen38flashnext/",
+   "published_at": "2026-10-02T12:54:04+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvsbck/inference_engineering_for_dummies",
+   "source": "reddit",
+   "title": "Inference Engineering for Dummies",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvsbck/inference_engineering_for_dummies/",
+   "published_at": "2026-10-02T12:18:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvs8va/i_made_my_own_cybersecurity_benchmark_and_ran",
+   "source": "reddit",
+   "title": "I made my own cybersecurity benchmark and ran Qwen3.8 27B, here's how a local model actually does at hacking",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvs8va/i_made_my_own_cybersecurity_benchmark_and_ran/",
+   "published_at": "2026-10-02T12:15:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49913362",
+   "source": "hn",
+   "title": "Show HN: Overboard – Mac agent orchestrator with ship captains that spawn agents",
+   "url": "https://web-production-4f6f5.up.railway.app/",
+   "published_at": "2026-09-30T19:45:26Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:49912969",
+   "source": "hn",
+   "title": "Ask HN: AI revived my durable delay queue project. Is it worth building on?",
+   "url": "https://news.ycombinator.com/item?id=49912969",
+   "published_at": "2026-09-30T19:05:34Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdynzw/token_count_weirdness_ollama_vs_llamacpp_with",
+   "source": "reddit",
+   "title": "Token count weirdness Ollama vs llama.cpp with Opencode",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdynzw/token_count_weirdness_ollama_vs_llamacpp_with/",
+   "published_at": "2026-09-12T01:16:21+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdybqd/old_z6402x_p100s_no_idea",
+   "source": "reddit",
+   "title": "old z640,2x p100's, no idea",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdybqd/old_z6402x_p100s_no_idea/",
+   "published_at": "2026-09-12T01:00:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5o92t/order_m5_ultra_now",
+   "source": "reddit",
+   "title": "Order M5 Ultra Now?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5o92t/order_m5_ultra_now/",
+   "published_at": "2026-10-14T11:01:33+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5o4xn/galaxy_s21_gemma_4_e2b_q3_k_m_qwen3508b_q4_k_m",
+   "source": "reddit",
+   "title": "Galaxy S21 + Gemma 4 E2B Q3_K_M + Qwen3.5-0.8B Q4_K_M: same Amazon task, two different valid carts via structured browser perception",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5o4xn/galaxy_s21_gemma_4_e2b_q3_k_m_qwen3508b_q4_k_m/",
+   "published_at": "2026-10-14T10:54:55+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5nzll/i_made_a_post_about_ram_and_fomo_and_now_i_found",
+   "source": "reddit",
+   "title": "I made a post about RAM and FOMO and now I found a good deal for seconhand RAM",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5nzll/i_made_a_post_about_ram_and_fomo_and_now_i_found/",
+   "published_at": "2026-10-14T10:46:10+00:00",
+   "extra": ""
+  },
+  {
    "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
    "source": "openai",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -36608,6 +36621,14 @@
    "source": "openai",
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/qodo",
+   "source": "openai",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
    "published_at": "2026-12-18T00:00:00+00:00",
    "extra": ""
   },
@@ -36852,6 +36873,14 @@
    "extra": "points=2"
   },
   {
+   "id": "hn:50958895",
+   "source": "hn",
+   "title": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+   "url": "https://news.ycombinator.com/item?id=50958895",
+   "published_at": "2026-12-18T23:23:35Z",
+   "extra": "points=2"
+  },
+  {
    "id": "hn:50956499",
    "source": "hn",
    "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
@@ -36908,22 +36937,6 @@
    "extra": "points=1"
   },
   {
-   "id": "hn:50927494",
-   "source": "hn",
-   "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
-   "url": "https://github.com/Mudb0y/clarus",
-   "published_at": "2026-12-16T22:55:11Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50926504",
-   "source": "hn",
-   "title": "Show HN: Desktop and Bot Play with Aether Summon",
-   "url": "https://news.ycombinator.com/item?id=50926504",
-   "published_at": "2026-12-16T21:32:07Z",
-   "extra": "points=1"
-  },
-  {
    "id": "hn:50950624",
    "source": "hn",
    "title": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
@@ -36964,91 +36977,99 @@
    "extra": "points=2"
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvutak/local_diffusion_on_gguf_i_wrapped",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm7yb4/can_i_run_strata_or_similar_with_different_cuda",
    "source": "reddit",
-   "title": "Local diffusion on GGUF: I wrapped stable-diffusion.cpp in a Vulkan desktop app (FLUX Schnell / Z-Image / Wan on a 6GB laptop GPU, no CUDA)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvutak/local_diffusion_on_gguf_i_wrapped/",
-   "published_at": "2026-10-02T14:10:05+00:00",
+   "title": "Can I run Strata or similar with different cuda gen cards? A (16GB v100 and a 12gb 3060)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm7yb4/can_i_run_strata_or_similar_with_different_cuda/",
+   "published_at": "2026-11-02T20:07:00+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvt1m4/two_96_gb_ascend_cards_crun_qwen38flashnext",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm6hjx/do_we_have_any_benchmarks_on_quality_degradation",
    "source": "reddit",
-   "title": "Two 96 GB Ascend cards crun Qwen3.8-flash-next hardware notes, vLLM work, benchmarks, and what is next",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvt1m4/two_96_gb_ascend_cards_crun_qwen38flashnext/",
-   "published_at": "2026-10-02T12:54:04+00:00",
+   "title": "Do we have any benchmarks on quality degradation between Basalt, Infernix, Strata(-nvfp4)? Not \"engine go more brr\" benchmarks, exploring wrong avenues fast is worthless.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm6hjx/do_we_have_any_benchmarks_on_quality_degradation/",
+   "published_at": "2026-11-02T19:13:21+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvsbck/inference_engineering_for_dummies",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm4y3q/deepseekaidshsuperagentprototype_towards_a_more",
    "source": "reddit",
-   "title": "Inference Engineering for Dummies",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvsbck/inference_engineering_for_dummies/",
-   "published_at": "2026-10-02T12:18:44+00:00",
+   "title": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm4y3q/deepseekaidshsuperagentprototype_towards_a_more/",
+   "published_at": "2026-11-02T18:19:02+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvs8va/i_made_my_own_cybersecurity_benchmark_and_ran",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm3v3s/feat_add_clover_support_by_maphist0_pull_request",
    "source": "reddit",
-   "title": "I made my own cybersecurity benchmark and ran Qwen3.8 27B, here's how a local model actually does at hacking",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvs8va/i_made_my_own_cybersecurity_benchmark_and_ran/",
-   "published_at": "2026-10-02T12:15:13+00:00",
+   "title": "feat: add Clover support by Maphist0 · Pull Request #31306 · ggml-org/llama.cpp",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm3v3s/feat_add_clover_support_by_maphist0_pull_request/",
+   "published_at": "2026-11-02T17:40:56+00:00",
    "extra": ""
   },
   {
-   "id": "hn:49913362",
-   "source": "hn",
-   "title": "Show HN: Overboard – Mac agent orchestrator with ship captains that spawn agents",
-   "url": "https://web-production-4f6f5.up.railway.app/",
-   "published_at": "2026-09-30T19:45:26Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:49912969",
-   "source": "hn",
-   "title": "Ask HN: AI revived my durable delay queue project. Is it worth building on?",
-   "url": "https://news.ycombinator.com/item?id=49912969",
-   "published_at": "2026-09-30T19:05:34Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdynzw/token_count_weirdness_ollama_vs_llamacpp_with",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has",
    "source": "reddit",
-   "title": "Token count weirdness Ollama vs llama.cpp with Opencode",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdynzw/token_count_weirdness_ollama_vs_llamacpp_with/",
-   "published_at": "2026-09-12T01:16:21+00:00",
+   "title": "Yet another reason to self host: Anthropic has (again) cut back on reverse engineering tools",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm33gr/yet_another_reason_to_self_host_anthropic_has/",
+   "published_at": "2026-11-02T17:13:47+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdybqd/old_z6402x_p100s_no_idea",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm2hpz/pinokio_remote_all_your_local_ai_from_anywhere",
    "source": "reddit",
-   "title": "old z640,2x p100's, no idea",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdybqd/old_z6402x_p100s_no_idea/",
-   "published_at": "2026-09-12T01:00:49+00:00",
+   "title": "Pinokio Remote -- All your local AI from anywhere",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm2hpz/pinokio_remote_all_your_local_ai_from_anywhere/",
+   "published_at": "2026-11-02T16:52:09+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5o92t/order_m5_ultra_now",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5mohk/i_built_a_cheap_dual_3090_rig_from_used_parts_but",
    "source": "reddit",
-   "title": "Order M5 Ultra Now?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5o92t/order_m5_ultra_now/",
-   "published_at": "2026-10-14T11:01:33+00:00",
+   "title": "I built a cheap dual 3090 rig from used parts, but why isn't it much faster?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5mohk/i_built_a_cheap_dual_3090_rig_from_used_parts_but/",
+   "published_at": "2026-10-14T09:25:21+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5o4xn/galaxy_s21_gemma_4_e2b_q3_k_m_qwen3508b_q4_k_m",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5ki4t/so_this_is_how_they_do_it_rtx_5090_once_a",
    "source": "reddit",
-   "title": "Galaxy S21 + Gemma 4 E2B Q3_K_M + Qwen3.5-0.8B Q4_K_M: same Amazon task, two different valid carts via structured browser perception",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5o4xn/galaxy_s21_gemma_4_e2b_q3_k_m_qwen3508b_q4_k_m/",
-   "published_at": "2026-10-14T10:54:55+00:00",
+   "title": "So this is how they do it --> RTX 5090, once a consumer gaming card, is now on smugglers’ menu alongside cigarettes",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5ki4t/so_this_is_how_they_do_it_rtx_5090_once_a/",
+   "published_at": "2026-10-14T07:01:05+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5nzll/i_made_a_post_about_ram_and_fomo_and_now_i_found",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5k53h/i_made_a_browser_control_panel_for_upstream",
    "source": "reddit",
-   "title": "I made a post about RAM and FOMO and now I found a good deal for seconhand RAM",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5nzll/i_made_a_post_about_ram_and_fomo_and_now_i_found/",
-   "published_at": "2026-10-14T10:46:10+00:00",
+   "title": "I made a browser control panel for upstream llama.cpp. v0.16 adds local agents that have to quote their sources, and code checks the quotes",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5k53h/i_made_a_browser_control_panel_for_upstream/",
+   "published_at": "2026-10-14T06:38:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5jnbf/nvidias_runai_is_now_apparently_under_apache20",
+   "source": "reddit",
+   "title": "NVIDIA's Run:AI is now apparently under Apache-2.0 license.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5jnbf/nvidias_runai_is_now_apparently_under_apache20/",
+   "published_at": "2026-10-14T06:07:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5j48s/train_lora_directly_on_quantized_ggufs_no_pytorch",
+   "source": "reddit",
+   "title": "Train LoRA directly on Quantized GGUFs, no PyTorch, no Parent(FP16) needed, just your GGUF and the data",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5j48s/train_lora_directly_on_quantized_ggufs_no_pytorch/",
+   "published_at": "2026-10-14T05:34:47+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5j0p7/updated_list_of_official_mcp_servers_300",
+   "source": "reddit",
+   "title": "Updated list of official MCP servers (300+), well-known and widely used projects only",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5j0p7/updated_list_of_official_mcp_servers_300/",
+   "published_at": "2026-10-14T05:28:58+00:00",
    "extra": ""
   }
  ],
@@ -53052,6 +53073,16 @@
    "extra": "points=1",
    "event_type": "release",
    "summary": "Papr Embed Code – open-weight code search models that run offline"
+  },
+  {
+   "id": "openai:https://openai.com/index/faster-inference-with-etched",
+   "source": "openai",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "extra": "",
+   "event_type": "release",
+   "summary": "From better models to faster inference with Etched"
   }
  ]
 }
