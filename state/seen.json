@@ -4662,129 +4662,14 @@
   "hn:50906481": "2026-12-17T19:16:48.808796+00:00",
   "openrouter:juice/juice-1": "2026-12-17T23:01:36.651164+00:00",
   "hn:50910377": "2026-12-17T23:01:36.651164+00:00",
-  "hn:50910180": "2026-12-17T23:01:36.651164+00:00"
+  "hn:50910180": "2026-12-17T23:01:36.651164+00:00",
+  "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-18T02:07:46.397885+00:00",
+  "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-18T02:07:46.397885+00:00",
+  "openrouter:google/lyria-4": "2026-12-18T02:07:46.397885+00:00",
+  "openrouter:deepseek/deepseek-v4.1-flash-1214:tee": "2026-12-18T02:07:46.397885+00:00",
+  "hn:50913048": "2026-12-18T02:07:46.397885+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100",
-   "source": "reddit",
-   "title": "Sorry Sam, my \"quite terrible\" home DRAM is at 100% now: patched Strata to make DeepSeek V4.1 agent sessions start 20× faster on a good old standard gaming GPU, no datacenter required",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100/",
-   "published_at": "2026-11-02T00:44:53+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlj0vy/gmktec_evo_x2_vs_mac_studio_m5_128gb",
-   "source": "reddit",
-   "title": "gmktec evo x2 vs Mac Studio M5 128gb?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlj0vy/gmktec_evo_x2_vs_mac_studio_m5_128gb/",
-   "published_at": "2026-11-02T00:27:26+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlgu8m/benchmarking_qwen_27b_35b_qfn180b_nemotron_bolt",
-   "source": "reddit",
-   "title": "Benchmarking: Qwen 27B, 35B, QFN180B; Nemotron Bolt 74B, Flint40B & Clover 35B (Q4 + KFlash) on MacBook M5 Max 2026 with Kapitsa (Apple Silicon Inference Engine)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlgu8m/benchmarking_qwen_27b_35b_qfn180b_nemotron_bolt/",
-   "published_at": "2026-11-01T22:47:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlfhrd/speedy_is_shockingly_good_for_qwen38_fn",
-   "source": "reddit",
-   "title": "Speedy is shockingly good for qwen3.8 FN",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlfhrd/speedy_is_shockingly_good_for_qwen38_fn/",
-   "published_at": "2026-11-01T21:49:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlec67/getting_incredible_results_with_a_single_rtx",
-   "source": "reddit",
-   "title": "Getting incredible results with a single RTX 3090ti and 128gb of ram. Deepseek-V4.1-Flash-1017 (35 tok/s decode) and Qwen3.8-Flash-Next (130 tok/s decode)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlec67/getting_incredible_results_with_a_single_rtx/",
-   "published_at": "2026-11-01T21:01:42+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:50315987",
-   "source": "hn",
-   "title": "Anthropic's Claude AI blocks video game cloning and reverse-engineering",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-model-is-now-blocking-attempts-at-video-game-recreation-and-cloning-users-also-claim-non-malicious-generic-reverse-engineering-tasks-are-blocked",
-   "published_at": "2026-10-31T13:25:00Z",
-   "extra": "points=17"
-  },
-  {
-   "id": "hn:50314172",
-   "source": "hn",
-   "title": "Show HN: KuralHub 1.0, Speech emotion datasets for 70 languages in one place",
-   "url": "https://aaivu.github.io/KuralHub/datasets.html",
-   "published_at": "2026-10-31T08:25:27Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5vqr/thinkingcap_3827b_vs_swift_3827b_vs_qwen_3827b",
-   "source": "reddit",
-   "title": "ThinkingCap 3.8-27B vs. Swift 3.8-27B vs. Qwen 3.8-27B Benchmarks",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5vqr/thinkingcap_3827b_vs_swift_3827b_vs_qwen_3827b/",
-   "published_at": "2026-09-24T16:11:15+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5lqz/dynamic_abliteration_nondestructive_refusal",
-   "source": "reddit",
-   "title": "Dynamic Abliteration: Non-Destructive Refusal Suppression via Multi-Layer Engram Steering",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5lqz/dynamic_abliteration_nondestructive_refusal/",
-   "published_at": "2026-09-24T16:00:59+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5668/psa_llamacpp_cram_should_be_increased_for_agentic",
-   "source": "reddit",
-   "title": "PSA: llama.cpp -cram should be increased for agentic workflows (default is 8192)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5668/psa_llamacpp_cram_should_be_increased_for_agentic/",
-   "published_at": "2026-09-24T15:44:52+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49809267",
-   "source": "hn",
-   "title": "Show HN: A fast, offline Markdown viewer for macOS built in Swift",
-   "url": "https://github.com/temir-dev/tims-markdown-reader",
-   "published_at": "2026-09-22T22:39:45Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkmtbe/so_i_tried_remotion_with_glm_53_flash_this_mfker",
-   "source": "reddit",
-   "title": "So i tried Remotion with glm 5.3 flash, this mfker is really good.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wkmtbe/so_i_tried_remotion_with_glm_53_flash_this_mfker/",
-   "published_at": "2026-09-19T13:52:06+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1whix2w/as_today_which_gpu_rent_for_private_deployment_of",
-   "source": "reddit",
-   "title": "As today, which GPU rent for private deployment of 3.8-27B-int4 or int8 would you recommend? Thanks",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1whix2w/as_today_which_gpu_rent_for_private_deployment_of/",
-   "published_at": "2026-09-16T01:15:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openrouter:meta/muse-wonder",
-   "source": "openrouter",
-   "title": "Meta: Muse Wonder",
-   "url": "https://openrouter.ai/meta/muse-wonder",
-   "published_at": "2026-10-12T12:25:45+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5i6dt/whats_possible_with_2x5090_64gb_ram",
-   "source": "reddit",
-   "title": "What’s possible with 2x5090 + 64GB RAM?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5i6dt/whats_possible_with_2x5090_64gb_ram/",
-   "published_at": "2026-10-14T04:38:48+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5hyph/mac_mini_m6_32gb_benchmarks",
    "source": "reddit",
@@ -36402,22 +36287,6 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/index/global-post-election-report",
-   "source": "openai",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/perfectted",
-   "source": "openai",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "extra": ""
-  },
-  {
    "id": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "source": "openai",
    "title": "How Deutsche Telekom turns conversation into connection",
@@ -36431,6 +36300,126 @@
    "title": "How Brex is testing Daybreak to speed up security reviews",
    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "published_at": "2026-12-16T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:google/lyria-4",
+   "source": "openrouter",
+   "title": "Google: Lyria 4",
+   "url": "https://openrouter.ai/google/lyria-4",
+   "published_at": "2026-12-15T23:07:58+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:50922103",
+   "source": "hn",
+   "title": "NEVERMIND",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "published_at": "2026-12-16T16:44:26Z",
+   "extra": "points=5"
+  },
+  {
+   "id": "hn:50913048",
+   "source": "hn",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "published_at": "2026-12-16T00:36:57Z",
+   "extra": "points=705"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xln8f2/jetbrainsmellum2112ba25bthinkingmtp_hugging_face",
+   "source": "reddit",
+   "title": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-MTP · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xln8f2/jetbrainsmellum2112ba25bthinkingmtp_hugging_face/",
+   "published_at": "2026-11-02T03:58:06+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xln2sl/gmktec_evo_x5_amd_gorgon_halo_192_gb_of_lpddr5",
+   "source": "reddit",
+   "title": "GMKtec Evo X5 - AMD Gorgon Halo - 192 GB of LPDDR5",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xln2sl/gmktec_evo_x5_amd_gorgon_halo_192_gb_of_lpddr5/",
+   "published_at": "2026-11-02T03:49:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlmu81/liveswap_cuda_workloads_llamacpp_comfyui_strata",
+   "source": "reddit",
+   "title": "Live-Swap CUDA Workloads: llama.cpp, ComfyUI, Strata & More",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlmu81/liveswap_cuda_workloads_llamacpp_comfyui_strata/",
+   "published_at": "2026-11-02T03:36:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlmb3g/mlxserve_runs_gguf_faster_than_strata_in_mac",
+   "source": "reddit",
+   "title": "MLX-Serve runs GGUF faster than Strata in Mac.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlmb3g/mlxserve_runs_gguf_faster_than_strata_in_mac/",
+   "published_at": "2026-11-02T03:08:58+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xllrq0/making_an_equipment_decision",
+   "source": "reddit",
+   "title": "Making an equipment Decision",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xllrq0/making_an_equipment_decision/",
+   "published_at": "2026-11-02T02:41:51+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xll5ir/the_rise_of_glm_and_chinas_zhipu_ai",
+   "source": "reddit",
+   "title": "The Rise of GLM and China’s Zhipu AI",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xll5ir/the_rise_of_glm_and_chinas_zhipu_ai/",
+   "published_at": "2026-11-02T02:11:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlk43x/8_agents_250k_context_concurrently_on_two_3090s",
+   "source": "reddit",
+   "title": "8 agents × 250K context, concurrently, on two 3090s (~600+ tok/s total)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlk43x/8_agents_250k_context_concurrently_on_two_3090s/",
+   "published_at": "2026-11-02T01:19:59+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlk2kb/lfm3_omni_2b_is_incredible",
+   "source": "reddit",
+   "title": "LFM3 Omni 2B is INCREDIBLE",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlk2kb/lfm3_omni_2b_is_incredible/",
+   "published_at": "2026-11-02T01:17:50+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljn4e/turnkey_app_for_ebook_to_audio_book",
+   "source": "reddit",
+   "title": "\"Turnkey\" App for ebook to audio book",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljn4e/turnkey_app_for_ebook_to_audio_book/",
+   "published_at": "2026-11-02T00:57:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljjf2/do_we_really_need_all_these_speed_posts",
+   "source": "reddit",
+   "title": "Do we really need all these \"speed\" posts?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljjf2/do_we_really_need_all_these_speed_posts/",
+   "published_at": "2026-11-02T00:52:40+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/global-post-election-report",
+   "source": "openai",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/perfectted",
+   "source": "openai",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published_at": "2026-12-17T00:00:00+00:00",
    "extra": ""
   },
   {
@@ -36602,14 +36591,6 @@
    "extra": "context=1048576"
   },
   {
-   "id": "openrouter:google/lyria-4",
-   "source": "openrouter",
-   "title": "Google: Lyria 4",
-   "url": "https://openrouter.ai/google/lyria-4",
-   "published_at": "2026-12-15T23:07:58+00:00",
-   "extra": "context=1048576"
-  },
-  {
    "id": "hn:50939378",
    "source": "hn",
    "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
@@ -36648,22 +36629,6 @@
    "url": "https://app.typeroof.org/app/wikipedia/",
    "published_at": "2026-12-17T13:52:19Z",
    "extra": "points=1"
-  },
-  {
-   "id": "hn:50922103",
-   "source": "hn",
-   "title": "NEVERMIND",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "published_at": "2026-12-16T16:44:26Z",
-   "extra": "points=5"
-  },
-  {
-   "id": "hn:50913048",
-   "source": "hn",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "published_at": "2026-12-16T00:36:57Z",
-   "extra": "points=705"
   },
   {
    "id": "hn:50941051",
@@ -36802,83 +36767,123 @@
    "extra": "points=1"
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xln8f2/jetbrainsmellum2112ba25bthinkingmtp_hugging_face",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100",
    "source": "reddit",
-   "title": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-MTP · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xln8f2/jetbrainsmellum2112ba25bthinkingmtp_hugging_face/",
-   "published_at": "2026-11-02T03:58:06+00:00",
+   "title": "Sorry Sam, my \"quite terrible\" home DRAM is at 100% now: patched Strata to make DeepSeek V4.1 agent sessions start 20× faster on a good old standard gaming GPU, no datacenter required",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100/",
+   "published_at": "2026-11-02T00:44:53+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xln2sl/gmktec_evo_x5_amd_gorgon_halo_192_gb_of_lpddr5",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlj0vy/gmktec_evo_x2_vs_mac_studio_m5_128gb",
    "source": "reddit",
-   "title": "GMKtec Evo X5 - AMD Gorgon Halo - 192 GB of LPDDR5",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xln2sl/gmktec_evo_x5_amd_gorgon_halo_192_gb_of_lpddr5/",
-   "published_at": "2026-11-02T03:49:37+00:00",
+   "title": "gmktec evo x2 vs Mac Studio M5 128gb?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlj0vy/gmktec_evo_x2_vs_mac_studio_m5_128gb/",
+   "published_at": "2026-11-02T00:27:26+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlmu81/liveswap_cuda_workloads_llamacpp_comfyui_strata",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlgu8m/benchmarking_qwen_27b_35b_qfn180b_nemotron_bolt",
    "source": "reddit",
-   "title": "Live-Swap CUDA Workloads: llama.cpp, ComfyUI, Strata & More",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlmu81/liveswap_cuda_workloads_llamacpp_comfyui_strata/",
-   "published_at": "2026-11-02T03:36:48+00:00",
+   "title": "Benchmarking: Qwen 27B, 35B, QFN180B; Nemotron Bolt 74B, Flint40B & Clover 35B (Q4 + KFlash) on MacBook M5 Max 2026 with Kapitsa (Apple Silicon Inference Engine)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlgu8m/benchmarking_qwen_27b_35b_qfn180b_nemotron_bolt/",
+   "published_at": "2026-11-01T22:47:41+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlmb3g/mlxserve_runs_gguf_faster_than_strata_in_mac",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlfhrd/speedy_is_shockingly_good_for_qwen38_fn",
    "source": "reddit",
-   "title": "MLX-Serve runs GGUF faster than Strata in Mac.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlmb3g/mlxserve_runs_gguf_faster_than_strata_in_mac/",
-   "published_at": "2026-11-02T03:08:58+00:00",
+   "title": "Speedy is shockingly good for qwen3.8 FN",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlfhrd/speedy_is_shockingly_good_for_qwen38_fn/",
+   "published_at": "2026-11-01T21:49:36+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xllrq0/making_an_equipment_decision",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlec67/getting_incredible_results_with_a_single_rtx",
    "source": "reddit",
-   "title": "Making an equipment Decision",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xllrq0/making_an_equipment_decision/",
-   "published_at": "2026-11-02T02:41:51+00:00",
+   "title": "Getting incredible results with a single RTX 3090ti and 128gb of ram. Deepseek-V4.1-Flash-1017 (35 tok/s decode) and Qwen3.8-Flash-Next (130 tok/s decode)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlec67/getting_incredible_results_with_a_single_rtx/",
+   "published_at": "2026-11-01T21:01:42+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xll5ir/the_rise_of_glm_and_chinas_zhipu_ai",
+   "id": "hn:50315987",
+   "source": "hn",
+   "title": "Anthropic's Claude AI blocks video game cloning and reverse-engineering",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-model-is-now-blocking-attempts-at-video-game-recreation-and-cloning-users-also-claim-non-malicious-generic-reverse-engineering-tasks-are-blocked",
+   "published_at": "2026-10-31T13:25:00Z",
+   "extra": "points=17"
+  },
+  {
+   "id": "hn:50314172",
+   "source": "hn",
+   "title": "Show HN: KuralHub 1.0, Speech emotion datasets for 70 languages in one place",
+   "url": "https://aaivu.github.io/KuralHub/datasets.html",
+   "published_at": "2026-10-31T08:25:27Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5vqr/thinkingcap_3827b_vs_swift_3827b_vs_qwen_3827b",
    "source": "reddit",
-   "title": "The Rise of GLM and China’s Zhipu AI",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xll5ir/the_rise_of_glm_and_chinas_zhipu_ai/",
-   "published_at": "2026-11-02T02:11:25+00:00",
+   "title": "ThinkingCap 3.8-27B vs. Swift 3.8-27B vs. Qwen 3.8-27B Benchmarks",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5vqr/thinkingcap_3827b_vs_swift_3827b_vs_qwen_3827b/",
+   "published_at": "2026-09-24T16:11:15+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlk43x/8_agents_250k_context_concurrently_on_two_3090s",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5lqz/dynamic_abliteration_nondestructive_refusal",
    "source": "reddit",
-   "title": "8 agents × 250K context, concurrently, on two 3090s (~600+ tok/s total)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlk43x/8_agents_250k_context_concurrently_on_two_3090s/",
-   "published_at": "2026-11-02T01:19:59+00:00",
+   "title": "Dynamic Abliteration: Non-Destructive Refusal Suppression via Multi-Layer Engram Steering",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5lqz/dynamic_abliteration_nondestructive_refusal/",
+   "published_at": "2026-09-24T16:00:59+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xlk2kb/lfm3_omni_2b_is_incredible",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp5668/psa_llamacpp_cram_should_be_increased_for_agentic",
    "source": "reddit",
-   "title": "LFM3 Omni 2B is INCREDIBLE",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xlk2kb/lfm3_omni_2b_is_incredible/",
-   "published_at": "2026-11-02T01:17:50+00:00",
+   "title": "PSA: llama.cpp -cram should be increased for agentic workflows (default is 8192)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp5668/psa_llamacpp_cram_should_be_increased_for_agentic/",
+   "published_at": "2026-09-24T15:44:52+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljn4e/turnkey_app_for_ebook_to_audio_book",
+   "id": "hn:49809267",
+   "source": "hn",
+   "title": "Show HN: A fast, offline Markdown viewer for macOS built in Swift",
+   "url": "https://github.com/temir-dev/tims-markdown-reader",
+   "published_at": "2026-09-22T22:39:45Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wkmtbe/so_i_tried_remotion_with_glm_53_flash_this_mfker",
    "source": "reddit",
-   "title": "\"Turnkey\" App for ebook to audio book",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljn4e/turnkey_app_for_ebook_to_audio_book/",
-   "published_at": "2026-11-02T00:57:43+00:00",
+   "title": "So i tried Remotion with glm 5.3 flash, this mfker is really good.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wkmtbe/so_i_tried_remotion_with_glm_53_flash_this_mfker/",
+   "published_at": "2026-09-19T13:52:06+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xljjf2/do_we_really_need_all_these_speed_posts",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1whix2w/as_today_which_gpu_rent_for_private_deployment_of",
    "source": "reddit",
-   "title": "Do we really need all these \"speed\" posts?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xljjf2/do_we_really_need_all_these_speed_posts/",
-   "published_at": "2026-11-02T00:52:40+00:00",
+   "title": "As today, which GPU rent for private deployment of 3.8-27B-int4 or int8 would you recommend? Thanks",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1whix2w/as_today_which_gpu_rent_for_private_deployment_of/",
+   "published_at": "2026-09-16T01:15:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:meta/muse-wonder",
+   "source": "openrouter",
+   "title": "Meta: Muse Wonder",
+   "url": "https://openrouter.ai/meta/muse-wonder",
+   "published_at": "2026-10-12T12:25:45+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x5i6dt/whats_possible_with_2x5090_64gb_ram",
+   "source": "reddit",
+   "title": "What’s possible with 2x5090 + 64GB RAM?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5i6dt/whats_possible_with_2x5090_64gb_ram/",
+   "published_at": "2026-10-14T04:38:48+00:00",
    "extra": ""
   }
  ],
