@@ -4699,145 +4699,18 @@
   "hn:50934456": "2026-12-19T15:49:46.840370+00:00",
   "hn:50921022": "2026-12-19T15:49:46.840370+00:00",
   "hn:50936654": "2026-12-19T15:49:46.840370+00:00",
-  "hn:50936318": "2026-12-19T15:49:46.840370+00:00"
+  "hn:50936318": "2026-12-19T15:49:46.840370+00:00",
+  "openai:https://openai.com/index/global-post-election-report": "2026-12-19T19:44:49.703576+00:00",
+  "modelscope:ZhipuAI/GLM-4-32B-0414": "2026-12-19T19:44:49.703576+00:00",
+  "openrouter:mistralai/mistral-5-flash": "2026-12-19T19:44:49.703576+00:00",
+  "openrouter:mistralai/mistral-5-nano": "2026-12-19T19:44:49.703576+00:00",
+  "hn:50939378": "2026-12-19T19:44:49.703576+00:00",
+  "hn:50937675": "2026-12-19T19:44:49.703576+00:00",
+  "hn:50941051": "2026-12-19T19:44:49.703576+00:00",
+  "hn:50937919": "2026-12-19T19:44:49.703576+00:00",
+  "hn:50967357": "2026-12-19T19:44:50.158515+00:00"
  },
  "pending": [
-  {
-   "id": "anthropic:barclays-scales-claude",
-   "source": "anthropic",
-   "title": "Barclays Scales Claude",
-   "url": "https://www.anthropic.com/news/barclays-scales-claude",
-   "published_at": "2026-10-01T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxpvh/alternative_to_nvidia_spark",
-   "source": "reddit",
-   "title": "Alternative to Nvidia spark?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxpvh/alternative_to_nvidia_spark/",
-   "published_at": "2026-10-02T16:05:58+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxph8/new_benchmark_on_lms_fixing_bugs_before_users_run",
-   "source": "reddit",
-   "title": "New benchmark on LMs fixing bugs before users run into them",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxph8/new_benchmark_on_lms_fixing_bugs_before_users_run/",
-   "published_at": "2026-10-02T16:05:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxl4n/qwen3827bhumanlikechat_20_texts_like_a_human_now",
-   "source": "reddit",
-   "title": "Qwen3.8-27B-Humanlike-Chat 2.0: texts like a human, now with tool calls and better instruction following",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxl4n/qwen3827bhumanlikechat_20_texts_like_a_human_now/",
-   "published_at": "2026-10-02T16:00:50+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxjwk/can_we_talk",
-   "source": "reddit",
-   "title": "Can we talk?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxjwk/can_we_talk/",
-   "published_at": "2026-10-02T15:59:42+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmtoir/stealth_pulse_alpha_on_voldemortcode_appears_to",
-   "source": "reddit",
-   "title": "Stealth \"Pulse Alpha\" on VoldemortCode, appears to use GLM tokeniser - GLM 5.5 perhaps?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmtoir/stealth_pulse_alpha_on_voldemortcode_appears_to/",
-   "published_at": "2026-11-03T14:00:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmt6kb/strata_is_the_shit",
-   "source": "reddit",
-   "title": "Strata is the shit",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmt6kb/strata_is_the_shit/",
-   "published_at": "2026-11-03T13:39:42+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmsv6m/are_there_any_faster_unified_memory_options_that",
-   "source": "reddit",
-   "title": "Are there any faster unified memory options that aren't Mac?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmsv6m/are_there_any_faster_unified_memory_options_that/",
-   "published_at": "2026-11-03T13:25:55+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmsgz5/preserve_thinking_off_is_fine",
-   "source": "reddit",
-   "title": "preserve_thinking off is FINE",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmsgz5/preserve_thinking_off_is_fine/",
-   "published_at": "2026-11-03T13:07:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms9ii/what_qwen_is_thinking_when_it_gets_stuck_saying",
-   "source": "reddit",
-   "title": "What Qwen is thinking when it gets stuck saying \"Wait\"",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms9ii/what_qwen_is_thinking_when_it_gets_stuck_saying/",
-   "published_at": "2026-11-03T12:58:05+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms6eq/is_qwen_38_27b_still_the_king",
-   "source": "reddit",
-   "title": "Is Qwen 3.8 27B still the king",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms6eq/is_qwen_38_27b_still_the_king/",
-   "published_at": "2026-11-03T12:53:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms3hp/does_5b_tokensmonth_actually_justify_an_eighth200",
-   "source": "reddit",
-   "title": "Does 5B tokens/month actually justify an eight-H200 purchase?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms3hp/does_5b_tokensmonth_actually_justify_an_eighth200/",
-   "published_at": "2026-11-03T12:50:05+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms0pz/i_built_a_crossplatform_gui_and_automated",
-   "source": "reddit",
-   "title": "I built a cross-platform GUI and automated UEFI/DKMS builder for the RTX 20 / 30 / 40 tensor core unlock and tested it on my RTX 4070 Ti",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms0pz/i_built_a_crossplatform_gui_and_automated/",
-   "published_at": "2026-11-03T12:46:21+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmqq2a/rtx_5090_with_64gb_and_96gb_vram_confirmed_by_us",
-   "source": "reddit",
-   "title": "RTX 5090 with 64GB and 96GB VRAM 'confirmed' by US GPU repair tech",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmqq2a/rtx_5090_with_64gb_and_96gb_vram_confirmed_by_us/",
-   "published_at": "2026-11-03T11:40:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmorim/nvidianvidianemotronlabsreuse_hugging_face",
-   "source": "reddit",
-   "title": "nvidia/NVIDIA-NemotronLabs-RE-USE · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmorim/nvidianvidianemotronlabsreuse_hugging_face/",
-   "published_at": "2026-11-03T09:44:30+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmolk6/qwen38flashnext_local_vs_claude",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next (local) vs Claude",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmolk6/qwen38flashnext_local_vs_claude/",
-   "published_at": "2026-11-03T09:33:58+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmnjdu/best_reliable_affordable_pcie_40_risers_for_4_rtx",
-   "source": "reddit",
-   "title": "Best reliable, affordable PCIe 4.0 risers for 4× RTX 3090 inference setup?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmnjdu/best_reliable_affordable_pcie_40_risers_for_4_rtx/",
-   "published_at": "2026-11-03T08:27:11+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmmadn/deepseek_v5_is_planned_to_be_pretrained_on_huawei",
    "source": "reddit",
@@ -36671,6 +36544,166 @@
    "extra": ""
   },
   {
+   "id": "openai:https://openai.com/index/global-post-election-report",
+   "source": "openai",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:mistralai/mistral-5-flash",
+   "source": "openrouter",
+   "title": "Mistral: Mistral 5 Flash",
+   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+   "published_at": "2026-12-17T15:51:29+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:mistralai/mistral-5-nano",
+   "source": "openrouter",
+   "title": "Mistral: Mistral 5 Nano",
+   "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+   "published_at": "2026-12-17T15:51:29+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:50939378",
+   "source": "hn",
+   "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
+   "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+   "published_at": "2026-12-17T17:39:55Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50937675",
+   "source": "hn",
+   "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
+   "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+   "published_at": "2026-12-17T15:50:33Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50941051",
+   "source": "hn",
+   "title": "Ask HN: Is Anthropic the Paul Atreides of AI?",
+   "url": "https://news.ycombinator.com/item?id=50941051",
+   "published_at": "2026-12-17T19:19:18Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50937919",
+   "source": "hn",
+   "title": "Mistral 5 Flash and Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "published_at": "2026-12-17T16:05:10Z",
+   "extra": "points=301"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results",
+   "source": "reddit",
+   "title": "Inconsistencies in Unsloth's LiveCodeBench Results",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results/",
+   "published_at": "2026-11-02T21:05:47+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090",
+   "source": "reddit",
+   "title": "Does it make any sense to run a 5090 with a 4090?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090/",
+   "published_at": "2026-11-02T20:49:41+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef",
+   "source": "reddit",
+   "title": "Kind of enjoying the ISTA (GSQ-RCO) vs Unsloth beef",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef/",
+   "published_at": "2026-11-02T20:43:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in",
+   "source": "reddit",
+   "title": "Amazon Is Allegedly Canceling GPU Orders And, In Rare Cases, Closing Accounts For Purchasing Compute Hardware; Tim Sweeney Also A Victim Of This Practice",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in/",
+   "published_at": "2026-11-02T20:33:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality",
+   "source": "reddit",
+   "title": "YSK: Strata and polystrata have this functionality called answer_room",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality/",
+   "published_at": "2026-11-02T20:19:39+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:50325635",
+   "source": "hn",
+   "title": "Ask HN: What is a good open-weight alternative to Claude Code?",
+   "url": "https://news.ycombinator.com/item?id=50325635",
+   "published_at": "2026-11-01T13:43:57Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "openai:https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+   "source": "openai",
+   "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+   "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+   "published_at": "2026-09-23T02:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face",
+   "source": "reddit",
+   "title": "FreedomIntelligence/HuatuoGPT-3-27B · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face/",
+   "published_at": "2026-09-24T19:20:54+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on",
+   "source": "reddit",
+   "title": "Built a self-hosted control panel for local AI on your own GPU box. Run llama.cpp chat, stable-diffusion.cpp images, and audio.cpp speech/music from one browser tab; Optimizes, benchmarks, fits, abliterates, scales, and educates. DavidAU qwen3.8-27b guffs as baseline, reproducable quants at speed.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on/",
+   "published_at": "2026-09-24T18:29:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference",
+   "source": "reddit",
+   "title": "Epyc for inference",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference/",
+   "published_at": "2026-09-24T17:36:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next on 12GB VRAM - 65 tokens per second",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second/",
+   "published_at": "2026-09-24T17:30:44+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb",
+   "source": "reddit",
+   "title": "Would this be super fast for Qwen 27b & next? 32GB isn't much overhead for Q8 + 256k context",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb/",
+   "published_at": "2026-09-24T16:59:41+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/the-den-family-social",
+   "source": "openai",
+   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
+   "url": "https://openai.com/index/the-den-family-social",
+   "published_at": "2026-10-01T00:00:00+00:00",
+   "extra": ""
+  },
+  {
    "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
    "source": "openai",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -36708,14 +36741,6 @@
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
    "published_at": "2026-12-18T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/global-post-election-report",
-   "source": "openai",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "published_at": "2026-12-17T17:00:00+00:00",
    "extra": ""
   },
   {
@@ -36919,22 +36944,6 @@
    "extra": "context=1048576"
   },
   {
-   "id": "openrouter:mistralai/mistral-5-flash",
-   "source": "openrouter",
-   "title": "Mistral: Mistral 5 Flash",
-   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
-   "published_at": "2026-12-17T15:51:29+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:mistralai/mistral-5-nano",
-   "source": "openrouter",
-   "title": "Mistral: Mistral 5 Nano",
-   "url": "https://openrouter.ai/mistralai/mistral-5-nano",
-   "published_at": "2026-12-17T15:51:29+00:00",
-   "extra": "context=1048576"
-  },
-  {
    "id": "hn:50965010",
    "source": "hn",
    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -36959,20 +36968,12 @@
    "extra": "points=20"
   },
   {
-   "id": "hn:50939378",
+   "id": "hn:50968780",
    "source": "hn",
-   "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
-   "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
-   "published_at": "2026-12-17T17:39:55Z",
+   "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+   "url": "https://gitlab.com/snipedbywifi/trawminal",
+   "published_at": "2026-12-19T19:08:13Z",
    "extra": "points=3"
-  },
-  {
-   "id": "hn:50937675",
-   "source": "hn",
-   "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
-   "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
-   "published_at": "2026-12-17T15:50:33Z",
-   "extra": "points=2"
   },
   {
    "id": "hn:50958895",
@@ -37007,20 +37008,12 @@
    "extra": "points=2"
   },
   {
-   "id": "hn:50941051",
+   "id": "hn:50966742",
    "source": "hn",
-   "title": "Ask HN: Is Anthropic the Paul Atreides of AI?",
-   "url": "https://news.ycombinator.com/item?id=50941051",
-   "published_at": "2026-12-17T19:19:18Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50937919",
-   "source": "hn",
-   "title": "Mistral 5 Flash and Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "published_at": "2026-12-17T16:05:10Z",
-   "extra": "points=301"
+   "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+   "url": "https://github.com/sshah03/tasklings",
+   "published_at": "2026-12-19T16:27:02Z",
+   "extra": "points=1"
   },
   {
    "id": "hn:50964253",
@@ -37047,107 +37040,139 @@
    "extra": "points=3"
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results",
-   "source": "reddit",
-   "title": "Inconsistencies in Unsloth's LiveCodeBench Results",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results/",
-   "published_at": "2026-11-02T21:05:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090",
-   "source": "reddit",
-   "title": "Does it make any sense to run a 5090 with a 4090?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090/",
-   "published_at": "2026-11-02T20:49:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef",
-   "source": "reddit",
-   "title": "Kind of enjoying the ISTA (GSQ-RCO) vs Unsloth beef",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef/",
-   "published_at": "2026-11-02T20:43:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in",
-   "source": "reddit",
-   "title": "Amazon Is Allegedly Canceling GPU Orders And, In Rare Cases, Closing Accounts For Purchasing Compute Hardware; Tim Sweeney Also A Victim Of This Practice",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in/",
-   "published_at": "2026-11-02T20:33:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality",
-   "source": "reddit",
-   "title": "YSK: Strata and polystrata have this functionality called answer_room",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality/",
-   "published_at": "2026-11-02T20:19:39+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:50325635",
-   "source": "hn",
-   "title": "Ask HN: What is a good open-weight alternative to Claude Code?",
-   "url": "https://news.ycombinator.com/item?id=50325635",
-   "published_at": "2026-11-01T13:43:57Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "openai:https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-   "source": "openai",
-   "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
-   "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-   "published_at": "2026-09-23T02:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face",
-   "source": "reddit",
-   "title": "FreedomIntelligence/HuatuoGPT-3-27B · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face/",
-   "published_at": "2026-09-24T19:20:54+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on",
-   "source": "reddit",
-   "title": "Built a self-hosted control panel for local AI on your own GPU box. Run llama.cpp chat, stable-diffusion.cpp images, and audio.cpp speech/music from one browser tab; Optimizes, benchmarks, fits, abliterates, scales, and educates. DavidAU qwen3.8-27b guffs as baseline, reproducable quants at speed.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on/",
-   "published_at": "2026-09-24T18:29:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference",
-   "source": "reddit",
-   "title": "Epyc for inference",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference/",
-   "published_at": "2026-09-24T17:36:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next on 12GB VRAM - 65 tokens per second",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second/",
-   "published_at": "2026-09-24T17:30:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb",
-   "source": "reddit",
-   "title": "Would this be super fast for Qwen 27b & next? 32GB isn't much overhead for Q8 + 256k context",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb/",
-   "published_at": "2026-09-24T16:59:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/the-den-family-social",
-   "source": "openai",
-   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-   "url": "https://openai.com/index/the-den-family-social",
+   "id": "anthropic:barclays-scales-claude",
+   "source": "anthropic",
+   "title": "Barclays Scales Claude",
+   "url": "https://www.anthropic.com/news/barclays-scales-claude",
    "published_at": "2026-10-01T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxpvh/alternative_to_nvidia_spark",
+   "source": "reddit",
+   "title": "Alternative to Nvidia spark?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxpvh/alternative_to_nvidia_spark/",
+   "published_at": "2026-10-02T16:05:58+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxph8/new_benchmark_on_lms_fixing_bugs_before_users_run",
+   "source": "reddit",
+   "title": "New benchmark on LMs fixing bugs before users run into them",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxph8/new_benchmark_on_lms_fixing_bugs_before_users_run/",
+   "published_at": "2026-10-02T16:05:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxl4n/qwen3827bhumanlikechat_20_texts_like_a_human_now",
+   "source": "reddit",
+   "title": "Qwen3.8-27B-Humanlike-Chat 2.0: texts like a human, now with tool calls and better instruction following",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxl4n/qwen3827bhumanlikechat_20_texts_like_a_human_now/",
+   "published_at": "2026-10-02T16:00:50+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wvxjwk/can_we_talk",
+   "source": "reddit",
+   "title": "Can we talk?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wvxjwk/can_we_talk/",
+   "published_at": "2026-10-02T15:59:42+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmtoir/stealth_pulse_alpha_on_voldemortcode_appears_to",
+   "source": "reddit",
+   "title": "Stealth \"Pulse Alpha\" on VoldemortCode, appears to use GLM tokeniser - GLM 5.5 perhaps?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmtoir/stealth_pulse_alpha_on_voldemortcode_appears_to/",
+   "published_at": "2026-11-03T14:00:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmt6kb/strata_is_the_shit",
+   "source": "reddit",
+   "title": "Strata is the shit",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmt6kb/strata_is_the_shit/",
+   "published_at": "2026-11-03T13:39:42+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmsv6m/are_there_any_faster_unified_memory_options_that",
+   "source": "reddit",
+   "title": "Are there any faster unified memory options that aren't Mac?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmsv6m/are_there_any_faster_unified_memory_options_that/",
+   "published_at": "2026-11-03T13:25:55+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmsgz5/preserve_thinking_off_is_fine",
+   "source": "reddit",
+   "title": "preserve_thinking off is FINE",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmsgz5/preserve_thinking_off_is_fine/",
+   "published_at": "2026-11-03T13:07:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms9ii/what_qwen_is_thinking_when_it_gets_stuck_saying",
+   "source": "reddit",
+   "title": "What Qwen is thinking when it gets stuck saying \"Wait\"",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms9ii/what_qwen_is_thinking_when_it_gets_stuck_saying/",
+   "published_at": "2026-11-03T12:58:05+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms6eq/is_qwen_38_27b_still_the_king",
+   "source": "reddit",
+   "title": "Is Qwen 3.8 27B still the king",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms6eq/is_qwen_38_27b_still_the_king/",
+   "published_at": "2026-11-03T12:53:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms3hp/does_5b_tokensmonth_actually_justify_an_eighth200",
+   "source": "reddit",
+   "title": "Does 5B tokens/month actually justify an eight-H200 purchase?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms3hp/does_5b_tokensmonth_actually_justify_an_eighth200/",
+   "published_at": "2026-11-03T12:50:05+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xms0pz/i_built_a_crossplatform_gui_and_automated",
+   "source": "reddit",
+   "title": "I built a cross-platform GUI and automated UEFI/DKMS builder for the RTX 20 / 30 / 40 tensor core unlock and tested it on my RTX 4070 Ti",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xms0pz/i_built_a_crossplatform_gui_and_automated/",
+   "published_at": "2026-11-03T12:46:21+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmqq2a/rtx_5090_with_64gb_and_96gb_vram_confirmed_by_us",
+   "source": "reddit",
+   "title": "RTX 5090 with 64GB and 96GB VRAM 'confirmed' by US GPU repair tech",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmqq2a/rtx_5090_with_64gb_and_96gb_vram_confirmed_by_us/",
+   "published_at": "2026-11-03T11:40:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmorim/nvidianvidianemotronlabsreuse_hugging_face",
+   "source": "reddit",
+   "title": "nvidia/NVIDIA-NemotronLabs-RE-USE · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmorim/nvidianvidianemotronlabsreuse_hugging_face/",
+   "published_at": "2026-11-03T09:44:30+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmolk6/qwen38flashnext_local_vs_claude",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next (local) vs Claude",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmolk6/qwen38flashnext_local_vs_claude/",
+   "published_at": "2026-11-03T09:33:58+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmnjdu/best_reliable_affordable_pcie_40_risers_for_4_rtx",
+   "source": "reddit",
+   "title": "Best reliable, affordable PCIe 4.0 risers for 4× RTX 3090 inference setup?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmnjdu/best_reliable_affordable_pcie_40_risers_for_4_rtx/",
+   "published_at": "2026-11-03T08:27:11+00:00",
    "extra": ""
   }
  ],
@@ -53181,6 +53206,16 @@
    "extra": "points=2",
    "event_type": "release",
    "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)"
+  },
+  {
+   "id": "hn:50967357",
+   "source": "hn",
+   "title": "Perplexity, Google, Anthropic and others are releasing AI security models",
+   "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+   "published_at": "2026-12-19T17:11:26Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Perplexity, Google, Anthropic and others are releasing AI security models"
   }
  ]
 }
