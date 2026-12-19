@@ -4691,113 +4691,17 @@
   "hn:50928922": "2026-12-19T04:56:40.711202+00:00",
   "hn:50960392": "2026-12-19T04:56:41.177348+00:00",
   "openrouter:qwen/qwen4-35b-a3b:batch": "2026-12-19T10:39:11.263944+00:00",
-  "hn:50961785": "2026-12-19T10:39:11.778102+00:00"
+  "hn:50961785": "2026-12-19T10:39:11.778102+00:00",
+  "openrouter:nex-agi/nex-ic": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50936750": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50936121": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50936869": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50934456": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50921022": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50936654": "2026-12-19T15:49:46.840370+00:00",
+  "hn:50936318": "2026-12-19T15:49:46.840370+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results",
-   "source": "reddit",
-   "title": "Inconsistencies in Unsloth's LiveCodeBench Results",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results/",
-   "published_at": "2026-11-02T21:05:47+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090",
-   "source": "reddit",
-   "title": "Does it make any sense to run a 5090 with a 4090?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090/",
-   "published_at": "2026-11-02T20:49:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef",
-   "source": "reddit",
-   "title": "Kind of enjoying the ISTA (GSQ-RCO) vs Unsloth beef",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef/",
-   "published_at": "2026-11-02T20:43:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in",
-   "source": "reddit",
-   "title": "Amazon Is Allegedly Canceling GPU Orders And, In Rare Cases, Closing Accounts For Purchasing Compute Hardware; Tim Sweeney Also A Victim Of This Practice",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in/",
-   "published_at": "2026-11-02T20:33:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality",
-   "source": "reddit",
-   "title": "YSK: Strata and polystrata have this functionality called answer_room",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality/",
-   "published_at": "2026-11-02T20:19:39+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:50325635",
-   "source": "hn",
-   "title": "Ask HN: What is a good open-weight alternative to Claude Code?",
-   "url": "https://news.ycombinator.com/item?id=50325635",
-   "published_at": "2026-11-01T13:43:57Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "openai:https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-   "source": "openai",
-   "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
-   "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-   "published_at": "2026-09-23T02:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face",
-   "source": "reddit",
-   "title": "FreedomIntelligence/HuatuoGPT-3-27B · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face/",
-   "published_at": "2026-09-24T19:20:54+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on",
-   "source": "reddit",
-   "title": "Built a self-hosted control panel for local AI on your own GPU box. Run llama.cpp chat, stable-diffusion.cpp images, and audio.cpp speech/music from one browser tab; Optimizes, benchmarks, fits, abliterates, scales, and educates. DavidAU qwen3.8-27b guffs as baseline, reproducable quants at speed.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on/",
-   "published_at": "2026-09-24T18:29:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference",
-   "source": "reddit",
-   "title": "Epyc for inference",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference/",
-   "published_at": "2026-09-24T17:36:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next on 12GB VRAM - 65 tokens per second",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second/",
-   "published_at": "2026-09-24T17:30:44+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb",
-   "source": "reddit",
-   "title": "Would this be super fast for Qwen 27b & next? 32GB isn't much overhead for Q8 + 256k context",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb/",
-   "published_at": "2026-09-24T16:59:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/the-den-family-social",
-   "source": "openai",
-   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-   "url": "https://openai.com/index/the-den-family-social",
-   "published_at": "2026-10-01T00:00:00+00:00",
-   "extra": ""
-  },
   {
    "id": "anthropic:barclays-scales-claude",
    "source": "anthropic",
@@ -36655,6 +36559,118 @@
    "extra": ""
   },
   {
+   "id": "openrouter:nex-agi/nex-ic",
+   "source": "openrouter",
+   "title": "Nex AGI: Nex-IC",
+   "url": "https://openrouter.ai/nex-agi/nex-ic",
+   "published_at": "2026-12-17T10:50:10+00:00",
+   "extra": "context=262144"
+  },
+  {
+   "id": "hn:50936121",
+   "source": "hn",
+   "title": "Show HN: Excalidraw, but with Gravity",
+   "url": "https://modjolt.github.io/excalidraw-gravity/",
+   "published_at": "2026-12-17T14:21:35Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50936869",
+   "source": "hn",
+   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+   "url": "https://www.impulselabs.ai/",
+   "published_at": "2026-12-17T15:08:05Z",
+   "extra": "points=8"
+  },
+  {
+   "id": "hn:50934456",
+   "source": "hn",
+   "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+   "url": "https://parfumtracker.app/en",
+   "published_at": "2026-12-17T11:56:19Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50936654",
+   "source": "hn",
+   "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+   "url": "https://www.dockazor.com/",
+   "published_at": "2026-12-17T14:55:13Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50936318",
+   "source": "hn",
+   "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+   "url": "https://github.com/openspans/openspans",
+   "published_at": "2026-12-17T14:33:08Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve",
+   "source": "reddit",
+   "title": "My Local AI seems pretty confident it can solve the 3 body problem...",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve/",
+   "published_at": "2026-11-03T00:03:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness",
+   "source": "reddit",
+   "title": "Why don't more people use QwenPaw as a Harness?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness/",
+   "published_at": "2026-11-02T23:56:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode",
+   "source": "reddit",
+   "title": "Follow up on \"Is it time to jump ship from OpenCode? \"",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode/",
+   "published_at": "2026-11-02T23:36:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s",
+   "source": "reddit",
+   "title": "[GPU Lawyer] Deepseek 4.1 Flash 1018 on 4 32GB V100s -- pushing 40 tok/s decode, and will test across 8 v100s next.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s/",
+   "published_at": "2026-11-02T23:05:12+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me",
+   "source": "reddit",
+   "title": "Qwen 3.8 27b is sometimes so smart it scares me...",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me/",
+   "published_at": "2026-11-02T22:42:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context",
+   "source": "reddit",
+   "title": "New sparse attention method for ultra-long context",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context/",
+   "published_at": "2026-11-02T22:24:18+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill",
+   "source": "reddit",
+   "title": "[Paper] RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill/",
+   "published_at": "2026-11-02T21:54:28+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on",
+   "source": "reddit",
+   "title": "Hierarchos Native update: faster streaming on Intel HD 520, RDNA3 qualification, and a GPT-2 parity fix",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on/",
+   "published_at": "2026-11-02T21:08:42+00:00",
+   "extra": ""
+  },
+  {
    "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
    "source": "openai",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -36919,12 +36935,12 @@
    "extra": "context=1048576"
   },
   {
-   "id": "openrouter:nex-agi/nex-ic",
-   "source": "openrouter",
-   "title": "Nex AGI: Nex-IC",
-   "url": "https://openrouter.ai/nex-agi/nex-ic",
-   "published_at": "2026-12-17T10:50:10+00:00",
-   "extra": "context=262144"
+   "id": "hn:50965010",
+   "source": "hn",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published_at": "2026-12-19T13:56:20Z",
+   "extra": "points=3"
   },
   {
    "id": "hn:50959772",
@@ -36956,14 +36972,6 @@
    "title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
    "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
    "published_at": "2026-12-17T15:50:33Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50936121",
-   "source": "hn",
-   "title": "Show HN: Excalidraw, but with Gravity",
-   "url": "https://modjolt.github.io/excalidraw-gravity/",
-   "published_at": "2026-12-17T14:21:35Z",
    "extra": "points=2"
   },
   {
@@ -37015,19 +37023,11 @@
    "extra": "points=301"
   },
   {
-   "id": "hn:50936869",
+   "id": "hn:50964253",
    "source": "hn",
-   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-   "url": "https://www.impulselabs.ai/",
-   "published_at": "2026-12-17T15:08:05Z",
-   "extra": "points=8"
-  },
-  {
-   "id": "hn:50934456",
-   "source": "hn",
-   "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
-   "url": "https://parfumtracker.app/en",
-   "published_at": "2026-12-17T11:56:19Z",
+   "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+   "url": "https://narioinc.github.io/sentinel-v2/",
+   "published_at": "2026-12-19T12:10:23Z",
    "extra": "points=1"
   },
   {
@@ -37047,83 +37047,107 @@
    "extra": "points=3"
   },
   {
-   "id": "hn:50936654",
-   "source": "hn",
-   "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
-   "url": "https://www.dockazor.com/",
-   "published_at": "2026-12-17T14:55:13Z",
-   "extra": "points=2"
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results",
+   "source": "reddit",
+   "title": "Inconsistencies in Unsloth's LiveCodeBench Results",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results/",
+   "published_at": "2026-11-02T21:05:47+00:00",
+   "extra": ""
   },
   {
-   "id": "hn:50936318",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090",
+   "source": "reddit",
+   "title": "Does it make any sense to run a 5090 with a 4090?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm92qz/does_it_make_any_sense_to_run_a_5090_with_a_4090/",
+   "published_at": "2026-11-02T20:49:41+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef",
+   "source": "reddit",
+   "title": "Kind of enjoying the ISTA (GSQ-RCO) vs Unsloth beef",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8xhn/kind_of_enjoying_the_ista_gsqrco_vs_unsloth_beef/",
+   "published_at": "2026-11-02T20:43:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in",
+   "source": "reddit",
+   "title": "Amazon Is Allegedly Canceling GPU Orders And, In Rare Cases, Closing Accounts For Purchasing Compute Hardware; Tim Sweeney Also A Victim Of This Practice",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8o8g/amazon_is_allegedly_canceling_gpu_orders_and_in/",
+   "published_at": "2026-11-02T20:33:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality",
+   "source": "reddit",
+   "title": "YSK: Strata and polystrata have this functionality called answer_room",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm8aki/ysk_strata_and_polystrata_have_this_functionality/",
+   "published_at": "2026-11-02T20:19:39+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:50325635",
    "source": "hn",
-   "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-   "url": "https://github.com/openspans/openspans",
-   "published_at": "2026-12-17T14:33:08Z",
+   "title": "Ask HN: What is a good open-weight alternative to Claude Code?",
+   "url": "https://news.ycombinator.com/item?id=50325635",
+   "published_at": "2026-11-01T13:43:57Z",
    "extra": "points=1"
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve",
-   "source": "reddit",
-   "title": "My Local AI seems pretty confident it can solve the 3 body problem...",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve/",
-   "published_at": "2026-11-03T00:03:57+00:00",
+   "id": "openai:https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+   "source": "openai",
+   "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+   "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+   "published_at": "2026-09-23T02:00:00+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face",
    "source": "reddit",
-   "title": "Why don't more people use QwenPaw as a Harness?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness/",
-   "published_at": "2026-11-02T23:56:48+00:00",
+   "title": "FreedomIntelligence/HuatuoGPT-3-27B · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpaxud/freedomintelligencehuatuogpt327b_hugging_face/",
+   "published_at": "2026-09-24T19:20:54+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on",
    "source": "reddit",
-   "title": "Follow up on \"Is it time to jump ship from OpenCode? \"",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode/",
-   "published_at": "2026-11-02T23:36:49+00:00",
+   "title": "Built a self-hosted control panel for local AI on your own GPU box. Run llama.cpp chat, stable-diffusion.cpp images, and audio.cpp speech/music from one browser tab; Optimizes, benchmarks, fits, abliterates, scales, and educates. DavidAU qwen3.8-27b guffs as baseline, reproducable quants at speed.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp9kpu/built_a_selfhosted_control_panel_for_local_ai_on/",
+   "published_at": "2026-09-24T18:29:00+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference",
    "source": "reddit",
-   "title": "[GPU Lawyer] Deepseek 4.1 Flash 1018 on 4 32GB V100s -- pushing 40 tok/s decode, and will test across 8 v100s next.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s/",
-   "published_at": "2026-11-02T23:05:12+00:00",
+   "title": "Epyc for inference",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp85tu/epyc_for_inference/",
+   "published_at": "2026-09-24T17:36:43+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second",
    "source": "reddit",
-   "title": "Qwen 3.8 27b is sometimes so smart it scares me...",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me/",
-   "published_at": "2026-11-02T22:42:11+00:00",
+   "title": "Qwen3.8-Flash-Next on 12GB VRAM - 65 tokens per second",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp7zyb/qwen38flashnext_on_12gb_vram_65_tokens_per_second/",
+   "published_at": "2026-09-24T17:30:44+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb",
    "source": "reddit",
-   "title": "New sparse attention method for ultra-long context",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context/",
-   "published_at": "2026-11-02T22:24:18+00:00",
+   "title": "Would this be super fast for Qwen 27b & next? 32GB isn't much overhead for Q8 + 256k context",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wp75t0/would_this_be_super_fast_for_qwen_27b_next_32gb/",
+   "published_at": "2026-09-24T16:59:41+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill",
-   "source": "reddit",
-   "title": "[Paper] RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill/",
-   "published_at": "2026-11-02T21:54:28+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on",
-   "source": "reddit",
-   "title": "Hierarchos Native update: faster streaming on Intel HD 520, RDNA3 qualification, and a GPT-2 parity fix",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on/",
-   "published_at": "2026-11-02T21:08:42+00:00",
+   "id": "openai:https://openai.com/index/the-den-family-social",
+   "source": "openai",
+   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
+   "url": "https://openai.com/index/the-den-family-social",
+   "published_at": "2026-10-01T00:00:00+00:00",
    "extra": ""
   }
  ],
