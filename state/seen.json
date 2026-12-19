@@ -4689,73 +4689,11 @@
   "openai:https://openai.com/business/customer-stories/perfectted": "2026-12-19T04:56:40.711202+00:00",
   "openrouter:amazon/ergo-1.0:batch": "2026-12-19T04:56:40.711202+00:00",
   "hn:50928922": "2026-12-19T04:56:40.711202+00:00",
-  "hn:50960392": "2026-12-19T04:56:41.177348+00:00"
+  "hn:50960392": "2026-12-19T04:56:41.177348+00:00",
+  "openrouter:qwen/qwen4-35b-a3b:batch": "2026-12-19T10:39:11.263944+00:00",
+  "hn:50961785": "2026-12-19T10:39:11.778102+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve",
-   "source": "reddit",
-   "title": "My Local AI seems pretty confident it can solve the 3 body problem...",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve/",
-   "published_at": "2026-11-03T00:03:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness",
-   "source": "reddit",
-   "title": "Why don't more people use QwenPaw as a Harness?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness/",
-   "published_at": "2026-11-02T23:56:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode",
-   "source": "reddit",
-   "title": "Follow up on \"Is it time to jump ship from OpenCode? \"",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode/",
-   "published_at": "2026-11-02T23:36:49+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s",
-   "source": "reddit",
-   "title": "[GPU Lawyer] Deepseek 4.1 Flash 1018 on 4 32GB V100s -- pushing 40 tok/s decode, and will test across 8 v100s next.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s/",
-   "published_at": "2026-11-02T23:05:12+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me",
-   "source": "reddit",
-   "title": "Qwen 3.8 27b is sometimes so smart it scares me...",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me/",
-   "published_at": "2026-11-02T22:42:11+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context",
-   "source": "reddit",
-   "title": "New sparse attention method for ultra-long context",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context/",
-   "published_at": "2026-11-02T22:24:18+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill",
-   "source": "reddit",
-   "title": "[Paper] RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill/",
-   "published_at": "2026-11-02T21:54:28+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on",
-   "source": "reddit",
-   "title": "Hierarchos Native update: faster streaming on Intel HD 520, RDNA3 qualification, and a GPT-2 parity fix",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on/",
-   "published_at": "2026-11-02T21:08:42+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9i4x/inconsistencies_in_unsloths_livecodebench_results",
    "source": "reddit",
@@ -36645,6 +36583,78 @@
    "extra": ""
   },
   {
+   "id": "hn:50059605",
+   "source": "hn",
+   "title": "Show HN: Henge Days – When does sunlight directly hit the wall of a building?",
+   "url": "https://hengedays.com/",
+   "published_at": "2026-10-12T17:18:47Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50058032",
+   "source": "hn",
+   "title": "Show HN: E2E – Open-source agentic testing framework for web, iOS and Android",
+   "url": "https://github.com/tester-army/e2e",
+   "published_at": "2026-10-12T15:41:29Z",
+   "extra": "points=6"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdxspd/countering_misuse_of_ai_september_2026_anthropic",
+   "source": "reddit",
+   "title": "Countering misuse of AI: September 2026 / Anthropic",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdxspd/countering_misuse_of_ai_september_2026_anthropic/",
+   "published_at": "2026-09-12T00:36:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xml01c/rx580polaris_amd_on_a_mac_with_near_vulkan",
+   "source": "reddit",
+   "title": "RX580(Polaris AMD) on a MAC with near Vulkan performance!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xml01c/rx580polaris_amd_on_a_mac_with_near_vulkan/",
+   "published_at": "2026-11-03T05:51:22+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmjipa/underrated_benefit_of_local_ai_speed",
+   "source": "reddit",
+   "title": "Underrated benefit of Local AI: Speed",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmjipa/underrated_benefit_of_local_ai_speed/",
+   "published_at": "2026-11-03T04:31:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max",
+   "source": "reddit",
+   "title": "Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and qwen4-omni-120b",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max/",
+   "published_at": "2026-11-03T03:55:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmisvg/todays_strata_update_boosts_performance_for_r9700",
+   "source": "reddit",
+   "title": "Today's Strata update boosts performance for R9700 users in Flash Next",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmisvg/todays_strata_update_boosts_performance_for_r9700/",
+   "published_at": "2026-11-03T03:54:08+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmgmd8/rtx_8000_48gb_prices_have_decreased_over_the_last",
+   "source": "reddit",
+   "title": "Rtx 8000 48gb prices have decreased over the last two years while 3090 doubled.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmgmd8/rtx_8000_48gb_prices_have_decreased_over_the_last/",
+   "published_at": "2026-11-03T02:09:42+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xme6c5/lfm317b_quantization_report_36_gb_vram_lossless",
+   "source": "reddit",
+   "title": "LFM3-1.7B quantization report: 3.6 GB VRAM lossless; 2.2 GB with modest degradation",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xme6c5/lfm317b_quantization_report_36_gb_vram_lossless/",
+   "published_at": "2026-11-03T00:15:48+00:00",
+   "extra": ""
+  },
+  {
    "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
    "source": "openai",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -36861,6 +36871,14 @@
    "extra": "context=1048576"
   },
   {
+   "id": "openrouter:meta/muse-glimmer-1.5",
+   "source": "openrouter",
+   "title": "Meta: Muse Glimmer 1.5",
+   "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+   "published_at": "2026-12-18T21:52:37+00:00",
+   "extra": "context=1048576"
+  },
+  {
    "id": "openrouter:~google/gemini-helium-latest",
    "source": "openrouter",
    "title": "Google: Gemini Helium Latest",
@@ -37045,75 +37063,67 @@
    "extra": "points=1"
   },
   {
-   "id": "hn:50059605",
-   "source": "hn",
-   "title": "Show HN: Henge Days – When does sunlight directly hit the wall of a building?",
-   "url": "https://hengedays.com/",
-   "published_at": "2026-10-12T17:18:47Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50058032",
-   "source": "hn",
-   "title": "Show HN: E2E – Open-source agentic testing framework for web, iOS and Android",
-   "url": "https://github.com/tester-army/e2e",
-   "published_at": "2026-10-12T15:41:29Z",
-   "extra": "points=6"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wdxspd/countering_misuse_of_ai_september_2026_anthropic",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve",
    "source": "reddit",
-   "title": "Countering misuse of AI: September 2026 / Anthropic",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wdxspd/countering_misuse_of_ai_september_2026_anthropic/",
-   "published_at": "2026-09-12T00:36:16+00:00",
+   "title": "My Local AI seems pretty confident it can solve the 3 body problem...",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdwor/my_local_ai_seems_pretty_confident_it_can_solve/",
+   "published_at": "2026-11-03T00:03:57+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xml01c/rx580polaris_amd_on_a_mac_with_near_vulkan",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness",
    "source": "reddit",
-   "title": "RX580(Polaris AMD) on a MAC with near Vulkan performance!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xml01c/rx580polaris_amd_on_a_mac_with_near_vulkan/",
-   "published_at": "2026-11-03T05:51:22+00:00",
+   "title": "Why don't more people use QwenPaw as a Harness?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmdpra/why_dont_more_people_use_qwenpaw_as_a_harness/",
+   "published_at": "2026-11-02T23:56:48+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmjipa/underrated_benefit_of_local_ai_speed",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode",
    "source": "reddit",
-   "title": "Underrated benefit of Local AI: Speed",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmjipa/underrated_benefit_of_local_ai_speed/",
-   "published_at": "2026-11-03T04:31:23+00:00",
+   "title": "Follow up on \"Is it time to jump ship from OpenCode? \"",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmd9aw/follow_up_on_is_it_time_to_jump_ship_from_opencode/",
+   "published_at": "2026-11-02T23:36:49+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s",
    "source": "reddit",
-   "title": "Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and qwen4-omni-120b",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max/",
-   "published_at": "2026-11-03T03:55:43+00:00",
+   "title": "[GPU Lawyer] Deepseek 4.1 Flash 1018 on 4 32GB V100s -- pushing 40 tok/s decode, and will test across 8 v100s next.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmcibh/gpu_lawyer_deepseek_41_flash_1018_on_4_32gb_v100s/",
+   "published_at": "2026-11-02T23:05:12+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmisvg/todays_strata_update_boosts_performance_for_r9700",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me",
    "source": "reddit",
-   "title": "Today's Strata update boosts performance for R9700 users in Flash Next",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmisvg/todays_strata_update_boosts_performance_for_r9700/",
-   "published_at": "2026-11-03T03:54:08+00:00",
+   "title": "Qwen 3.8 27b is sometimes so smart it scares me...",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbym0/qwen_38_27b_is_sometimes_so_smart_it_scares_me/",
+   "published_at": "2026-11-02T22:42:11+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmgmd8/rtx_8000_48gb_prices_have_decreased_over_the_last",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context",
    "source": "reddit",
-   "title": "Rtx 8000 48gb prices have decreased over the last two years while 3090 doubled.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmgmd8/rtx_8000_48gb_prices_have_decreased_over_the_last/",
-   "published_at": "2026-11-03T02:09:42+00:00",
+   "title": "New sparse attention method for ultra-long context",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmbj0v/new_sparse_attention_method_for_ultralong_context/",
+   "published_at": "2026-11-02T22:24:18+00:00",
    "extra": ""
   },
   {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xme6c5/lfm317b_quantization_report_36_gb_vram_lossless",
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill",
    "source": "reddit",
-   "title": "LFM3-1.7B quantization report: 3.6 GB VRAM lossless; 2.2 GB with modest degradation",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xme6c5/lfm317b_quantization_report_36_gb_vram_lossless/",
-   "published_at": "2026-11-03T00:15:48+00:00",
+   "title": "[Paper] RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmarrf/paper_ridgefill_trainingfree_latelayer_cache_fill/",
+   "published_at": "2026-11-02T21:54:28+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on",
+   "source": "reddit",
+   "title": "Hierarchos Native update: faster streaming on Intel HD 520, RDNA3 qualification, and a GPT-2 parity fix",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm9kx1/hierarchos_native_update_faster_streaming_on/",
+   "published_at": "2026-11-02T21:08:42+00:00",
    "extra": ""
   }
  ],
@@ -53137,6 +53147,16 @@
    "extra": "points=2",
    "event_type": "release",
    "summary": "FerrisLM – Run a local LLM in the browser (open source)"
+  },
+  {
+   "id": "hn:50961785",
+   "source": "hn",
+   "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+   "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+   "published_at": "2026-12-19T05:22:59Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)"
   }
  ]
 }
