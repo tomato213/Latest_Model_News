@@ -4732,289 +4732,10 @@
   "hn:50954058": "2026-12-20T18:46:39.755825+00:00",
   "hn:50978937": "2026-12-20T18:46:40.203323+00:00",
   "openrouter:meta/muse-glimmer-1.5": "2026-12-20T22:16:10.352217+00:00",
-  "hn:50956499": "2026-12-20T22:16:10.352217+00:00"
+  "hn:50956499": "2026-12-20T22:16:10.352217+00:00",
+  "hn:50959772": "2026-12-21T01:31:17.523750+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoh2s7/rather_qwen427b_at_1m_ctx_than_a_big_moe_at_128k",
-   "source": "reddit",
-   "title": "Rather Qwen4-27b at 1M ctx than a big MOE at 128k",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoh2s7/rather_qwen427b_at_1m_ctx_than_a_big_moe_at_128k/",
-   "published_at": "2026-11-05T12:11:04+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoglot/quantization_livestream_with_goats_of_inference",
-   "source": "reddit",
-   "title": "Quantization livestream with goats of inference",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoglot/quantization_livestream_with_goats_of_inference/",
-   "published_at": "2026-11-05T11:46:10+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xogbx6/hardware",
-   "source": "reddit",
-   "title": "Hardware?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xogbx6/hardware/",
-   "published_at": "2026-11-05T11:30:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xofnbi/thinking_about_upgrading_ram_to_128gb",
-   "source": "reddit",
-   "title": "Thinking about upgrading ram to 128GB",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xofnbi/thinking_about_upgrading_ram_to_128gb/",
-   "published_at": "2026-11-05T10:50:26+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:50359936",
-   "source": "hn",
-   "title": "Show HN: Spooler – a simple, managed message queue",
-   "url": "https://spooler.sh/",
-   "published_at": "2026-11-04T00:02:30Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50358314",
-   "source": "hn",
-   "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
-   "url": "https://github.com/finic-ai/kairos",
-   "published_at": "2026-11-03T21:16:48Z",
-   "extra": "points=52"
-  },
-  {
-   "id": "openrouter:tencent/hy4",
-   "source": "openrouter",
-   "title": "Tencent: Hy4",
-   "url": "https://openrouter.ai/tencent/hy4",
-   "published_at": "2026-11-04T04:20:31+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xow94y/level1techs_the_cuda_hour_is_late_also_who_made",
-   "source": "reddit",
-   "title": "Level1Techs - The CUDA hour is Late. Also, Who Made the R9700 this fast?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xow94y/level1techs_the_cuda_hour_is_late_also_who_made/",
-   "published_at": "2026-11-05T22:25:54+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoqgar/spark_your_ai_workflows_with_edgemesa_n_ai",
-   "source": "reddit",
-   "title": "Spark your AI Workflows with EdgeMesa N AI+",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoqgar/spark_your_ai_workflows_with_edgemesa_n_ai/",
-   "published_at": "2026-11-05T18:35:28+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates",
-   "source": "reddit",
-   "title": "DeepSeek-V4.1-Flash-1017 on one RTX 3090: Big updates to the Delta Inference Engine v0.93. Same 41 tok/s at 192GB/IQ2 at better quality, usable from 64 GB RAM, first token ~40% sooner, new Unsloth quants at full speed, EXL3, basic multi-GPU, public CI and more",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates/",
-   "published_at": "2026-11-05T18:23:22+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoogj8/nemotron_35_bolt_e4b_on_jetson_orin_nano_super_at",
-   "source": "reddit",
-   "title": "Nemotron 3.5 Bolt E4B on Jetson Orin Nano Super at 27.7 tok/s!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoogj8/nemotron_35_bolt_e4b_on_jetson_orin_nano_super_at/",
-   "published_at": "2026-11-05T17:20:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo9gh/add_support_for_the_xing4_0_by_shuxiaoqiong_pull",
-   "source": "reddit",
-   "title": "Add support for the xing4_0 by shuxiaoqiong · Pull Request #31589 · ggml-org/llama.cpp",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo9gh/add_support_for_the_xing4_0_by_shuxiaoqiong_pull/",
-   "published_at": "2026-11-05T17:13:16+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo730/can_opus_weightspaceedit_qwen3827b_to_refuse_less",
-   "source": "reddit",
-   "title": "Can Opus weight-space-edit Qwen3.8-27B to refuse less? Yes",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo730/can_opus_weightspaceedit_qwen3827b_to_refuse_less/",
-   "published_at": "2026-11-05T17:10:49+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo0pp/paper_specopd_branchparallel_onpolicy",
-   "source": "reddit",
-   "title": "[Paper] SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding - By Qwen",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo0pp/paper_specopd_branchparallel_onpolicy/",
-   "published_at": "2026-11-05T17:03:58+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xonxqo/training_a_sota_pangramlike_detector_on_a_4070ti",
-   "source": "reddit",
-   "title": "Training a SOTA Pangram-like detector on a 4070ti",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xonxqo/training_a_sota_pangramlike_detector_on_a_4070ti/",
-   "published_at": "2026-11-05T17:00:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xonmnb/where_is_qwen_4_and_ds_v41_5_pro_glm_55",
-   "source": "reddit",
-   "title": "Where is Qwen 4? And DS v4.1 / 5 pro ? Glm 5.5?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xonmnb/where_is_qwen_4_and_ds_v41_5_pro_glm_55/",
-   "published_at": "2026-11-05T16:49:17+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/openai-to-acquire-pierre",
-   "source": "openai",
-   "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-   "url": "https://openai.com/index/openai-to-acquire-pierre",
-   "published_at": "2026-11-04T14:30:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/daybreak-red-aws-govcloud",
-   "source": "openai",
-   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "published_at": "2026-11-04T07:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/a-thousand-fewer-paths-to-root",
-   "source": "openai",
-   "title": "A thousand fewer paths to root",
-   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-   "published_at": "2026-11-04T08:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp293p/knightshift_radio_livestreaming_radio_from_a",
-   "source": "reddit",
-   "title": "Knightshift Radio = livestreaming radio from a singel B70",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp293p/knightshift_radio_livestreaming_radio_from_a/",
-   "published_at": "2026-11-06T03:07:45+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp1qgc/how_much_can_a_m6_32gb_run",
-   "source": "reddit",
-   "title": "how much can a m6 32gb run?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp1qgc/how_much_can_a_m6_32gb_run/",
-   "published_at": "2026-11-06T02:42:11+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp00rz/i_got_server_side_barge_in_working_in",
-   "source": "reddit",
-   "title": "I got server side barge in working in VoiceManager TTS/STT, I'm stoked.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp00rz/i_got_server_side_barge_in_working_in/",
-   "published_at": "2026-11-06T01:17:33+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xozbe6/ccore_glb3dcoder_dataset_is_here_3918_rendered",
-   "source": "reddit",
-   "title": "CCORE GLB-3D-Coder dataset is here: 3,918 rendered and tested examples across 40 domains",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xozbe6/ccore_glb3dcoder_dataset_is_here_3918_rendered/",
-   "published_at": "2026-11-06T00:43:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoyr90/cpython_0day_vulnerabilities_threaten_the_ai",
-   "source": "reddit",
-   "title": "CPython 0-Day Vulnerabilities Threaten the AI Supply Chain",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoyr90/cpython_0day_vulnerabilities_threaten_the_ai/",
-   "published_at": "2026-11-06T00:17:41+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoykiu/running_deepseek_on_one_rtx_3090_20tks",
-   "source": "reddit",
-   "title": "Running deepseek on one RTX 3090: 20tks",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoykiu/running_deepseek_on_one_rtx_3090_20tks/",
-   "published_at": "2026-11-06T00:08:49+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoy5mj/this_makes_zero_sense_supply_and_demand_doesnt",
-   "source": "reddit",
-   "title": "This makes zero sense ... supply and demand doesn't work like this ... especially with all of the AI stock valuations crashing out rn ... any guesses as to what's really going on?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoy5mj/this_makes_zero_sense_supply_and_demand_doesnt/",
-   "published_at": "2026-11-05T23:51:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxx4a/qwen3827b_benchmark_6_inference_engines_gguf_vs",
-   "source": "reddit",
-   "title": "Qwen3.8-27B Benchmark: 6 Inference Engines, GGUF vs NInfer, 256K Context — Comparing Both Speed AND Quality",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxx4a/qwen3827b_benchmark_6_inference_engines_gguf_vs/",
-   "published_at": "2026-11-05T23:39:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxkq8/anyone_knows_anything_about_this_quantized_k31m",
-   "source": "reddit",
-   "title": "Anyone knows anything about this Quantized K3.1m Worth it?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxkq8/anyone_knows_anything_about_this_quantized_k31m/",
-   "published_at": "2026-11-05T23:24:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxcr3/72_ts_on_12gb_3060_gpu_arena",
-   "source": "reddit",
-   "title": "72 t/s on 12gb 3060 - GPU Arena",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxcr3/72_ts_on_12gb_3060_gpu_arena/",
-   "published_at": "2026-11-05T23:14:45+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xovnaa/maybe_well_get_cheap_ram_for_christmas_after_all",
-   "source": "reddit",
-   "title": "Maybe we'll get cheap RAM for Christmas after all!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xovnaa/maybe_well_get_cheap_ram_for_christmas_after_all/",
-   "published_at": "2026-11-05T22:00:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xov5e1/nooooo_oh_good_psu",
-   "source": "reddit",
-   "title": "Nooooo!!! Oh good, PSU",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xov5e1/nooooo_oh_good_psu/",
-   "published_at": "2026-11-05T21:40:10+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash",
-   "source": "reddit",
-   "title": "Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s from 2018. 200+ tok/s on code, ~110 on legal writing, 2,200 tok/s prefill at 128K, 524K context, every weight in VRAM",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash/",
-   "published_at": "2026-11-05T21:07:54+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xosw1w/appreciation_post_for_orcacybernano10",
-   "source": "reddit",
-   "title": "Appreciation post for OrcaCyber-Nano-1.0",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xosw1w/appreciation_post_for_orcacybernano10/",
-   "published_at": "2026-11-05T20:09:52+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xossr5/zai_chief_scientist_jie_tang_just_revealed_the",
-   "source": "reddit",
-   "title": "Z.ai chief scientist Jie Tang just revealed the training pipeline behind the upcoming GLM-5.5 (32B, 122B, and 256B)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xossr5/zai_chief_scientist_jie_tang_just_revealed_the/",
-   "published_at": "2026-11-05T20:06:15+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xos8ow/yet_another_exp_qwen_38_flash_rtx_3080_ti_12_gb",
-   "source": "reddit",
-   "title": "Yet Another Exp - Qwen 3.8 Flash - RTX 3080 TI 12 GB RAM - 64 GB RAM - Looking forward to see your results on similar RIG - On my shty Benchmark - Goal: Uber Demand Discovery Model Test - Video Result in comment",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xos8ow/yet_another_exp_qwen_38_flash_rtx_3080_ti_12_gb/",
-   "published_at": "2026-11-05T19:44:23+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoql51/deepseek_fixed_my_hdmi_display_show_case",
    "source": "reddit",
@@ -36752,196 +36473,12 @@
    "extra": ""
   },
   {
-   "id": "anthropic:risk-report-updates",
-   "source": "anthropic",
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-safeguards-ai-research",
-   "source": "anthropic",
-   "title": "Expanding Safeguards Ai Research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:disrupting-deceptive-recruitment-russia",
-   "source": "anthropic",
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:policy-principles-embedded-evaluators",
-   "source": "anthropic",
-   "title": "Policy Principles Embedded Evaluators",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:distillation-defenses",
-   "source": "anthropic",
-   "title": "Distillation Defenses",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "openrouter:prime-intellect/intellect-4",
-   "source": "openrouter",
-   "title": "Prime Intellect: INTELLECT-4",
-   "url": "https://openrouter.ai/prime-intellect/intellect-4",
-   "published_at": "2026-12-19T02:07:52+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:prime-intellect/intellect-4:free",
-   "source": "openrouter",
-   "title": "Prime Intellect: INTELLECT-4 (free)",
-   "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
-   "published_at": "2026-12-19T02:07:52+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "hn:50976291",
-   "source": "hn",
-   "title": "Open Weight Reciprocal License",
-   "url": "https://github.com/bitarray/owrl",
-   "published_at": "2026-12-20T12:41:49Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:50965010",
-   "source": "hn",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-   "published_at": "2026-12-19T13:56:20Z",
-   "extra": "points=3"
-  },
-  {
    "id": "hn:50959772",
    "source": "hn",
    "title": "Mistral's Open-Weight Strategy: How Open Source Makes Money",
    "url": "https://penchan.co/en/market/ai/mistral/open-source-strategy/",
    "published_at": "2026-12-19T00:38:51Z",
    "extra": "points=2"
-  },
-  {
-   "id": "hn:50971229",
-   "source": "hn",
-   "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
-   "url": "https://news.ycombinator.com/item?id=50971229",
-   "published_at": "2026-12-19T23:03:32Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50982167",
-   "source": "hn",
-   "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
-   "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
-   "published_at": "2026-12-20T21:47:15Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50982148",
-   "source": "hn",
-   "title": "Show HN: Barry – A new open-source barcode decoding library",
-   "url": "https://s1artie.github.io/barry/",
-   "published_at": "2026-12-20T21:45:00Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50966742",
-   "source": "hn",
-   "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
-   "url": "https://github.com/sshah03/tasklings",
-   "published_at": "2026-12-19T16:27:02Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50964253",
-   "source": "hn",
-   "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
-   "url": "https://narioinc.github.io/sentinel-v2/",
-   "published_at": "2026-12-19T12:10:23Z",
-   "extra": "points=1"
   },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xocdy6/did_anyone_tried_qwen3827b_qsa",
@@ -37229,6 +36766,486 @@
    "title": "My first experience with agentic AI",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xohbd3/my_first_experience_with_agentic_ai/",
    "published_at": "2026-11-05T12:23:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-safeguards-ai-research",
+   "source": "anthropic",
+   "title": "Expanding Safeguards Ai Research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:disrupting-deceptive-recruitment-russia",
+   "source": "anthropic",
+   "title": "Disrupting Deceptive Recruitment Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:policy-principles-embedded-evaluators",
+   "source": "anthropic",
+   "title": "Policy Principles Embedded Evaluators",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:distillation-defenses",
+   "source": "anthropic",
+   "title": "Distillation Defenses",
+   "url": "https://www.anthropic.com/news/distillation-defenses",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "openrouter:prime-intellect/intellect-4",
+   "source": "openrouter",
+   "title": "Prime Intellect: INTELLECT-4",
+   "url": "https://openrouter.ai/prime-intellect/intellect-4",
+   "published_at": "2026-12-19T02:07:52+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:prime-intellect/intellect-4:free",
+   "source": "openrouter",
+   "title": "Prime Intellect: INTELLECT-4 (free)",
+   "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+   "published_at": "2026-12-19T02:07:52+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:50976291",
+   "source": "hn",
+   "title": "Open Weight Reciprocal License",
+   "url": "https://github.com/bitarray/owrl",
+   "published_at": "2026-12-20T12:41:49Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50965010",
+   "source": "hn",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published_at": "2026-12-19T13:56:20Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50983673",
+   "source": "hn",
+   "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+   "url": "https://news.ycombinator.com/item?id=50983673",
+   "published_at": "2026-12-21T00:43:00Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50982926",
+   "source": "hn",
+   "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+   "url": "https://github.com/simoneamico-ux-dev/allowance",
+   "published_at": "2026-12-20T23:09:01Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50971229",
+   "source": "hn",
+   "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+   "url": "https://news.ycombinator.com/item?id=50971229",
+   "published_at": "2026-12-19T23:03:32Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50982167",
+   "source": "hn",
+   "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
+   "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
+   "published_at": "2026-12-20T21:47:15Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50982148",
+   "source": "hn",
+   "title": "Show HN: Barry – A new open-source barcode decoding library",
+   "url": "https://s1artie.github.io/barry/",
+   "published_at": "2026-12-20T21:45:00Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50966742",
+   "source": "hn",
+   "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+   "url": "https://github.com/sshah03/tasklings",
+   "published_at": "2026-12-19T16:27:02Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50964253",
+   "source": "hn",
+   "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+   "url": "https://narioinc.github.io/sentinel-v2/",
+   "published_at": "2026-12-19T12:10:23Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoh2s7/rather_qwen427b_at_1m_ctx_than_a_big_moe_at_128k",
+   "source": "reddit",
+   "title": "Rather Qwen4-27b at 1M ctx than a big MOE at 128k",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoh2s7/rather_qwen427b_at_1m_ctx_than_a_big_moe_at_128k/",
+   "published_at": "2026-11-05T12:11:04+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoglot/quantization_livestream_with_goats_of_inference",
+   "source": "reddit",
+   "title": "Quantization livestream with goats of inference",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoglot/quantization_livestream_with_goats_of_inference/",
+   "published_at": "2026-11-05T11:46:10+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xogbx6/hardware",
+   "source": "reddit",
+   "title": "Hardware?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xogbx6/hardware/",
+   "published_at": "2026-11-05T11:30:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xofnbi/thinking_about_upgrading_ram_to_128gb",
+   "source": "reddit",
+   "title": "Thinking about upgrading ram to 128GB",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xofnbi/thinking_about_upgrading_ram_to_128gb/",
+   "published_at": "2026-11-05T10:50:26+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:50359936",
+   "source": "hn",
+   "title": "Show HN: Spooler – a simple, managed message queue",
+   "url": "https://spooler.sh/",
+   "published_at": "2026-11-04T00:02:30Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50358314",
+   "source": "hn",
+   "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
+   "url": "https://github.com/finic-ai/kairos",
+   "published_at": "2026-11-03T21:16:48Z",
+   "extra": "points=52"
+  },
+  {
+   "id": "openrouter:tencent/hy4",
+   "source": "openrouter",
+   "title": "Tencent: Hy4",
+   "url": "https://openrouter.ai/tencent/hy4",
+   "published_at": "2026-11-04T04:20:31+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xow94y/level1techs_the_cuda_hour_is_late_also_who_made",
+   "source": "reddit",
+   "title": "Level1Techs - The CUDA hour is Late. Also, Who Made the R9700 this fast?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xow94y/level1techs_the_cuda_hour_is_late_also_who_made/",
+   "published_at": "2026-11-05T22:25:54+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoqgar/spark_your_ai_workflows_with_edgemesa_n_ai",
+   "source": "reddit",
+   "title": "Spark your AI Workflows with EdgeMesa N AI+",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoqgar/spark_your_ai_workflows_with_edgemesa_n_ai/",
+   "published_at": "2026-11-05T18:35:28+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates",
+   "source": "reddit",
+   "title": "DeepSeek-V4.1-Flash-1017 on one RTX 3090: Big updates to the Delta Inference Engine v0.93. Same 41 tok/s at 192GB/IQ2 at better quality, usable from 64 GB RAM, first token ~40% sooner, new Unsloth quants at full speed, EXL3, basic multi-GPU, public CI and more",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates/",
+   "published_at": "2026-11-05T18:23:22+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoogj8/nemotron_35_bolt_e4b_on_jetson_orin_nano_super_at",
+   "source": "reddit",
+   "title": "Nemotron 3.5 Bolt E4B on Jetson Orin Nano Super at 27.7 tok/s!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoogj8/nemotron_35_bolt_e4b_on_jetson_orin_nano_super_at/",
+   "published_at": "2026-11-05T17:20:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo9gh/add_support_for_the_xing4_0_by_shuxiaoqiong_pull",
+   "source": "reddit",
+   "title": "Add support for the xing4_0 by shuxiaoqiong · Pull Request #31589 · ggml-org/llama.cpp",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo9gh/add_support_for_the_xing4_0_by_shuxiaoqiong_pull/",
+   "published_at": "2026-11-05T17:13:16+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo730/can_opus_weightspaceedit_qwen3827b_to_refuse_less",
+   "source": "reddit",
+   "title": "Can Opus weight-space-edit Qwen3.8-27B to refuse less? Yes",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo730/can_opus_weightspaceedit_qwen3827b_to_refuse_less/",
+   "published_at": "2026-11-05T17:10:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoo0pp/paper_specopd_branchparallel_onpolicy",
+   "source": "reddit",
+   "title": "[Paper] SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding - By Qwen",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoo0pp/paper_specopd_branchparallel_onpolicy/",
+   "published_at": "2026-11-05T17:03:58+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xonxqo/training_a_sota_pangramlike_detector_on_a_4070ti",
+   "source": "reddit",
+   "title": "Training a SOTA Pangram-like detector on a 4070ti",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xonxqo/training_a_sota_pangramlike_detector_on_a_4070ti/",
+   "published_at": "2026-11-05T17:00:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xonmnb/where_is_qwen_4_and_ds_v41_5_pro_glm_55",
+   "source": "reddit",
+   "title": "Where is Qwen 4? And DS v4.1 / 5 pro ? Glm 5.5?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xonmnb/where_is_qwen_4_and_ds_v41_5_pro_glm_55/",
+   "published_at": "2026-11-05T16:49:17+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/openai-to-acquire-pierre",
+   "source": "openai",
+   "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+   "url": "https://openai.com/index/openai-to-acquire-pierre",
+   "published_at": "2026-11-04T14:30:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/daybreak-red-aws-govcloud",
+   "source": "openai",
+   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+   "published_at": "2026-11-04T07:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/a-thousand-fewer-paths-to-root",
+   "source": "openai",
+   "title": "A thousand fewer paths to root",
+   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+   "published_at": "2026-11-04T08:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp293p/knightshift_radio_livestreaming_radio_from_a",
+   "source": "reddit",
+   "title": "Knightshift Radio = livestreaming radio from a singel B70",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp293p/knightshift_radio_livestreaming_radio_from_a/",
+   "published_at": "2026-11-06T03:07:45+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp1qgc/how_much_can_a_m6_32gb_run",
+   "source": "reddit",
+   "title": "how much can a m6 32gb run?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp1qgc/how_much_can_a_m6_32gb_run/",
+   "published_at": "2026-11-06T02:42:11+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xp00rz/i_got_server_side_barge_in_working_in",
+   "source": "reddit",
+   "title": "I got server side barge in working in VoiceManager TTS/STT, I'm stoked.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xp00rz/i_got_server_side_barge_in_working_in/",
+   "published_at": "2026-11-06T01:17:33+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xozbe6/ccore_glb3dcoder_dataset_is_here_3918_rendered",
+   "source": "reddit",
+   "title": "CCORE GLB-3D-Coder dataset is here: 3,918 rendered and tested examples across 40 domains",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xozbe6/ccore_glb3dcoder_dataset_is_here_3918_rendered/",
+   "published_at": "2026-11-06T00:43:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoyr90/cpython_0day_vulnerabilities_threaten_the_ai",
+   "source": "reddit",
+   "title": "CPython 0-Day Vulnerabilities Threaten the AI Supply Chain",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoyr90/cpython_0day_vulnerabilities_threaten_the_ai/",
+   "published_at": "2026-11-06T00:17:41+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoykiu/running_deepseek_on_one_rtx_3090_20tks",
+   "source": "reddit",
+   "title": "Running deepseek on one RTX 3090: 20tks",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoykiu/running_deepseek_on_one_rtx_3090_20tks/",
+   "published_at": "2026-11-06T00:08:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoy5mj/this_makes_zero_sense_supply_and_demand_doesnt",
+   "source": "reddit",
+   "title": "This makes zero sense ... supply and demand doesn't work like this ... especially with all of the AI stock valuations crashing out rn ... any guesses as to what's really going on?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoy5mj/this_makes_zero_sense_supply_and_demand_doesnt/",
+   "published_at": "2026-11-05T23:51:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxx4a/qwen3827b_benchmark_6_inference_engines_gguf_vs",
+   "source": "reddit",
+   "title": "Qwen3.8-27B Benchmark: 6 Inference Engines, GGUF vs NInfer, 256K Context — Comparing Both Speed AND Quality",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxx4a/qwen3827b_benchmark_6_inference_engines_gguf_vs/",
+   "published_at": "2026-11-05T23:39:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxkq8/anyone_knows_anything_about_this_quantized_k31m",
+   "source": "reddit",
+   "title": "Anyone knows anything about this Quantized K3.1m Worth it?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxkq8/anyone_knows_anything_about_this_quantized_k31m/",
+   "published_at": "2026-11-05T23:24:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoxcr3/72_ts_on_12gb_3060_gpu_arena",
+   "source": "reddit",
+   "title": "72 t/s on 12gb 3060 - GPU Arena",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoxcr3/72_ts_on_12gb_3060_gpu_arena/",
+   "published_at": "2026-11-05T23:14:45+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xovnaa/maybe_well_get_cheap_ram_for_christmas_after_all",
+   "source": "reddit",
+   "title": "Maybe we'll get cheap RAM for Christmas after all!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xovnaa/maybe_well_get_cheap_ram_for_christmas_after_all/",
+   "published_at": "2026-11-05T22:00:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xov5e1/nooooo_oh_good_psu",
+   "source": "reddit",
+   "title": "Nooooo!!! Oh good, PSU",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xov5e1/nooooo_oh_good_psu/",
+   "published_at": "2026-11-05T21:40:10+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash",
+   "source": "reddit",
+   "title": "Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s from 2018. 200+ tok/s on code, ~110 on legal writing, 2,200 tok/s prefill at 128K, 524K context, every weight in VRAM",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash/",
+   "published_at": "2026-11-05T21:07:54+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xosw1w/appreciation_post_for_orcacybernano10",
+   "source": "reddit",
+   "title": "Appreciation post for OrcaCyber-Nano-1.0",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xosw1w/appreciation_post_for_orcacybernano10/",
+   "published_at": "2026-11-05T20:09:52+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xossr5/zai_chief_scientist_jie_tang_just_revealed_the",
+   "source": "reddit",
+   "title": "Z.ai chief scientist Jie Tang just revealed the training pipeline behind the upcoming GLM-5.5 (32B, 122B, and 256B)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xossr5/zai_chief_scientist_jie_tang_just_revealed_the/",
+   "published_at": "2026-11-05T20:06:15+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xos8ow/yet_another_exp_qwen_38_flash_rtx_3080_ti_12_gb",
+   "source": "reddit",
+   "title": "Yet Another Exp - Qwen 3.8 Flash - RTX 3080 TI 12 GB RAM - 64 GB RAM - Looking forward to see your results on similar RIG - On my shty Benchmark - Goal: Uber Demand Discovery Model Test - Video Result in comment",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xos8ow/yet_another_exp_qwen_38_flash_rtx_3080_ti_12_gb/",
+   "published_at": "2026-11-05T19:44:23+00:00",
    "extra": ""
   }
  ],
