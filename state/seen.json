@@ -4763,97 +4763,15 @@
   "hn:50976291": "2026-12-22T14:55:07.725980+00:00",
   "hn:51003283": "2026-12-22T14:55:08.105555+00:00",
   "hn:51003559": "2026-12-22T14:55:08.105555+00:00",
-  "hn:51004066": "2026-12-22T14:55:08.105555+00:00"
+  "hn:51004066": "2026-12-22T14:55:08.105555+00:00",
+  "hf:facebook/memor": "2026-12-22T20:47:14.593089+00:00",
+  "openrouter:scaledown/toolcall-fast": "2026-12-22T20:47:14.593089+00:00",
+  "hn:51009988": "2026-12-22T20:47:15.065108+00:00",
+  "hn:51009476": "2026-12-22T20:47:15.065108+00:00",
+  "hn:51007885": "2026-12-22T20:47:15.065108+00:00",
+  "hn:51012583": "2026-12-22T20:47:15.065108+00:00"
  },
  "pending": [
-  {
-   "id": "hn:50069921",
-   "source": "hn",
-   "title": "Show HN: Laya guard – a local check before your coding agent runs a command",
-   "url": "https://github.com/scs0209/laya-guard",
-   "published_at": "2026-10-13T11:22:25Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50070010",
-   "source": "hn",
-   "title": "Show HN: Spotatui, a Spotify TUI/GUI without web API rate limits",
-   "url": "https://github.com/LargeModGames/spotatui",
-   "published_at": "2026-10-13T11:32:00Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpg32w/7900_xtx_two_lowthinking_qwen_38_27b_quants_swift",
-   "source": "reddit",
-   "title": "7900 XTX — two \"low-thinking\" Qwen 3.8 27B quants (Swift + ThinkingCap) vs the regular quant",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpg32w/7900_xtx_two_lowthinking_qwen_38_27b_quants_swift/",
-   "published_at": "2026-09-24T22:49:08+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpe83z/qwen38flashnext_on_509064gb_with_llamacpp_seems",
-   "source": "reddit",
-   "title": "Qwen3.8-Flash-Next, on 5090+64gb, with Llama.cpp - Seems to not use ram?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpe83z/qwen38flashnext_on_509064gb_with_llamacpp_seems/",
-   "published_at": "2026-09-24T21:30:05+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpe2cm/better_alternatives_to_pocketpal_for_local_on",
-   "source": "reddit",
-   "title": "Better alternatives to PocketPal for Local on Android?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpe2cm/better_alternatives_to_pocketpal_for_local_on/",
-   "published_at": "2026-09-24T21:23:35+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpdho8/qwen_38_27b_be_like",
-   "source": "reddit",
-   "title": "Qwen 3.8 27b be like...",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpdho8/qwen_38_27b_be_like/",
-   "published_at": "2026-09-24T21:00:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "source": "openai",
-   "title": "Measuring how AI agents handle everyday wet-lab science",
-   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "published_at": "2026-11-06T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq4pb6/does_anyone_use_none_reasoning_level_for_anything",
-   "source": "reddit",
-   "title": "Does anyone use None reasoning level for anything ever?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq4pb6/does_anyone_use_none_reasoning_level_for_anything/",
-   "published_at": "2026-11-07T11:59:19+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq2pxr/stratadflash2gfx906mixedrocmcuda_use_cuda",
-   "source": "reddit",
-   "title": "strata-dflash2-gfx906-mixed-rocm-cuda: use cuda alongside rocm and more",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq2pxr/stratadflash2gfx906mixedrocmcuda_use_cuda/",
-   "published_at": "2026-11-07T09:51:43+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq1y0y/paper_d3d_decoupled_diffusion_drafting_for",
-   "source": "reddit",
-   "title": "[Paper] D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq1y0y/paper_d3d_decoupled_diffusion_drafting_for/",
-   "published_at": "2026-11-07T09:00:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xpzdy6/lexisuite_aio_bootable_all_rust",
-   "source": "reddit",
-   "title": "LexiSuite AIO bootable all rust OS/Engine/Kernel/Tuning & training management suite. Runs kernel 7.4 rc1 by default as the kernel needs work. Engine runs Qwen3.8 27b faster with lossless 5-25% lead over llama.cpp. 100% solo authored. Built on for 7900xtx vulcan, should work on other AMD cards.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpzdy6/lexisuite_aio_bootable_all_rust/",
-   "published_at": "2026-11-07T06:19:12+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xpysba/plamo_3_translate_a_pfnet_collection",
    "source": "reddit",
@@ -36791,22 +36709,6 @@
    "extra": "points=3"
   },
   {
-   "id": "hn:50998181",
-   "source": "hn",
-   "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
-   "url": "https://github.com/reshaped/kodachi",
-   "published_at": "2026-12-21T22:03:34Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50982167",
-   "source": "hn",
-   "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
-   "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
-   "published_at": "2026-12-20T21:47:15Z",
-   "extra": "points=1"
-  },
-  {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xpvfx8/harness_leaderboard_kimi_code_hermes_pi_claude",
    "source": "reddit",
    "title": "Harness Leaderboard - Kimi Code, Hermes, Pi, Claude Code, Codex, and Others Were Benchmarked Against Terminal Bench 2.1 & Deep SWE 1.1",
@@ -36991,286 +36893,6 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "openai",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "published_at": "2026-12-22T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/gpt-ada-physics",
-   "source": "openai",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "published_at": "2026-12-21T06:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/next-generation-game-development",
-   "source": "openai",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "published_at": "2026-12-21T05:44:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "openai",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "published_at": "2026-12-21T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:updating-claudes-constitution",
-   "source": "anthropic",
-   "title": "Updating Claudes Constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:piloting-a-speed-limit",
-   "source": "anthropic",
-   "title": "Piloting A Speed Limit",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-safeguards-ai-research",
-   "source": "anthropic",
-   "title": "Expanding Safeguards Ai Research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:disrupting-deceptive-recruitment-russia",
-   "source": "anthropic",
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:policy-principles-embedded-evaluators",
-   "source": "anthropic",
-   "title": "Policy Principles Embedded Evaluators",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:risk-report-updates",
-   "source": "anthropic",
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "openrouter:openai/gpt-6.2-cyber",
-   "source": "openrouter",
-   "title": "OpenAI: GPT-6.2 Cyber",
-   "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
-   "published_at": "2026-12-21T21:25:42+00:00",
-   "extra": "context=1050000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-opus-5.6",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Opus 5.6",
-   "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
-   "published_at": "2026-12-21T18:22:39+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-sonnet-5.6",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Sonnet 5.6",
-   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
-   "published_at": "2026-12-21T18:22:38+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:subquadratic/subq-savant-1.5",
-   "source": "openrouter",
-   "title": "Subquadratic: SubQ Savant 1.5",
-   "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
-   "published_at": "2026-12-21T16:14:37+00:00",
-   "extra": "context=4194304"
-  },
-  {
-   "id": "hn:51006199",
-   "source": "hn",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-   "published_at": "2026-12-22T13:16:56Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50999055",
-   "source": "hn",
-   "title": "HN Discuss: It seems that Claude's main export is guardrails",
-   "url": "https://news.ycombinator.com/item?id=50999055",
-   "published_at": "2026-12-21T23:19:37Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50984081",
-   "source": "hn",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-   "published_at": "2026-12-21T01:36:01Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50999462",
-   "source": "hn",
-   "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-   "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-   "published_at": "2026-12-21T23:55:37Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50991552",
-   "source": "hn",
-   "title": "Olivares AI, a Linux server for all your AI",
-   "url": "https://news.ycombinator.com/item?id=50991552",
-   "published_at": "2026-12-21T14:59:58Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:50983673",
-   "source": "hn",
-   "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
-   "url": "https://news.ycombinator.com/item?id=50983673",
-   "published_at": "2026-12-21T00:43:00Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:50982926",
-   "source": "hn",
-   "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
-   "url": "https://github.com/simoneamico-ux-dev/allowance",
-   "published_at": "2026-12-20T23:09:01Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:51007466",
-   "source": "hn",
-   "title": "Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline",
-   "url": "https://momentlanes.app/?example=hn-predictions-history",
-   "published_at": "2026-12-22T14:47:57Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51001764",
-   "source": "hn",
-   "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-   "url": "https://confound-it.com/ursa",
-   "published_at": "2026-12-22T04:20:25Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50994446",
-   "source": "hn",
-   "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-   "url": "https://poros-mcp.vercel.app/",
-   "published_at": "2026-12-21T18:19:52Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50989640",
-   "source": "hn",
-   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-   "url": "https://github.com/NoyceDev/noyce",
-   "published_at": "2026-12-21T12:26:22Z",
-   "extra": "points=7"
-  },
-  {
-   "id": "hn:50982148",
-   "source": "hn",
-   "title": "Show HN: Barry – A new open-source barcode decoding library",
-   "url": "https://s1artie.github.io/barry/",
-   "published_at": "2026-12-20T21:45:00Z",
-   "extra": "points=1"
-  },
-  {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x66wl9/dropping_old_lowattention_tokens_so_long",
    "source": "reddit",
    "title": "Dropping old, low-attention tokens so long chat/agent sessions stay small.",
@@ -37445,6 +37067,454 @@
    "url": "https://autographmusic.com",
    "published_at": "2026-10-13T12:01:42Z",
    "extra": "points=3"
+  },
+  {
+   "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "openai",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published_at": "2026-12-22T19:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/openai-safety-cases-update",
+   "source": "openai",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "openai",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/gpt-ada-physics",
+   "source": "openai",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published_at": "2026-12-21T06:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/next-generation-game-development",
+   "source": "openai",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published_at": "2026-12-21T05:44:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "openai",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:updating-claudes-constitution",
+   "source": "anthropic",
+   "title": "Updating Claudes Constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:piloting-a-speed-limit",
+   "source": "anthropic",
+   "title": "Piloting A Speed Limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-safeguards-ai-research",
+   "source": "anthropic",
+   "title": "Expanding Safeguards Ai Research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:disrupting-deceptive-recruitment-russia",
+   "source": "anthropic",
+   "title": "Disrupting Deceptive Recruitment Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:policy-principles-embedded-evaluators",
+   "source": "anthropic",
+   "title": "Policy Principles Embedded Evaluators",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "openrouter:openai/gpt-6.2-cyber",
+   "source": "openrouter",
+   "title": "OpenAI: GPT-6.2 Cyber",
+   "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+   "published_at": "2026-12-21T21:25:42+00:00",
+   "extra": "context=1050000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-opus-5.6",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Opus 5.6",
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+   "published_at": "2026-12-21T18:22:39+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-opus-5.6:batch",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Opus 5.6 (batch)",
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+   "published_at": "2026-12-21T18:22:39+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-sonnet-5.6",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Sonnet 5.6",
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+   "published_at": "2026-12-21T18:22:38+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-sonnet-5.6:batch",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Sonnet 5.6 (batch)",
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
+   "published_at": "2026-12-21T18:22:38+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:subquadratic/subq-savant-1.5",
+   "source": "openrouter",
+   "title": "Subquadratic: SubQ Savant 1.5",
+   "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+   "published_at": "2026-12-21T16:14:37+00:00",
+   "extra": "context=4194304"
+  },
+  {
+   "id": "hn:51007615",
+   "source": "hn",
+   "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+   "url": "https://ai-gpl.org/",
+   "published_at": "2026-12-22T14:58:06Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51006199",
+   "source": "hn",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published_at": "2026-12-22T13:16:56Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50999055",
+   "source": "hn",
+   "title": "HN Discuss: It seems that Claude's main export is guardrails",
+   "url": "https://news.ycombinator.com/item?id=50999055",
+   "published_at": "2026-12-21T23:19:37Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50984081",
+   "source": "hn",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published_at": "2026-12-21T01:36:01Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51008764",
+   "source": "hn",
+   "title": "Show HN: A browsing companion that proactively helps you get things done",
+   "url": "https://www.heycotton.app/",
+   "published_at": "2026-12-22T16:09:40Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50999462",
+   "source": "hn",
+   "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
+   "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
+   "published_at": "2026-12-21T23:55:37Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50998181",
+   "source": "hn",
+   "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
+   "url": "https://github.com/reshaped/kodachi",
+   "published_at": "2026-12-21T22:03:34Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50991552",
+   "source": "hn",
+   "title": "Olivares AI, a Linux server for all your AI",
+   "url": "https://news.ycombinator.com/item?id=50991552",
+   "published_at": "2026-12-21T14:59:58Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50983673",
+   "source": "hn",
+   "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+   "url": "https://news.ycombinator.com/item?id=50983673",
+   "published_at": "2026-12-21T00:43:00Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:50982926",
+   "source": "hn",
+   "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+   "url": "https://github.com/simoneamico-ux-dev/allowance",
+   "published_at": "2026-12-20T23:09:01Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51012970",
+   "source": "hn",
+   "title": "Show HN: How safe is AI for kids?",
+   "url": "https://github.com/yaotsakpo/barth",
+   "published_at": "2026-12-22T20:34:39Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51012165",
+   "source": "hn",
+   "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
+   "url": "https://cryzo.dev/",
+   "published_at": "2026-12-22T19:47:18Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51007466",
+   "source": "hn",
+   "title": "Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline",
+   "url": "https://momentlanes.app/?example=hn-predictions-history",
+   "published_at": "2026-12-22T14:47:57Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51001764",
+   "source": "hn",
+   "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+   "url": "https://confound-it.com/ursa",
+   "published_at": "2026-12-22T04:20:25Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50994446",
+   "source": "hn",
+   "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+   "url": "https://poros-mcp.vercel.app/",
+   "published_at": "2026-12-21T18:19:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50989640",
+   "source": "hn",
+   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "url": "https://github.com/NoyceDev/noyce",
+   "published_at": "2026-12-21T12:26:22Z",
+   "extra": "points=7"
+  },
+  {
+   "id": "hn:50982167",
+   "source": "hn",
+   "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
+   "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
+   "published_at": "2026-12-20T21:47:15Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50982148",
+   "source": "hn",
+   "title": "Show HN: Barry – A new open-source barcode decoding library",
+   "url": "https://s1artie.github.io/barry/",
+   "published_at": "2026-12-20T21:45:00Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50069921",
+   "source": "hn",
+   "title": "Show HN: Laya guard – a local check before your coding agent runs a command",
+   "url": "https://github.com/scs0209/laya-guard",
+   "published_at": "2026-10-13T11:22:25Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50070010",
+   "source": "hn",
+   "title": "Show HN: Spotatui, a Spotify TUI/GUI without web API rate limits",
+   "url": "https://github.com/LargeModGames/spotatui",
+   "published_at": "2026-10-13T11:32:00Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpg32w/7900_xtx_two_lowthinking_qwen_38_27b_quants_swift",
+   "source": "reddit",
+   "title": "7900 XTX — two \"low-thinking\" Qwen 3.8 27B quants (Swift + ThinkingCap) vs the regular quant",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpg32w/7900_xtx_two_lowthinking_qwen_38_27b_quants_swift/",
+   "published_at": "2026-09-24T22:49:08+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpe83z/qwen38flashnext_on_509064gb_with_llamacpp_seems",
+   "source": "reddit",
+   "title": "Qwen3.8-Flash-Next, on 5090+64gb, with Llama.cpp - Seems to not use ram?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpe83z/qwen38flashnext_on_509064gb_with_llamacpp_seems/",
+   "published_at": "2026-09-24T21:30:05+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpe2cm/better_alternatives_to_pocketpal_for_local_on",
+   "source": "reddit",
+   "title": "Better alternatives to PocketPal for Local on Android?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpe2cm/better_alternatives_to_pocketpal_for_local_on/",
+   "published_at": "2026-09-24T21:23:35+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpdho8/qwen_38_27b_be_like",
+   "source": "reddit",
+   "title": "Qwen 3.8 27b be like...",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpdho8/qwen_38_27b_be_like/",
+   "published_at": "2026-09-24T21:00:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "source": "openai",
+   "title": "Measuring how AI agents handle everyday wet-lab science",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "published_at": "2026-11-06T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq4pb6/does_anyone_use_none_reasoning_level_for_anything",
+   "source": "reddit",
+   "title": "Does anyone use None reasoning level for anything ever?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq4pb6/does_anyone_use_none_reasoning_level_for_anything/",
+   "published_at": "2026-11-07T11:59:19+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq2pxr/stratadflash2gfx906mixedrocmcuda_use_cuda",
+   "source": "reddit",
+   "title": "strata-dflash2-gfx906-mixed-rocm-cuda: use cuda alongside rocm and more",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq2pxr/stratadflash2gfx906mixedrocmcuda_use_cuda/",
+   "published_at": "2026-11-07T09:51:43+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xq1y0y/paper_d3d_decoupled_diffusion_drafting_for",
+   "source": "reddit",
+   "title": "[Paper] D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xq1y0y/paper_d3d_decoupled_diffusion_drafting_for/",
+   "published_at": "2026-11-07T09:00:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xpzdy6/lexisuite_aio_bootable_all_rust",
+   "source": "reddit",
+   "title": "LexiSuite AIO bootable all rust OS/Engine/Kernel/Tuning & training management suite. Runs kernel 7.4 rc1 by default as the kernel needs work. Engine runs Qwen3.8 27b faster with lossless 5-25% lead over llama.cpp. 100% solo authored. Built on for 7900xtx vulcan, should work on other AMD cards.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpzdy6/lexisuite_aio_bootable_all_rust/",
+   "published_at": "2026-11-07T06:19:12+00:00",
+   "extra": ""
   }
  ],
  "pending_push": [
@@ -53677,6 +53747,46 @@
    "extra": "points=1",
    "event_type": "release",
    "summary": "Show HN: Open-Source FinOps Calculators (S3, Datadog/SigNoz, LLMs, AWS, UPI)"
+  },
+  {
+   "id": "hn:51009988",
+   "source": "hn",
+   "title": "Structure makes frontier models more expensive and open-weights models cheaper",
+   "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
+   "published_at": "2026-12-22T17:23:59Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Structure makes frontier models more expensive and open-weights models cheaper"
+  },
+  {
+   "id": "hn:51009476",
+   "source": "hn",
+   "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "published_at": "2026-12-22T16:52:15Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Quick-and-dirty primer on how to dive straight into open-weight models"
+  },
+  {
+   "id": "hn:51007885",
+   "source": "hn",
+   "title": "Multi-Agent RL: Teaching Open-Weight LLMs to Coordinate",
+   "url": "https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate",
+   "published_at": "2026-12-22T15:16:32Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Multi-Agent RL: Teaching Open-Weight LLMs to Coordinate"
+  },
+  {
+   "id": "hn:51012583",
+   "source": "hn",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "published_at": "2026-12-22T20:11:22Z",
+   "extra": "points=1",
+   "event_type": "release",
+   "summary": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)"
   }
  ]
 }
