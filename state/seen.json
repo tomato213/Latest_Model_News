@@ -4778,129 +4778,16 @@
   "openai:https://openai.com/index/gpt-ada-physics": "2026-12-23T07:47:06.648302+00:00",
   "openai:https://openai.com/index/next-generation-game-development": "2026-12-23T07:47:06.648302+00:00",
   "openrouter:google/gemini-nano-banana-3:batch": "2026-12-23T07:47:06.648302+00:00",
-  "hn:50984081": "2026-12-23T07:47:06.648302+00:00"
+  "hn:50984081": "2026-12-23T07:47:06.648302+00:00",
+  "hf:zai-org/GLM-5.4-BF16": "2026-12-23T15:42:24.126552+00:00",
+  "hf:zai-org/GLM-5.4": "2026-12-23T15:42:24.126552+00:00",
+  "modelscope:Qwen/Qwen3-TTS-12Hz-1.7B-Base": "2026-12-23T15:42:24.126552+00:00",
+  "hn:50991552": "2026-12-23T15:42:24.126552+00:00",
+  "hn:50989640": "2026-12-23T15:42:24.126552+00:00",
+  "hn:51023058": "2026-12-23T15:42:24.786397+00:00",
+  "hn:51020890": "2026-12-23T15:42:24.786397+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1ww7rxb/2x_3090_in_server_chassis_upgrade_time",
-   "source": "reddit",
-   "title": "2x 3090 in server chassis, upgrade time",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ww7rxb/2x_3090_in_server_chassis_upgrade_time/",
-   "published_at": "2026-10-02T22:59:08+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1ww6wvo/ive_ended_up_with_an_ai_lab_in_a_public_community",
-   "source": "reddit",
-   "title": "I've ended up with an AI lab in a public community college. What should we actually be teaching?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ww6wvo/ive_ended_up_with_an_ai_lab_in_a_public_community/",
-   "published_at": "2026-10-02T22:18:29+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49920621",
-   "source": "hn",
-   "title": "Show HN: Silta: family assistant on Matrix with continuity across context limits",
-   "url": "https://github.com/dmitry-markin/silta",
-   "published_at": "2026-10-01T12:11:34Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wggdpk/how_would_you_improve_my_qwen38_flash_next_setup",
-   "source": "reddit",
-   "title": "How would you improve my Qwen3.8 Flash Next setup?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wggdpk/how_would_you_improve_my_qwen38_flash_next_setup/",
-   "published_at": "2026-09-14T21:15:37+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgg4sx/animated_transition_from_aa_intelligence_index",
-   "source": "reddit",
-   "title": "Animated transition from AA Intelligence Index v4.1 to v4.3",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgg4sx/animated_transition_from_aa_intelligence_index/",
-   "published_at": "2026-09-14T21:06:23+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgeo55/nvidias_rtx_5090_vanishes_from_online_retail_in",
-   "source": "reddit",
-   "title": "Nvidia's RTX 5090 vanishes from online retail in the US — third-party sellers now demand as much as $9,500 for Nvidia's fastest GPU",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgeo55/nvidias_rtx_5090_vanishes_from_online_retail_in/",
-   "published_at": "2026-09-14T20:12:31+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgdi3q/base10s_charlie_oneill_on_why_kimi_and_glm_are",
-   "source": "reddit",
-   "title": "Base-10's Charlie O'Neill on why Kimi and GLM are \"almost objectively\" better than Opus 5",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgdi3q/base10s_charlie_oneill_on_why_kimi_and_glm_are/",
-   "published_at": "2026-09-14T19:30:55+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rjzz/who_else_gave_a_local_agent_the_full_control_of",
-   "source": "reddit",
-   "title": "Who else gave a local agent the full control of their checking account?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rjzz/who_else_gave_a_local_agent_the_full_control_of/",
-   "published_at": "2026-10-15T17:14:13+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rcid/unsloth_muse_spark_open_is_out",
-   "source": "reddit",
-   "title": "Unsloth Muse Spark Open is out!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rcid/unsloth_muse_spark_open_is_out/",
-   "published_at": "2026-10-15T17:06:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rblb/unsloth_muse_spark_open",
-   "source": "reddit",
-   "title": "UNSLOTH MUSE SPARK OPEN!!",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rblb/unsloth_muse_spark_open/",
-   "published_at": "2026-10-15T17:05:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6qou0/open_or_not",
-   "source": "reddit",
-   "title": "Open or not?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6qou0/open_or_not/",
-   "published_at": "2026-10-15T16:41:53+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6qc3j/nemotron_35_bolt_vs_nemo_35_super_vs_qwen_38_27bfn",
-   "source": "reddit",
-   "title": "Nemotron 3.5 Bolt vs Nemo 3.5 Super vs Qwen 3.8 27B/FN",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6qc3j/nemotron_35_bolt_vs_nemo_35_super_vs_qwen_38_27bfn/",
-   "published_at": "2026-10-15T16:28:32+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6ouoy/mistralaitimestral",
-   "source": "reddit",
-   "title": "mistralai/Timestral",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6ouoy/mistralaitimestral/",
-   "published_at": "2026-10-15T15:32:45+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6of05/atomicchatling31flashgguf_hugging_face",
-   "source": "reddit",
-   "title": "AtomicChat/Ling-3.1-flash-GGUF · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6of05/atomicchatling31flashgguf_hugging_face/",
-   "published_at": "2026-10-15T15:16:42+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6o31q/nvidianvidianemotron35bolt74ba9b24gb_hugging_face",
-   "source": "reddit",
-   "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6o31q/nvidianvidianemotron35bolt74ba9b24gb_hugging_face/",
-   "published_at": "2026-10-15T15:04:12+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6n6i4/benchmarks_results_with_filters_for_context_size",
    "source": "reddit",
@@ -37070,316 +36957,12 @@
    "extra": ""
   },
   {
-   "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
-   "source": "openai",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "published_at": "2026-12-22T19:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/openai-safety-cases-update",
-   "source": "openai",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "published_at": "2026-12-22T12:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "openai",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "published_at": "2026-12-22T00:00:00+00:00",
-   "extra": ""
-  },
-  {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:updating-claudes-constitution",
-   "source": "anthropic",
-   "title": "Updating Claudes Constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:piloting-a-speed-limit",
-   "source": "anthropic",
-   "title": "Piloting A Speed Limit",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-safeguards-ai-research",
-   "source": "anthropic",
-   "title": "Expanding Safeguards Ai Research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:disrupting-deceptive-recruitment-russia",
-   "source": "anthropic",
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:policy-principles-embedded-evaluators",
-   "source": "anthropic",
-   "title": "Policy Principles Embedded Evaluators",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:risk-report-updates",
-   "source": "anthropic",
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "hf:facebook/cowtracker2",
-   "source": "hf",
-   "title": "facebook/cowtracker2",
-   "url": "https://huggingface.co/facebook/cowtracker2",
-   "published_at": "2026-12-23T03:39:15.000Z",
-   "extra": "downloads=0 likes=3"
-  },
-  {
-   "id": "openrouter:openai/gpt-6.2-cyber",
-   "source": "openrouter",
-   "title": "OpenAI: GPT-6.2 Cyber",
-   "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
-   "published_at": "2026-12-21T21:25:42+00:00",
-   "extra": "context=1050000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-opus-5.6",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Opus 5.6",
-   "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
-   "published_at": "2026-12-21T18:22:39+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-opus-5.6:batch",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Opus 5.6 (batch)",
-   "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
-   "published_at": "2026-12-21T18:22:39+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-sonnet-5.6",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Sonnet 5.6",
-   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
-   "published_at": "2026-12-21T18:22:38+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:anthropic/claude-sonnet-5.6:batch",
-   "source": "openrouter",
-   "title": "Anthropic: Claude Sonnet 5.6 (batch)",
-   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
-   "published_at": "2026-12-21T18:22:38+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "openrouter:subquadratic/subq-savant-1.5",
-   "source": "openrouter",
-   "title": "Subquadratic: SubQ Savant 1.5",
-   "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
-   "published_at": "2026-12-21T16:14:37+00:00",
-   "extra": "context=4194304"
-  },
-  {
-   "id": "hn:51007615",
-   "source": "hn",
-   "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
-   "url": "https://ai-gpl.org/",
-   "published_at": "2026-12-22T14:58:06Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51006199",
-   "source": "hn",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-   "published_at": "2026-12-22T13:16:56Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50999055",
-   "source": "hn",
-   "title": "HN Discuss: It seems that Claude's main export is guardrails",
-   "url": "https://news.ycombinator.com/item?id=50999055",
-   "published_at": "2026-12-21T23:19:37Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51018510",
-   "source": "hn",
-   "title": "Einstein and Gödel, Reversed",
-   "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-   "published_at": "2026-12-23T04:50:36Z",
-   "extra": "points=6"
-  },
-  {
-   "id": "hn:51008764",
-   "source": "hn",
-   "title": "Show HN: A browsing companion that proactively helps you get things done",
-   "url": "https://www.heycotton.app/",
-   "published_at": "2026-12-22T16:09:40Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50999462",
-   "source": "hn",
-   "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-   "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-   "published_at": "2026-12-21T23:55:37Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:50998181",
-   "source": "hn",
-   "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
-   "url": "https://github.com/reshaped/kodachi",
-   "published_at": "2026-12-21T22:03:34Z",
-   "extra": "points=2"
-  },
-  {
    "id": "hn:50991552",
    "source": "hn",
    "title": "Olivares AI, a Linux server for all your AI",
    "url": "https://news.ycombinator.com/item?id=50991552",
    "published_at": "2026-12-21T14:59:58Z",
    "extra": "points=3"
-  },
-  {
-   "id": "hn:51015424",
-   "source": "hn",
-   "title": "Show HN: Dead-simple tech support for your parents",
-   "url": "https://github.com/cyranohelp/cyrano",
-   "published_at": "2026-12-22T23:08:23Z",
-   "extra": "points=8"
-  },
-  {
-   "id": "hn:51012970",
-   "source": "hn",
-   "title": "Show HN: How safe is AI for kids?",
-   "url": "https://github.com/yaotsakpo/barth",
-   "published_at": "2026-12-22T20:34:39Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:51012165",
-   "source": "hn",
-   "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
-   "url": "https://cryzo.dev/",
-   "published_at": "2026-12-22T19:47:18Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51007466",
-   "source": "hn",
-   "title": "Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline",
-   "url": "https://momentlanes.app/?example=hn-predictions-history",
-   "published_at": "2026-12-22T14:47:57Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51001764",
-   "source": "hn",
-   "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-   "url": "https://confound-it.com/ursa",
-   "published_at": "2026-12-22T04:20:25Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:50994446",
-   "source": "hn",
-   "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-   "url": "https://poros-mcp.vercel.app/",
-   "published_at": "2026-12-21T18:19:52Z",
-   "extra": "points=1"
   },
   {
    "id": "hn:50989640",
@@ -37547,6 +37130,470 @@
    "title": "So... Should we turn the page on this past week hype? or Do you have any success cases to inspire the rest?",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ww86ny/so_should_we_turn_the_page_on_this_past_week_hype/",
    "published_at": "2026-10-02T23:18:18+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "openai",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published_at": "2026-12-22T19:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/openai-safety-cases-update",
+   "source": "openai",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "openai",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:updating-claudes-constitution",
+   "source": "anthropic",
+   "title": "Updating Claudes Constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:piloting-a-speed-limit",
+   "source": "anthropic",
+   "title": "Piloting A Speed Limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-safeguards-ai-research",
+   "source": "anthropic",
+   "title": "Expanding Safeguards Ai Research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:disrupting-deceptive-recruitment-russia",
+   "source": "anthropic",
+   "title": "Disrupting Deceptive Recruitment Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:policy-principles-embedded-evaluators",
+   "source": "anthropic",
+   "title": "Policy Principles Embedded Evaluators",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "hf:facebook/cowtracker2",
+   "source": "hf",
+   "title": "facebook/cowtracker2",
+   "url": "https://huggingface.co/facebook/cowtracker2",
+   "published_at": "2026-12-23T03:39:15.000Z",
+   "extra": "downloads=0 likes=3"
+  },
+  {
+   "id": "modelscope:ZhipuAI/GLM-5.4",
+   "source": "modelscope",
+   "title": "GLM-5.4",
+   "url": "https://modelscope.cn/models/ZhipuAI/GLM-5.4",
+   "published_at": "2026-12-22T09:36:33+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:openai/gpt-6.2-cyber",
+   "source": "openrouter",
+   "title": "OpenAI: GPT-6.2 Cyber",
+   "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+   "published_at": "2026-12-21T21:25:42+00:00",
+   "extra": "context=1050000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-opus-5.6",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Opus 5.6",
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+   "published_at": "2026-12-21T18:22:39+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-opus-5.6:batch",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Opus 5.6 (batch)",
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+   "published_at": "2026-12-21T18:22:39+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-sonnet-5.6",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Sonnet 5.6",
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+   "published_at": "2026-12-21T18:22:38+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:anthropic/claude-sonnet-5.6:batch",
+   "source": "openrouter",
+   "title": "Anthropic: Claude Sonnet 5.6 (batch)",
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
+   "published_at": "2026-12-21T18:22:38+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "openrouter:subquadratic/subq-savant-1.5",
+   "source": "openrouter",
+   "title": "Subquadratic: SubQ Savant 1.5",
+   "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+   "published_at": "2026-12-21T16:14:37+00:00",
+   "extra": "context=4194304"
+  },
+  {
+   "id": "hn:51022650",
+   "source": "hn",
+   "title": "Looped Transformers; Qwen4 on the DGX Spark; the Open-Weight Gap [Seb Raschka] [video]",
+   "url": "https://www.youtube.com/watch?v=h8BWBNyeZhQ",
+   "published_at": "2026-12-23T13:15:11Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51020354",
+   "source": "hn",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "published_at": "2026-12-23T08:57:45Z",
+   "extra": "points=328"
+  },
+  {
+   "id": "hn:51019938",
+   "source": "hn",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "published_at": "2026-12-23T08:07:08Z",
+   "extra": "points=1071"
+  },
+  {
+   "id": "hn:51007615",
+   "source": "hn",
+   "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+   "url": "https://ai-gpl.org/",
+   "published_at": "2026-12-22T14:58:06Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51006199",
+   "source": "hn",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published_at": "2026-12-22T13:16:56Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50999055",
+   "source": "hn",
+   "title": "HN Discuss: It seems that Claude's main export is guardrails",
+   "url": "https://news.ycombinator.com/item?id=50999055",
+   "published_at": "2026-12-21T23:19:37Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51021952",
+   "source": "hn",
+   "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
+   "url": "https://wikimile.com/",
+   "published_at": "2026-12-23T12:13:11Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51018510",
+   "source": "hn",
+   "title": "Einstein and Gödel, Reversed",
+   "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
+   "published_at": "2026-12-23T04:50:36Z",
+   "extra": "points=6"
+  },
+  {
+   "id": "hn:51008764",
+   "source": "hn",
+   "title": "Show HN: A browsing companion that proactively helps you get things done",
+   "url": "https://www.heycotton.app/",
+   "published_at": "2026-12-22T16:09:40Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50999462",
+   "source": "hn",
+   "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
+   "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
+   "published_at": "2026-12-21T23:55:37Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:50998181",
+   "source": "hn",
+   "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
+   "url": "https://github.com/reshaped/kodachi",
+   "published_at": "2026-12-21T22:03:34Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51015424",
+   "source": "hn",
+   "title": "Show HN: Dead-simple tech support for your parents",
+   "url": "https://github.com/cyranohelp/cyrano",
+   "published_at": "2026-12-22T23:08:23Z",
+   "extra": "points=8"
+  },
+  {
+   "id": "hn:51012970",
+   "source": "hn",
+   "title": "Show HN: How safe is AI for kids?",
+   "url": "https://github.com/yaotsakpo/barth",
+   "published_at": "2026-12-22T20:34:39Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51012165",
+   "source": "hn",
+   "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
+   "url": "https://cryzo.dev/",
+   "published_at": "2026-12-22T19:47:18Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51007466",
+   "source": "hn",
+   "title": "Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline",
+   "url": "https://momentlanes.app/?example=hn-predictions-history",
+   "published_at": "2026-12-22T14:47:57Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51001764",
+   "source": "hn",
+   "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+   "url": "https://confound-it.com/ursa",
+   "published_at": "2026-12-22T04:20:25Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:50994446",
+   "source": "hn",
+   "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+   "url": "https://poros-mcp.vercel.app/",
+   "published_at": "2026-12-21T18:19:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1ww7rxb/2x_3090_in_server_chassis_upgrade_time",
+   "source": "reddit",
+   "title": "2x 3090 in server chassis, upgrade time",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ww7rxb/2x_3090_in_server_chassis_upgrade_time/",
+   "published_at": "2026-10-02T22:59:08+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1ww6wvo/ive_ended_up_with_an_ai_lab_in_a_public_community",
+   "source": "reddit",
+   "title": "I've ended up with an AI lab in a public community college. What should we actually be teaching?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ww6wvo/ive_ended_up_with_an_ai_lab_in_a_public_community/",
+   "published_at": "2026-10-02T22:18:29+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49920621",
+   "source": "hn",
+   "title": "Show HN: Silta: family assistant on Matrix with continuity across context limits",
+   "url": "https://github.com/dmitry-markin/silta",
+   "published_at": "2026-10-01T12:11:34Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wggdpk/how_would_you_improve_my_qwen38_flash_next_setup",
+   "source": "reddit",
+   "title": "How would you improve my Qwen3.8 Flash Next setup?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wggdpk/how_would_you_improve_my_qwen38_flash_next_setup/",
+   "published_at": "2026-09-14T21:15:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgg4sx/animated_transition_from_aa_intelligence_index",
+   "source": "reddit",
+   "title": "Animated transition from AA Intelligence Index v4.1 to v4.3",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgg4sx/animated_transition_from_aa_intelligence_index/",
+   "published_at": "2026-09-14T21:06:23+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgeo55/nvidias_rtx_5090_vanishes_from_online_retail_in",
+   "source": "reddit",
+   "title": "Nvidia's RTX 5090 vanishes from online retail in the US — third-party sellers now demand as much as $9,500 for Nvidia's fastest GPU",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgeo55/nvidias_rtx_5090_vanishes_from_online_retail_in/",
+   "published_at": "2026-09-14T20:12:31+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wgdi3q/base10s_charlie_oneill_on_why_kimi_and_glm_are",
+   "source": "reddit",
+   "title": "Base-10's Charlie O'Neill on why Kimi and GLM are \"almost objectively\" better than Opus 5",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wgdi3q/base10s_charlie_oneill_on_why_kimi_and_glm_are/",
+   "published_at": "2026-09-14T19:30:55+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rjzz/who_else_gave_a_local_agent_the_full_control_of",
+   "source": "reddit",
+   "title": "Who else gave a local agent the full control of their checking account?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rjzz/who_else_gave_a_local_agent_the_full_control_of/",
+   "published_at": "2026-10-15T17:14:13+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rcid/unsloth_muse_spark_open_is_out",
+   "source": "reddit",
+   "title": "Unsloth Muse Spark Open is out!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rcid/unsloth_muse_spark_open_is_out/",
+   "published_at": "2026-10-15T17:06:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6rblb/unsloth_muse_spark_open",
+   "source": "reddit",
+   "title": "UNSLOTH MUSE SPARK OPEN!!",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6rblb/unsloth_muse_spark_open/",
+   "published_at": "2026-10-15T17:05:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6qou0/open_or_not",
+   "source": "reddit",
+   "title": "Open or not?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6qou0/open_or_not/",
+   "published_at": "2026-10-15T16:41:53+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6qc3j/nemotron_35_bolt_vs_nemo_35_super_vs_qwen_38_27bfn",
+   "source": "reddit",
+   "title": "Nemotron 3.5 Bolt vs Nemo 3.5 Super vs Qwen 3.8 27B/FN",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6qc3j/nemotron_35_bolt_vs_nemo_35_super_vs_qwen_38_27bfn/",
+   "published_at": "2026-10-15T16:28:32+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6ouoy/mistralaitimestral",
+   "source": "reddit",
+   "title": "mistralai/Timestral",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6ouoy/mistralaitimestral/",
+   "published_at": "2026-10-15T15:32:45+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6of05/atomicchatling31flashgguf_hugging_face",
+   "source": "reddit",
+   "title": "AtomicChat/Ling-3.1-flash-GGUF · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6of05/atomicchatling31flashgguf_hugging_face/",
+   "published_at": "2026-10-15T15:16:42+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1x6o31q/nvidianvidianemotron35bolt74ba9b24gb_hugging_face",
+   "source": "reddit",
+   "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x6o31q/nvidianvidianemotron35bolt74ba9b24gb_hugging_face/",
+   "published_at": "2026-10-15T15:04:12+00:00",
    "extra": ""
   }
  ],
@@ -53820,6 +53867,26 @@
    "extra": "points=1",
    "event_type": "release",
    "summary": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)"
+  },
+  {
+   "id": "hn:51023058",
+   "source": "hn",
+   "title": "Spontaneous Misalignment in Open-Weight Models",
+   "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+   "published_at": "2026-12-23T13:52:26Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Spontaneous Misalignment in Open-Weight Models"
+  },
+  {
+   "id": "hn:51020890",
+   "source": "hn",
+   "title": "Show HN: Meshmog – Run open-weight LLMs across friends' GPUs",
+   "url": "https://meshmog.pdl.wtf/",
+   "published_at": "2026-12-23T10:05:12Z",
+   "extra": "points=2",
+   "event_type": "release",
+   "summary": "Show HN: Meshmog – Run open-weight LLMs across friends' GPUs"
   }
  ]
 }
