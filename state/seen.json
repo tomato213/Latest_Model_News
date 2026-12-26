@@ -4823,233 +4823,10 @@
   "hn:51025861": "2026-12-25T21:31:38.625100+00:00",
   "hn:51015424": "2026-12-25T21:31:38.625100+00:00",
   "hn:51052631": "2026-12-25T21:31:38.918920+00:00",
-  "hn:51051890": "2026-12-25T21:31:38.918920+00:00"
+  "hn:51051890": "2026-12-25T21:31:38.918920+00:00",
+  "hn:51029625": "2026-12-26T01:40:14.938336+00:00"
  },
  "pending": [
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjiuv9/is_it_just_me_or_nvidia_is_actually_cutting_its",
-   "source": "reddit",
-   "title": "Is it just me or Nvidia is actually cutting its own branch on which it sits ?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjiuv9/is_it_just_me_or_nvidia_is_actually_cutting_its/",
-   "published_at": "2026-09-18T06:54:22+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjio00/qwen_38_next_flash_appreciation_post",
-   "source": "reddit",
-   "title": "Qwen 3.8 Next Flash appreciation post",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjio00/qwen_38_next_flash_appreciation_post/",
-   "published_at": "2026-09-18T06:42:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjieap/made_the_horizontal_opensource_model_for_jev_with",
-   "source": "reddit",
-   "title": "Made the horizontal open-source model for Jev with RLCD, and it surpasses all the Jev benchmarks. HF space, benchmark, model, repo",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjieap/made_the_horizontal_opensource_model_for_jev_with/",
-   "published_at": "2026-09-18T06:25:03+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjh7ox/llamacpp_expertpool_fork_for_qwen_38_flash_next",
-   "source": "reddit",
-   "title": "llama.cpp expert-pool fork for Qwen 3.8 Flash next IQ4 + 16Gb VRAM tested on MI50 gfx906 with parameters",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjh7ox/llamacpp_expertpool_fork_for_qwen_38_flash_next/",
-   "published_at": "2026-09-18T05:19:31+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjgnok/ternary_bonsai_is_a_headless_chicken",
-   "source": "reddit",
-   "title": "Ternary Bonsai is a headless chicken",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjgnok/ternary_bonsai_is_a_headless_chicken/",
-   "published_at": "2026-09-18T04:50:15+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wje4xh/still_doesnt_get_what_jev_isis_it_just_a_more",
-   "source": "reddit",
-   "title": "still doesn’t get what Jev is…..is it just a more generalised BERT?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wje4xh/still_doesnt_get_what_jev_isis_it_just_a_more/",
-   "published_at": "2026-09-18T02:45:55+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openrouter:qwen/qwen3.8-max-prime",
-   "source": "openrouter",
-   "title": "Qwen: Qwen3.8 Max Prime",
-   "url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
-   "published_at": "2026-09-23T19:20:28+00:00",
-   "extra": "context=1000000"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpwm5z/muse_charm_but_local_and_free",
-   "source": "reddit",
-   "title": "muse charm but local and free",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpwm5z/muse_charm_but_local_and_free/",
-   "published_at": "2026-09-25T13:39:07+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwkqyb/fixed_longhorizon_task_drift_on_local_setups",
-   "source": "reddit",
-   "title": "Fixed long-horizon task drift on local setups using a deterministic state plugin",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwkqyb/fixed_longhorizon_task_drift_on_local_setups/",
-   "published_at": "2026-10-03T11:17:19+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs2okh/qwen_38_fn_getting_stressed_from_messing_up",
-   "source": "reddit",
-   "title": "Qwen 3.8 FN getting stressed from messing up",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs2okh/qwen_38_fn_getting_stressed_from_messing_up/",
-   "published_at": "2026-11-09T20:24:57+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs1nqc/confirming_apollomg_findings_organic_handmade",
-   "source": "reddit",
-   "title": "CONFIRMING APOLLO-MG FINDINGS: Organic Hand-Made Refusal-to-Fabricate bench: Q3.8FN>Q3.6-35B>Q3.8-27B with Gemma4(Orion-v1.1) 2nd best 👀 and king among fine-tunes.",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs1nqc/confirming_apollomg_findings_organic_handmade/",
-   "published_at": "2026-11-09T19:46:38+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs167d/ming_30_tts_sitting_alone_with_no_templates",
-   "source": "reddit",
-   "title": "Ming 3.0 TTS sitting alone with no templates",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs167d/ming_30_tts_sitting_alone_with_no_templates/",
-   "published_at": "2026-11-09T19:28:31+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0uxs/best_practices_for_provisioning_local_inference",
-   "source": "reddit",
-   "title": "Best Practices for Provisioning Local Inference to a Team?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0uxs/best_practices_for_provisioning_local_inference/",
-   "published_at": "2026-11-09T19:17:35+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0nx2/open_fable_52_when",
-   "source": "reddit",
-   "title": "Open Fable 5.2 when?",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0nx2/open_fable_52_when/",
-   "published_at": "2026-11-09T19:10:34+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0izk/from_the_finest_minds_of_our_age_to_the_dumbest",
-   "source": "reddit",
-   "title": "From the finest minds of our age to the dumbest monkeys on the planet",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0izk/from_the_finest_minds_of_our_age_to_the_dumbest/",
-   "published_at": "2026-11-09T19:05:36+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xryzby/why_vector_db_metadata_filters_fail_on_agent",
-   "source": "reddit",
-   "title": "Why vector DB metadata filters fail on agent memory write paths (0% raw leak vs 67% leak) reproducible offline test suite",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xryzby/why_vector_db_metadata_filters_fail_on_agent/",
-   "published_at": "2026-11-09T18:08:48+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xryile/local_first_open_source_alternative_to_grokbot",
-   "source": "reddit",
-   "title": "Local first open source alternative to GrokBot",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xryile/local_first_open_source_alternative_to_grokbot/",
-   "published_at": "2026-11-09T17:52:07+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons",
-   "source": "reddit",
-   "title": "More interesting and unusual Qwen3.5-4B neurons",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons/",
-   "published_at": "2026-11-09T17:46:55+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xrxwg1/conceptcountryqwenconcept27b_hugging_face",
-   "source": "reddit",
-   "title": "ConceptCountry/qwen-concept-27b · Hugging Face",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xrxwg1/conceptcountryqwenconcept27b_hugging_face/",
-   "published_at": "2026-11-09T17:29:27+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwkn3x/thanks_to_strata_i_have_quit_27b_for_qwen_flash",
-   "source": "reddit",
-   "title": "Thanks to Strata I have quit 27b for Qwen Flash (24gb VRAM plus 64gb ram)",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwkn3x/thanks_to_strata_i_have_quit_27b_for_qwen_flash/",
-   "published_at": "2026-10-03T11:11:08+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwk49n/the_ultimate_guide_to_multiharness_rl",
-   "source": "reddit",
-   "title": "The ultimate guide to multi-harness RL",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwk49n/the_ultimate_guide_to_multiharness_rl/",
-   "published_at": "2026-10-03T10:39:37+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwjrmw/local_ai_pc_7663_dual_epyc_dual_9709",
-   "source": "reddit",
-   "title": "Local Ai Pc 7663 Dual Epyc / Dual 9709",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwjrmw/local_ai_pc_7663_dual_epyc_dual_9709/",
-   "published_at": "2026-10-03T10:17:25+00:00",
-   "extra": ""
-  },
-  {
-   "id": "hn:49927572",
-   "source": "hn",
-   "title": "Ask HN: Why would I use Openrouter over something like DeepInfra directly?",
-   "url": "https://news.ycombinator.com/item?id=49927572",
-   "published_at": "2026-10-01T22:00:52Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:49927295",
-   "source": "hn",
-   "title": "Show HN: Graphene – Data analysis toolkit for your coding agent",
-   "url": "https://github.com/graphene-data/graphene",
-   "published_at": "2026-10-01T21:29:52Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:49927078",
-   "source": "hn",
-   "title": "Show HN: Fumble – keybr, but it learns from everything you type (macOS)",
-   "url": "https://fumble.alexmcconnell.ie",
-   "published_at": "2026-10-01T21:05:17Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:49926726",
-   "source": "hn",
-   "title": "Show HN: Rhun, an open-source code editor written in assembly",
-   "url": "https://rhun.app/",
-   "published_at": "2026-10-01T20:32:18Z",
-   "extra": "points=28"
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xsgpby/feat_external_ple_file_loading_by_pwilkin_pull",
-   "source": "reddit",
-   "title": "feat: external PLE file loading by pwilkin · Pull Request #31185 · ggml-org/llama.cpp",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsgpby/feat_external_ple_file_loading_by_pwilkin_pull/",
-   "published_at": "2026-11-10T07:26:42+00:00",
-   "extra": ""
-  },
-  {
-   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xsg2cu/prediction_more_enthusiasts_will_get_custom",
-   "source": "reddit",
-   "title": "Prediction: more enthusiasts will get custom quantisations build by opus and Asta for their hardware and precision needs",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsg2cu/prediction_more_enthusiasts_will_get_custom/",
-   "published_at": "2026-11-10T06:47:23+00:00",
-   "extra": ""
-  },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xsdy76/audio_embeddings_inference_in_cggml_with_clapcpp",
    "source": "reddit",
@@ -37339,252 +37116,12 @@
    "extra": ""
   },
   {
-   "id": "anthropic:joint-statement-cryptography",
-   "source": "anthropic",
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:updating-claudes-constitution",
-   "source": "anthropic",
-   "title": "Updating Claudes Constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:piloting-a-speed-limit",
-   "source": "anthropic",
-   "title": "Piloting A Speed Limit",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-safeguards-ai-research",
-   "source": "anthropic",
-   "title": "Expanding Safeguards Ai Research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:disrupting-deceptive-recruitment-russia",
-   "source": "anthropic",
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:policy-principles-embedded-evaluators",
-   "source": "anthropic",
-   "title": "Policy Principles Embedded Evaluators",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:risk-report-updates",
-   "source": "anthropic",
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ipo-close",
-   "source": "anthropic",
-   "title": "Ipo Close",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "title": "Anthropic Prices Initial Public Offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
-   "source": "anthropic",
-   "title": "Ai For Science Expands Foundations Research Institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:expanding-partnership-gsa",
-   "source": "anthropic",
-   "title": "Expanding Partnership Gsa",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:s1-sec",
-   "source": "anthropic",
-   "title": "S1 Sec",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
-   "source": "anthropic",
-   "title": "Donating Agent Skills To The Agentic Ai Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:open-call-guest-investigators-life-sciences",
-   "source": "anthropic",
-   "title": "Open Call Guest Investigators Life Sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-   "source": "anthropic",
-   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published_at": null,
-   "extra": ""
-  },
-  {
-   "id": "modelscope:ZhipuAI/GLM-5.4-FP8",
-   "source": "modelscope",
-   "title": "GLM-5.4-FP8",
-   "url": "https://modelscope.cn/models/ZhipuAI/GLM-5.4-FP8",
-   "published_at": "2026-12-24T03:50:49+00:00",
-   "extra": ""
-  },
-  {
-   "id": "openrouter:moonshotai/kimi-k3.2-flash",
-   "source": "openrouter",
-   "title": "MoonshotAI: Kimi K3.2 Flash",
-   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-   "published_at": "2026-12-25T13:57:46+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "openrouter:tencent/hy4.1-flash",
-   "source": "openrouter",
-   "title": "Tencent: Hy4.1 flash",
-   "url": "https://openrouter.ai/tencent/hy4.1-flash",
-   "published_at": "2026-12-24T04:01:42+00:00",
-   "extra": "context=1048576"
-  },
-  {
-   "id": "hn:51050695",
-   "source": "hn",
-   "title": "Show HN: NightStream",
-   "url": "https://github.com/imacul/Nigthstream",
-   "published_at": "2026-12-25T15:52:58Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51047009",
-   "source": "hn",
-   "title": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO",
-   "url": "https://comalice.github.io/sector-drift/",
-   "published_at": "2026-12-25T07:16:37Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:51039208",
-   "source": "hn",
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "published_at": "2026-12-24T15:58:39Z",
-   "extra": "points=19"
-  },
-  {
    "id": "hn:51029625",
    "source": "hn",
    "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
    "url": "https://news.ycombinator.com/item?id=51029625",
    "published_at": "2026-12-23T22:08:21Z",
    "extra": "points=1"
-  },
-  {
-   "id": "hn:51054102",
-   "source": "hn",
-   "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-   "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-   "published_at": "2026-12-25T21:23:34Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:51051634",
-   "source": "hn",
-   "title": "Claude refused to help organize my session export",
-   "url": "https://news.ycombinator.com/item?id=51051634",
-   "published_at": "2026-12-25T17:28:02Z",
-   "extra": "points=2"
-  },
-  {
-   "id": "hn:51049795",
-   "source": "hn",
-   "title": "Show HN: El-Modem (A software based VoIP Modem)",
-   "url": "https://github.com/donfanning/el-modem",
-   "published_at": "2026-12-25T14:14:57Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:51047992",
-   "source": "hn",
-   "title": "Code is now cheap, but our ideas are not, save them with your code",
-   "url": "https://news.ycombinator.com/item?id=51047992",
-   "published_at": "2026-12-25T10:15:06Z",
-   "extra": "points=4"
-  },
-  {
-   "id": "hn:51039976",
-   "source": "hn",
-   "title": "Show HN: Stylus – agentic vector graphics editor",
-   "url": "https://stylus.dev/",
-   "published_at": "2026-12-24T16:58:31Z",
-   "extra": "points=1"
-  },
-  {
-   "id": "hn:51034656",
-   "source": "hn",
-   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-   "url": "https://wikimile.com/",
-   "published_at": "2026-12-24T07:51:17Z",
-   "extra": "points=3"
-  },
-  {
-   "id": "hn:51047039",
-   "source": "hn",
-   "title": "Open Source, by Invitation",
-   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
-   "published_at": "2026-12-25T07:21:33Z",
-   "extra": "points=5"
-  },
-  {
-   "id": "hn:51043228",
-   "source": "hn",
-   "title": "Open Source, by Invitation",
-   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
-   "published_at": "2026-12-24T21:51:21Z",
-   "extra": "points=6"
-  },
-  {
-   "id": "hn:51040808",
-   "source": "hn",
-   "title": "Show HN: MacLock – a free, open-source timer to lock your Mac",
-   "url": "https://mor.llc/apps/maclock",
-   "published_at": "2026-12-24T18:08:28Z",
-   "extra": "points=5"
   },
   {
    "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xrtsk8/fork_of_anemll_to_get_fastest_qwen_38_27b_on_mac",
@@ -37800,6 +37337,486 @@
    "title": "OrcaReplay Archive is worth a look",
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjiw0q/orcareplay_archive_is_worth_a_look/",
    "published_at": "2026-09-18T06:56:07+00:00",
+   "extra": ""
+  },
+  {
+   "id": "anthropic:joint-statement-cryptography",
+   "source": "anthropic",
+   "title": "Joint Statement Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:updating-claudes-constitution",
+   "source": "anthropic",
+   "title": "Updating Claudes Constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:piloting-a-speed-limit",
+   "source": "anthropic",
+   "title": "Piloting A Speed Limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-safeguards-ai-research",
+   "source": "anthropic",
+   "title": "Expanding Safeguards Ai Research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:disrupting-deceptive-recruitment-russia",
+   "source": "anthropic",
+   "title": "Disrupting Deceptive Recruitment Russia",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:policy-principles-embedded-evaluators",
+   "source": "anthropic",
+   "title": "Policy Principles Embedded Evaluators",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:risk-report-updates",
+   "source": "anthropic",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ipo-close",
+   "source": "anthropic",
+   "title": "Ipo Close",
+   "url": "https://www.anthropic.com/news/ipo-close",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:anthropic-prices-initial-public-offering",
+   "source": "anthropic",
+   "title": "Anthropic Prices Initial Public Offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
+   "source": "anthropic",
+   "title": "Ai For Science Expands Foundations Research Institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:expanding-partnership-gsa",
+   "source": "anthropic",
+   "title": "Expanding Partnership Gsa",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:s1-sec",
+   "source": "anthropic",
+   "title": "S1 Sec",
+   "url": "https://www.anthropic.com/news/s1-sec",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:donating-agent-skills-to-the-agentic-ai-foundation",
+   "source": "anthropic",
+   "title": "Donating Agent Skills To The Agentic Ai Foundation",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:open-call-guest-investigators-life-sciences",
+   "source": "anthropic",
+   "title": "Open Call Guest Investigators Life Sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
+   "source": "anthropic",
+   "title": "Christopher Stubbs Joins Long Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "published_at": null,
+   "extra": ""
+  },
+  {
+   "id": "modelscope:ZhipuAI/GLM-5.4-FP8",
+   "source": "modelscope",
+   "title": "GLM-5.4-FP8",
+   "url": "https://modelscope.cn/models/ZhipuAI/GLM-5.4-FP8",
+   "published_at": "2026-12-24T03:50:49+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:moonshotai/kimi-k3.2-flash",
+   "source": "openrouter",
+   "title": "MoonshotAI: Kimi K3.2 Flash",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+   "published_at": "2026-12-25T13:57:46+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "openrouter:tencent/hy4.1-flash",
+   "source": "openrouter",
+   "title": "Tencent: Hy4.1 flash",
+   "url": "https://openrouter.ai/tencent/hy4.1-flash",
+   "published_at": "2026-12-24T04:01:42+00:00",
+   "extra": "context=1048576"
+  },
+  {
+   "id": "hn:51050695",
+   "source": "hn",
+   "title": "Show HN: NightStream",
+   "url": "https://github.com/imacul/Nigthstream",
+   "published_at": "2026-12-25T15:52:58Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51047009",
+   "source": "hn",
+   "title": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO",
+   "url": "https://comalice.github.io/sector-drift/",
+   "published_at": "2026-12-25T07:16:37Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:51039208",
+   "source": "hn",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "published_at": "2026-12-24T15:58:39Z",
+   "extra": "points=19"
+  },
+  {
+   "id": "hn:51055504",
+   "source": "hn",
+   "title": "Show HN: A map/timeline showing people groups alive at the same time",
+   "url": "https://humantimelineproject.pages.dev/",
+   "published_at": "2026-12-26T00:15:13Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51054558",
+   "source": "hn",
+   "title": "Show HN: Flynote – end-to-end encrypted notes for iPhone, iPad, and Mac",
+   "url": "https://flynote.io/",
+   "published_at": "2026-12-25T22:20:18Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51054102",
+   "source": "hn",
+   "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+   "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+   "published_at": "2026-12-25T21:23:34Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51051634",
+   "source": "hn",
+   "title": "Claude refused to help organize my session export",
+   "url": "https://news.ycombinator.com/item?id=51051634",
+   "published_at": "2026-12-25T17:28:02Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:51049795",
+   "source": "hn",
+   "title": "Show HN: El-Modem (A software based VoIP Modem)",
+   "url": "https://github.com/donfanning/el-modem",
+   "published_at": "2026-12-25T14:14:57Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51047992",
+   "source": "hn",
+   "title": "Code is now cheap, but our ideas are not, save them with your code",
+   "url": "https://news.ycombinator.com/item?id=51047992",
+   "published_at": "2026-12-25T10:15:06Z",
+   "extra": "points=4"
+  },
+  {
+   "id": "hn:51039976",
+   "source": "hn",
+   "title": "Show HN: Stylus – agentic vector graphics editor",
+   "url": "https://stylus.dev/",
+   "published_at": "2026-12-24T16:58:31Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:51034656",
+   "source": "hn",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "url": "https://wikimile.com/",
+   "published_at": "2026-12-24T07:51:17Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:51047039",
+   "source": "hn",
+   "title": "Open Source, by Invitation",
+   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+   "published_at": "2026-12-25T07:21:33Z",
+   "extra": "points=5"
+  },
+  {
+   "id": "hn:51043228",
+   "source": "hn",
+   "title": "Open Source, by Invitation",
+   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+   "published_at": "2026-12-24T21:51:21Z",
+   "extra": "points=6"
+  },
+  {
+   "id": "hn:51040808",
+   "source": "hn",
+   "title": "Show HN: MacLock – a free, open-source timer to lock your Mac",
+   "url": "https://mor.llc/apps/maclock",
+   "published_at": "2026-12-24T18:08:28Z",
+   "extra": "points=5"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjiuv9/is_it_just_me_or_nvidia_is_actually_cutting_its",
+   "source": "reddit",
+   "title": "Is it just me or Nvidia is actually cutting its own branch on which it sits ?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjiuv9/is_it_just_me_or_nvidia_is_actually_cutting_its/",
+   "published_at": "2026-09-18T06:54:22+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjio00/qwen_38_next_flash_appreciation_post",
+   "source": "reddit",
+   "title": "Qwen 3.8 Next Flash appreciation post",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjio00/qwen_38_next_flash_appreciation_post/",
+   "published_at": "2026-09-18T06:42:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjieap/made_the_horizontal_opensource_model_for_jev_with",
+   "source": "reddit",
+   "title": "Made the horizontal open-source model for Jev with RLCD, and it surpasses all the Jev benchmarks. HF space, benchmark, model, repo",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjieap/made_the_horizontal_opensource_model_for_jev_with/",
+   "published_at": "2026-09-18T06:25:03+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjh7ox/llamacpp_expertpool_fork_for_qwen_38_flash_next",
+   "source": "reddit",
+   "title": "llama.cpp expert-pool fork for Qwen 3.8 Flash next IQ4 + 16Gb VRAM tested on MI50 gfx906 with parameters",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjh7ox/llamacpp_expertpool_fork_for_qwen_38_flash_next/",
+   "published_at": "2026-09-18T05:19:31+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wjgnok/ternary_bonsai_is_a_headless_chicken",
+   "source": "reddit",
+   "title": "Ternary Bonsai is a headless chicken",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wjgnok/ternary_bonsai_is_a_headless_chicken/",
+   "published_at": "2026-09-18T04:50:15+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wje4xh/still_doesnt_get_what_jev_isis_it_just_a_more",
+   "source": "reddit",
+   "title": "still doesn’t get what Jev is…..is it just a more generalised BERT?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wje4xh/still_doesnt_get_what_jev_isis_it_just_a_more/",
+   "published_at": "2026-09-18T02:45:55+00:00",
+   "extra": ""
+  },
+  {
+   "id": "openrouter:qwen/qwen3.8-max-prime",
+   "source": "openrouter",
+   "title": "Qwen: Qwen3.8 Max Prime",
+   "url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
+   "published_at": "2026-09-23T19:20:28+00:00",
+   "extra": "context=1000000"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wpwm5z/muse_charm_but_local_and_free",
+   "source": "reddit",
+   "title": "muse charm but local and free",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpwm5z/muse_charm_but_local_and_free/",
+   "published_at": "2026-09-25T13:39:07+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwkqyb/fixed_longhorizon_task_drift_on_local_setups",
+   "source": "reddit",
+   "title": "Fixed long-horizon task drift on local setups using a deterministic state plugin",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwkqyb/fixed_longhorizon_task_drift_on_local_setups/",
+   "published_at": "2026-10-03T11:17:19+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs2okh/qwen_38_fn_getting_stressed_from_messing_up",
+   "source": "reddit",
+   "title": "Qwen 3.8 FN getting stressed from messing up",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs2okh/qwen_38_fn_getting_stressed_from_messing_up/",
+   "published_at": "2026-11-09T20:24:57+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs1nqc/confirming_apollomg_findings_organic_handmade",
+   "source": "reddit",
+   "title": "CONFIRMING APOLLO-MG FINDINGS: Organic Hand-Made Refusal-to-Fabricate bench: Q3.8FN>Q3.6-35B>Q3.8-27B with Gemma4(Orion-v1.1) 2nd best 👀 and king among fine-tunes.",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs1nqc/confirming_apollomg_findings_organic_handmade/",
+   "published_at": "2026-11-09T19:46:38+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs167d/ming_30_tts_sitting_alone_with_no_templates",
+   "source": "reddit",
+   "title": "Ming 3.0 TTS sitting alone with no templates",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs167d/ming_30_tts_sitting_alone_with_no_templates/",
+   "published_at": "2026-11-09T19:28:31+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0uxs/best_practices_for_provisioning_local_inference",
+   "source": "reddit",
+   "title": "Best Practices for Provisioning Local Inference to a Team?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0uxs/best_practices_for_provisioning_local_inference/",
+   "published_at": "2026-11-09T19:17:35+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0nx2/open_fable_52_when",
+   "source": "reddit",
+   "title": "Open Fable 5.2 when?",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0nx2/open_fable_52_when/",
+   "published_at": "2026-11-09T19:10:34+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xs0izk/from_the_finest_minds_of_our_age_to_the_dumbest",
+   "source": "reddit",
+   "title": "From the finest minds of our age to the dumbest monkeys on the planet",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs0izk/from_the_finest_minds_of_our_age_to_the_dumbest/",
+   "published_at": "2026-11-09T19:05:36+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xryzby/why_vector_db_metadata_filters_fail_on_agent",
+   "source": "reddit",
+   "title": "Why vector DB metadata filters fail on agent memory write paths (0% raw leak vs 67% leak) reproducible offline test suite",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xryzby/why_vector_db_metadata_filters_fail_on_agent/",
+   "published_at": "2026-11-09T18:08:48+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xryile/local_first_open_source_alternative_to_grokbot",
+   "source": "reddit",
+   "title": "Local first open source alternative to GrokBot",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xryile/local_first_open_source_alternative_to_grokbot/",
+   "published_at": "2026-11-09T17:52:07+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons",
+   "source": "reddit",
+   "title": "More interesting and unusual Qwen3.5-4B neurons",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xrydgx/more_interesting_and_unusual_qwen354b_neurons/",
+   "published_at": "2026-11-09T17:46:55+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xrxwg1/conceptcountryqwenconcept27b_hugging_face",
+   "source": "reddit",
+   "title": "ConceptCountry/qwen-concept-27b · Hugging Face",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xrxwg1/conceptcountryqwenconcept27b_hugging_face/",
+   "published_at": "2026-11-09T17:29:27+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwkn3x/thanks_to_strata_i_have_quit_27b_for_qwen_flash",
+   "source": "reddit",
+   "title": "Thanks to Strata I have quit 27b for Qwen Flash (24gb VRAM plus 64gb ram)",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwkn3x/thanks_to_strata_i_have_quit_27b_for_qwen_flash/",
+   "published_at": "2026-10-03T11:11:08+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwk49n/the_ultimate_guide_to_multiharness_rl",
+   "source": "reddit",
+   "title": "The ultimate guide to multi-harness RL",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwk49n/the_ultimate_guide_to_multiharness_rl/",
+   "published_at": "2026-10-03T10:39:37+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1wwjrmw/local_ai_pc_7663_dual_epyc_dual_9709",
+   "source": "reddit",
+   "title": "Local Ai Pc 7663 Dual Epyc / Dual 9709",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wwjrmw/local_ai_pc_7663_dual_epyc_dual_9709/",
+   "published_at": "2026-10-03T10:17:25+00:00",
+   "extra": ""
+  },
+  {
+   "id": "hn:49927572",
+   "source": "hn",
+   "title": "Ask HN: Why would I use Openrouter over something like DeepInfra directly?",
+   "url": "https://news.ycombinator.com/item?id=49927572",
+   "published_at": "2026-10-01T22:00:52Z",
+   "extra": "points=1"
+  },
+  {
+   "id": "hn:49927295",
+   "source": "hn",
+   "title": "Show HN: Graphene – Data analysis toolkit for your coding agent",
+   "url": "https://github.com/graphene-data/graphene",
+   "published_at": "2026-10-01T21:29:52Z",
+   "extra": "points=3"
+  },
+  {
+   "id": "hn:49927078",
+   "source": "hn",
+   "title": "Show HN: Fumble – keybr, but it learns from everything you type (macOS)",
+   "url": "https://fumble.alexmcconnell.ie",
+   "published_at": "2026-10-01T21:05:17Z",
+   "extra": "points=2"
+  },
+  {
+   "id": "hn:49926726",
+   "source": "hn",
+   "title": "Show HN: Rhun, an open-source code editor written in assembly",
+   "url": "https://rhun.app/",
+   "published_at": "2026-10-01T20:32:18Z",
+   "extra": "points=28"
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xsgpby/feat_external_ple_file_loading_by_pwilkin_pull",
+   "source": "reddit",
+   "title": "feat: external PLE file loading by pwilkin · Pull Request #31185 · ggml-org/llama.cpp",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsgpby/feat_external_ple_file_loading_by_pwilkin_pull/",
+   "published_at": "2026-11-10T07:26:42+00:00",
+   "extra": ""
+  },
+  {
+   "id": "reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xsg2cu/prediction_more_enthusiasts_will_get_custom",
+   "source": "reddit",
+   "title": "Prediction: more enthusiasts will get custom quantisations build by opus and Asta for their hardware and precision needs",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xsg2cu/prediction_more_enthusiasts_will_get_custom/",
+   "published_at": "2026-11-10T06:47:23+00:00",
    "extra": ""
   }
  ],
